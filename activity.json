@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 29,
-   "sessions_claude": 29,
+   "sessions": 30,
+   "sessions_claude": 30,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-11-29",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
+    {
+     "ts": "2026-11-29T23:52",
+     "tool": "claude",
+     "title": "AI 학원 작업 검토"
+    },
     {
      "ts": "2026-11-29T20:31",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-11-29T17:38",
      "tool": "claude",
      "title": "AI학원 학부모 피드백 톤 조정"
-    },
-    {
-     "ts": "2026-11-29T17:38",
-     "tool": "git",
-     "title": "feat(보강용): 열린 학부모 약속은 📌 버튼 — 원장이 눌러야 그 아이 메모(공개 부분)로 들어감 (11-29 원장 \"클릭했을 때만\")"
     }
    ]
   },
@@ -2013,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-11-29T23:52",
+   "tool": "claude",
+   "title": "AI 학원 작업 검토",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-11-29T20:31",
    "tool": "claude",
    "title": "AI 학원 프로그램 공통 적용 점검",
@@ -2149,14 +2155,10 @@
    "tool": "claude",
    "title": "AI학원 작업 이어하기",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-11-24T06:31",
-   "tool": "git",
-   "title": "merge: 11/24 A — ○○이 사장 인출(OWNER_WITHDRAWAL) 반영 벤치·손익추이·분석",
-   "project": "palantir-center"
   }
  ],
- "data_at": "2026-11-29T20:31",
- "active_projects": []
+ "data_at": "2026-11-29T23:52",
+ "active_projects": [
+  "ai-academy"
+ ]
 }

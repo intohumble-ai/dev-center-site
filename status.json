@@ -1,5 +1,5 @@
 {
- "data_at": "2026-11-29T20:31",
+ "data_at": "2026-11-29T23:52",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -157,7 +157,7 @@
    "last_commit": "2026-11-24",
    "light": "green",
    "db_tables": 23,
-   "log_age": "오늘"
+   "log_age": "1시간 이내"
   },
   "fleet-data": {
    "id": "fleet-data",
