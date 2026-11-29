@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-11-29T17:19",
+     "ts": "2026-11-29T17:29",
      "tool": "claude",
      "title": "AI학원 학부모 피드백 톤 조정"
+    },
+    {
+     "ts": "2026-11-29T17:21",
+     "tool": "git",
+     "title": "fix(보강용 붙여 넣기 원문): 메모 칸과 따로 보관·절대 버리지 않음(가득 차면 다음 행) · 보관 성공해야 칸 비움 · 반·날짜 바꾸기 전"
     },
     {
      "ts": "2026-11-29T17:03",
@@ -63,11 +68,6 @@
      "ts": "2026-11-28T18:07",
      "tool": "git",
      "title": "fix(재감사): AI 지시문·그래프 설명에서 '약점도 감안' 남은 문구 정정"
-    },
-    {
-     "ts": "2026-11-28T18:05",
-     "tool": "git",
-     "title": "fix(감사 반영): 카톡 끝 재시도는 붙여넣기 전 실패만(중복 발송 방지) · 바깥 최종본 문구 분리 · 실력 성취도 설명 정정(약점 제외) "
     }
    ]
   },
@@ -407,7 +407,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-11-28",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-11-29T17:19",
+   "ts": "2026-11-29T17:29",
    "tool": "claude",
    "title": "AI학원 학부모 피드백 톤 조정",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-11-29T17:21",
+   "tool": "git",
+   "title": "fix(보강용 붙여 넣기 원문): 메모 칸과 따로 보관·절대 버리지 않음(가득 차면 다음 행) · 보관 성공해야 칸 비움 · 반·날짜 바꾸기 전",
    "project": "ai-academy"
   },
   {
@@ -2149,17 +2155,10 @@
    "tool": "git",
    "title": "merge: 11/24 A — ○○이 사장 인출(OWNER_WITHDRAWAL) 반영 벤치·손익추이·분석",
    "project": "palantir-center"
-  },
-  {
-   "ts": "2026-11-24T02:39",
-   "tool": "git",
-   "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사",
-   "project": "family-bot"
   }
  ],
- "data_at": "2026-11-29T17:19",
+ "data_at": "2026-11-29T17:29",
  "active_projects": [
-  "ai-academy",
-  "palantir-center"
+  "ai-academy"
  ]
 }
