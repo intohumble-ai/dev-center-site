@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 28,
-   "sessions_claude": 28,
+   "sessions": 29,
+   "sessions_claude": 29,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-11-29",
    "active_now": true,
    "commits": 60,
    "timeline": [
+    {
+     "ts": "2026-11-29T17:49",
+     "tool": "claude",
+     "title": "AI 학원 프로그램 공통 적용 점검"
+    },
     {
      "ts": "2026-11-29T17:38",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-11-29T15:52",
      "tool": "git",
      "title": "feat(T's View 기출 전체 반영): 목표 문제 수·시험지 평균 정답률 조정(받은 짝 안에서 · 한 문제씩 · 고르게) (11-29 원장"
-    },
-    {
-     "ts": "2026-11-29T15:24",
-     "tool": "git",
-     "title": "fix(T's View 기출 전체 반영): 번호 없는 기출이 1문제로 뭉치던 것(광명북중 40→1) · 0문제 이유를 단정 않고 개정·연도·이미"
     }
    ]
   },
@@ -2013,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-11-29T17:49",
+   "tool": "claude",
+   "title": "AI 학원 프로그램 공통 적용 점검",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-11-29T17:38",
    "tool": "claude",
    "title": "AI학원 학부모 피드백 톤 조정",
@@ -2149,15 +2155,9 @@
    "tool": "git",
    "title": "주간 보고: 리그 11/23 양식(인생강사상)·원본 칸 재해석 저장, 작성 원칙 v3, 한 번에 하는 절차서·전달 도구·견본",
    "project": "cnc-scoreboard-cf"
-  },
-  {
-   "ts": "2026-11-24T15:01",
-   "tool": "claude",
-   "title": "AI학원 작업 이어하기",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-11-29T17:38",
+ "data_at": "2026-11-29T17:49",
  "active_projects": [
   "ai-academy"
  ]
