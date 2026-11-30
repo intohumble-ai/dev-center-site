@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-11-29",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
@@ -472,134 +472,20 @@
     }
    ]
   },
-  "couple-dca-bot": {
-   "sessions": 1,
+  "toss-marketing-center": {
+   "sessions": 3,
    "sessions_claude": 1,
-   "sessions_codex": 0,
-   "automated": 0,
+   "sessions_codex": 2,
+   "automated": 1,
    "last_day": "2026-11-30",
    "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-11-30T15:43",
+     "ts": "2026-11-30T15:48",
      "tool": "claude",
      "title": "PC 이전 후 IP 변경 대상 서비스"
     },
-    {
-     "ts": "2026-09-26T11:23",
-     "tool": "git",
-     "title": "fix(○○): 콜드감사 반영 + 9월창 되돌림 1회성 스크립트 (2026-09-26 사용자 결정 A안)"
-    },
-    {
-     "ts": "2026-09-26T10:51",
-     "tool": "git",
-     "title": "feat(○○): 자동 월예산 폐지 — 사람이 배정한 달러 안에서만 산다 (2026-09-26 사용자 결정)"
-    },
-    {
-     "ts": "2026-09-24T16:41",
-     "tool": "git",
-     "title": "fix(J-5 재감사 2): 새 사건 알림 스로틀은 'other' 분류 + 열린 사건 대체 시에만, 억제 시 WARNING 로그"
-    },
-    {
-     "ts": "2026-09-24T16:34",
-     "tool": "git",
-     "title": "fix(J-5 재감사): 'other' 서명의 16진 주소·UUID·긴 식별자 정규화 + 같은 (분류,예외이름) 새 사건 알림 30분에 1회"
-    },
-    {
-     "ts": "2026-09-24T16:10",
-     "tool": "git",
-     "title": "fix(J-5 콜드감사 사소-5): UPDATE 알림에 최신 오류 본문, 'other' 오류는 예외이름+메시지 요약으로 서명(다른 버그가 한 사"
-    },
-    {
-     "ts": "2026-09-24T16:10",
-     "tool": "git",
-     "title": "test(콜드감사 사소-4): 자기거부 검증이 실 ~/fleet-data/arbiter 를 읽지 않도록 '실 경로' 상수를 tmp 로 — all"
-    },
-    {
-     "ts": "2026-09-24T16:00",
-     "tool": "git",
-     "title": "test(§2 격리): dir_fd 기준 상대이름 오탐 제외(형제 동일)"
-    },
-    {
-     "ts": "2026-09-24T15:33",
-     "tool": "git",
-     "title": "fix(J-8 콜드감사 P3): DNS 대기 중 SIGTERM(_STOP) 이면 즉시 종료 — 정지 시 최대 90초 지연 제거"
-    },
-    {
-     "ts": "2026-09-24T15:32",
-     "tool": "git",
-     "title": "fix(J-5 콜드감사 P2): 복구는 연속 2회 정상에만 선언(깜빡임 알림 증식 방지) + 루프 한 바퀴를 _loop_step 으로 분리해 배"
-    },
-    {
-     "ts": "2026-09-24T15:30",
-     "tool": "git",
-     "title": "test(§2 격리, 콜드감사 P2): 상대경로·삭제/이름변경/mkdir/chmod/목록·gethostbyname 감시 + 토큰캐시·DATA_D"
-    },
-    {
-     "ts": "2026-09-24T15:01",
-     "tool": "git",
-     "title": "fix(D-10): 수수료 키 다중 조회 + 없으면 WARNING (sector R6(a) _FEE_KEYS 이식)"
-    }
-   ]
-  },
-  "codex-coinbot-design": {
-   "sessions": 1,
-   "sessions_claude": 0,
-   "sessions_codex": 1,
-   "automated": 0,
-   "last_day": "2026-08-27",
-   "active_now": false,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-08-27T22:27",
-     "tool": "codex",
-     "title": "설계하기 수익형 자동 코인봇"
-    }
-   ]
-  },
-  "math-tutor-assistant": {
-   "sessions": 1,
-   "sessions_claude": 0,
-   "sessions_codex": 1,
-   "automated": 0,
-   "last_day": "2026-09-24",
-   "active_now": false,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-09-24T22:06",
-     "tool": "codex",
-     "title": "학원 업무 관리 봇 구축"
-    }
-   ]
-  },
-  "codex-remote": {
-   "sessions": 1,
-   "sessions_claude": 0,
-   "sessions_codex": 1,
-   "automated": 0,
-   "last_day": "2026-09-25",
-   "active_now": false,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-09-25T19:25",
-     "tool": "codex",
-     "title": "GPT 원격 실행 링크 만들기"
-    }
-   ]
-  },
-  "toss-marketing-center": {
-   "sessions": 2,
-   "sessions_claude": 0,
-   "sessions_codex": 2,
-   "automated": 1,
-   "last_day": "2026-10-15",
-   "active_now": false,
-   "commits": 15,
-   "timeline": [
     {
      "ts": "2026-10-15T13:29",
      "tool": "codex",
@@ -654,11 +540,54 @@
      "ts": "2026-10-10T11:02",
      "tool": "git",
      "title": "fix(ask): 물티슈 /ask peers from 33669 (human wipes), not 20353 (pet wipes)"
-    },
+    }
+   ]
+  },
+  "codex-coinbot-design": {
+   "sessions": 1,
+   "sessions_claude": 0,
+   "sessions_codex": 1,
+   "automated": 0,
+   "last_day": "2026-08-27",
+   "active_now": false,
+   "commits": 0,
+   "timeline": [
     {
-     "ts": "2026-10-10T03:44",
-     "tool": "git",
-     "title": "Restart plan 2026-10-10: one verdict post per day from verified comparisons only"
+     "ts": "2026-08-27T22:27",
+     "tool": "codex",
+     "title": "설계하기 수익형 자동 코인봇"
+    }
+   ]
+  },
+  "math-tutor-assistant": {
+   "sessions": 1,
+   "sessions_claude": 0,
+   "sessions_codex": 1,
+   "automated": 0,
+   "last_day": "2026-09-24",
+   "active_now": false,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-09-24T22:06",
+     "tool": "codex",
+     "title": "학원 업무 관리 봇 구축"
+    }
+   ]
+  },
+  "codex-remote": {
+   "sessions": 1,
+   "sessions_claude": 0,
+   "sessions_codex": 1,
+   "automated": 0,
+   "last_day": "2026-09-25",
+   "active_now": false,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-09-25T19:25",
+     "tool": "codex",
+     "title": "GPT 원격 실행 링크 만들기"
     }
    ]
   },
@@ -1132,6 +1061,77 @@
      "ts": "2026-07-13T23:04",
      "tool": "git",
      "title": "feat: 섀도우 리그표 매일화(sec_league 추출) + 공포가중 DCA 섀도우 선수(fear_dca, FG<25·역김프 트리거·월 ▮▮ "
+    }
+   ]
+  },
+  "couple-dca-bot": {
+   "sessions": 0,
+   "sessions_claude": 0,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-09-26",
+   "active_now": false,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-09-26T11:23",
+     "tool": "git",
+     "title": "fix(○○): 콜드감사 반영 + 9월창 되돌림 1회성 스크립트 (2026-09-26 사용자 결정 A안)"
+    },
+    {
+     "ts": "2026-09-26T10:51",
+     "tool": "git",
+     "title": "feat(○○): 자동 월예산 폐지 — 사람이 배정한 달러 안에서만 산다 (2026-09-26 사용자 결정)"
+    },
+    {
+     "ts": "2026-09-24T16:41",
+     "tool": "git",
+     "title": "fix(J-5 재감사 2): 새 사건 알림 스로틀은 'other' 분류 + 열린 사건 대체 시에만, 억제 시 WARNING 로그"
+    },
+    {
+     "ts": "2026-09-24T16:34",
+     "tool": "git",
+     "title": "fix(J-5 재감사): 'other' 서명의 16진 주소·UUID·긴 식별자 정규화 + 같은 (분류,예외이름) 새 사건 알림 30분에 1회"
+    },
+    {
+     "ts": "2026-09-24T16:10",
+     "tool": "git",
+     "title": "fix(J-5 콜드감사 사소-5): UPDATE 알림에 최신 오류 본문, 'other' 오류는 예외이름+메시지 요약으로 서명(다른 버그가 한 사"
+    },
+    {
+     "ts": "2026-09-24T16:10",
+     "tool": "git",
+     "title": "test(콜드감사 사소-4): 자기거부 검증이 실 ~/fleet-data/arbiter 를 읽지 않도록 '실 경로' 상수를 tmp 로 — all"
+    },
+    {
+     "ts": "2026-09-24T16:00",
+     "tool": "git",
+     "title": "test(§2 격리): dir_fd 기준 상대이름 오탐 제외(형제 동일)"
+    },
+    {
+     "ts": "2026-09-24T15:33",
+     "tool": "git",
+     "title": "fix(J-8 콜드감사 P3): DNS 대기 중 SIGTERM(_STOP) 이면 즉시 종료 — 정지 시 최대 90초 지연 제거"
+    },
+    {
+     "ts": "2026-09-24T15:32",
+     "tool": "git",
+     "title": "fix(J-5 콜드감사 P2): 복구는 연속 2회 정상에만 선언(깜빡임 알림 증식 방지) + 루프 한 바퀴를 _loop_step 으로 분리해 배"
+    },
+    {
+     "ts": "2026-09-24T15:30",
+     "tool": "git",
+     "title": "test(§2 격리, 콜드감사 P2): 상대경로·삭제/이름변경/mkdir/chmod/목록·gethostbyname 감시 + 토큰캐시·DATA_D"
+    },
+    {
+     "ts": "2026-09-24T15:01",
+     "tool": "git",
+     "title": "fix(D-10): 수수료 키 다중 조회 + 없으면 WARNING (sector R6(a) _FEE_KEYS 이식)"
+    },
+    {
+     "ts": "2026-09-24T14:55",
+     "tool": "git",
+     "title": "test(§2 격리): 자기검증 탐침을 sys.audit 합성 사건으로 — 실 I/O 0"
     }
    ]
   },
@@ -2013,10 +2013,10 @@
  },
  "feed": [
   {
-   "ts": "2026-11-30T15:43",
+   "ts": "2026-11-30T15:48",
    "tool": "claude",
    "title": "PC 이전 후 IP 변경 대상 서비스",
-   "project": "couple-dca-bot"
+   "project": "toss-marketing-center"
   },
   {
    "ts": "2026-11-29T23:52",
@@ -2157,8 +2157,9 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-11-30T15:43",
+ "data_at": "2026-11-30T15:48",
  "active_projects": [
-  "couple-dca-bot"
+  "ai-academy",
+  "toss-marketing-center"
  ]
 }
