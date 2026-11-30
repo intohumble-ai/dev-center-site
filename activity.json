@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-11-29",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
@@ -478,7 +478,7 @@
    "sessions_codex": 2,
    "automated": 1,
    "last_day": "2026-11-30",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2159,6 +2159,6 @@
  ],
  "data_at": "2026-11-30T16:41",
  "active_projects": [
-  "toss-marketing-center"
+  "ai-academy"
  ]
 }
