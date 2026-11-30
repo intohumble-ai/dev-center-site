@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-11-30T19:35",
+     "ts": "2026-11-30T19:43",
      "tool": "claude",
      "title": "AI 학원 작업 검토"
     },
@@ -478,7 +478,7 @@
    "sessions_codex": 2,
    "automated": 1,
    "last_day": "2026-11-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -2013,7 +2013,7 @@
  },
  "feed": [
   {
-   "ts": "2026-11-30T19:35",
+   "ts": "2026-11-30T19:43",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
    "project": "ai-academy"
@@ -2157,8 +2157,9 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-11-30T19:35",
+ "data_at": "2026-11-30T19:43",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "toss-marketing-center"
  ]
 }
