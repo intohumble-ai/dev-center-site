@@ -5,12 +5,12 @@
    "sessions_claude": 29,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-11-29",
-   "active_now": false,
+   "last_day": "2026-11-30",
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-11-29T23:52",
+     "ts": "2026-11-30T17:46",
      "tool": "claude",
      "title": "AI 학원 작업 검토"
     },
@@ -478,7 +478,7 @@
    "sessions_codex": 2,
    "automated": 1,
    "last_day": "2026-11-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -2013,16 +2013,16 @@
  },
  "feed": [
   {
+   "ts": "2026-11-30T17:46",
+   "tool": "claude",
+   "title": "AI 학원 작업 검토",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-11-30T17:10",
    "tool": "claude",
    "title": "PC 이전 후 IP 변경 대상 서비스",
    "project": "toss-marketing-center"
-  },
-  {
-   "ts": "2026-11-29T23:52",
-   "tool": "claude",
-   "title": "AI 학원 작업 검토",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-11-29T20:31",
@@ -2157,6 +2157,9 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-11-30T17:10",
- "active_projects": []
+ "data_at": "2026-11-30T17:46",
+ "active_projects": [
+  "ai-academy",
+  "toss-marketing-center"
+ ]
 }
