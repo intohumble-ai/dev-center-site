@@ -2149,14 +2149,8 @@
    "tool": "claude",
    "title": "토스증권 AI 자동 매매 봇 시작점",
    "project": "toss-stock-bot"
-  },
-  {
-   "ts": "2026-11-24T19:04",
-   "tool": "git",
-   "title": "주간 보고: 리그 11/23 양식(인생강사상)·원본 칸 재해석 저장, 작성 원칙 v3, 한 번에 하는 절차서·전달 도구·견본",
-   "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-12-01T01:09",
+ "data_at": "2026-12-01T14:35",
  "active_projects": []
 }
