@@ -6,13 +6,18 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T04:04",
+     "ts": "2026-12-02T05:35",
      "tool": "claude",
      "title": "라율이 기말고사 분석 보고서"
+    },
+    {
+     "ts": "2026-12-02T05:33",
+     "tool": "git",
+     "title": "style(학생 화면·학부모 연락·수업 메모·오늘 수업 웨이브 2): 학생 화면 챙길 것·수업 기록·매쓰플랫·피드백 초안 위, 나머지 11구역 "
     },
     {
      "ts": "2026-12-02T03:18",
@@ -63,11 +68,6 @@
      "ts": "2026-12-01T20:37",
      "tool": "git",
      "title": "feat(학교 시험 보고서): 맞힌 문항에도 학생별 풀이 흔적(solveNotes → 문항별 분석 펼침) · 입력 화면 진단/흔적 칸 분리(번호"
-    },
-    {
-     "ts": "2026-12-01T20:14",
-     "tool": "git",
-     "title": "feat(학교 시험 링크): [검토함] 시 그 학생·그 시험의 열린 링크 스냅숏 자동 최신화(같은 주소, 검토 전 내용 안 나감, 감사 repo"
     }
    ]
   },
@@ -219,11 +219,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 16,
    "timeline": [
     {
-     "ts": "2026-12-02T02:03",
+     "ts": "2026-12-02T05:33",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -412,18 +412,19 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 3,
-   "sessions_claude": 3,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-11-17",
-   "active_now": false,
+   "last_day": "2026-12-02",
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-11-17T22:40",
+     "ts": "2026-12-02T05:30",
      "tool": "claude",
-     "title": ""
+     "title": "",
+     "count": 2
     },
     {
      "ts": "2026-11-01T22:40",
@@ -2018,10 +2019,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T04:04",
+   "ts": "2026-12-02T05:35",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T05:33",
+   "tool": "git",
+   "title": "style(학생 화면·학부모 연락·수업 메모·오늘 수업 웨이브 2): 학생 화면 챙길 것·수업 기록·매쓰플랫·피드백 초안 위, 나머지 11구역 ",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T05:33",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T03:18",
@@ -2046,12 +2059,6 @@
    "tool": "git",
    "title": "feat(1부·2부 한눈에): 한 줄 메모(한 칸에 쓰면 이름·반·날짜 말로 자동 배치, 이름 없으면 내 할 일, 원문 보존·❓만 묻기) · 반",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T02:03",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T01:57",
@@ -2114,12 +2121,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-01T19:22",
-   "tool": "git",
-   "title": "fix(학교 시험 보고서 머리): 아래 '다음 시험 준비' 글을 끌어오지 않음(원장 지적) — 전용 머리 글 전까지 범위 나열·머리 줄 숨김",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2174,6 +2175,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T04:04",
- "active_projects": []
+ "data_at": "2026-12-02T05:35",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "upbit-auto-bot"
+ ]
 }
