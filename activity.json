@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-01T17:36",
+     "ts": "2026-12-01T18:00",
      "tool": "claude",
      "title": "라율이 기말고사 분석 보고서"
     },
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-01T17:36",
+   "ts": "2026-12-01T18:00",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
@@ -2162,7 +2162,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-01T17:36",
+ "data_at": "2026-12-01T18:00",
  "active_projects": [
   "ai-academy"
  ]
