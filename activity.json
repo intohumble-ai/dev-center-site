@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 16,
    "timeline": [
     {
@@ -2175,5 +2175,7 @@
   }
  ],
  "data_at": "2026-12-02T04:04",
- "active_projects": []
+ "active_projects": [
+  "ai-securities"
+ ]
 }
