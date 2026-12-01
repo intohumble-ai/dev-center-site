@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T06:05",
+     "ts": "2026-12-02T06:59",
      "tool": "claude",
      "title": "라율이 기말고사 분석 보고서"
     },
@@ -219,11 +219,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-02T06:00",
+     "ts": "2026-12-02T06:55",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -2009,22 +2009,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T06:05",
+   "ts": "2026-12-02T06:59",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T06:55",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T06:00",
    "tool": "git",
    "title": "style(나머지 화면 웨이브 3 F): 수업 기록 빨간 표시는 진짜 빠진 학생만·[저장]/[마감] 아래 고정·더 적기 접기(폰 6763→437",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T06:00",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T05:59",
@@ -2171,6 +2171,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T06:05",
- "active_projects": []
+ "data_at": "2026-12-02T06:59",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities"
+ ]
 }
