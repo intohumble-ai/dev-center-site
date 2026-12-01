@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T00:51",
+     "ts": "2026-12-02T01:05",
      "tool": "claude",
      "title": "라율이 기말고사 분석 보고서"
     },
@@ -223,7 +223,7 @@
    "commits": 16,
    "timeline": [
     {
-     "ts": "2026-12-02T00:57",
+     "ts": "2026-12-02T01:06",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -2018,13 +2018,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T00:57",
+   "ts": "2026-12-02T01:06",
    "tool": "claude",
    "title": "FMKorea AI 게시글 도구 10선",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-02T00:51",
+   "ts": "2026-12-02T01:05",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
@@ -2174,7 +2174,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T00:57",
+ "data_at": "2026-12-02T01:06",
  "active_projects": [
   "ai-academy",
   "ai-securities"
