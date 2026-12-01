@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T02:00",
+     "ts": "2026-12-02T02:09",
      "tool": "claude",
      "title": "라율이 기말고사 분석 보고서"
+    },
+    {
+     "ts": "2026-12-02T02:09",
+     "tool": "git",
+     "title": "feat(1부·2부 한눈에): 한 줄 메모(한 칸에 쓰면 이름·반·날짜 말로 자동 배치, 이름 없으면 내 할 일, 원문 보존·❓만 묻기) · 반"
     },
     {
      "ts": "2026-12-02T01:57",
@@ -63,11 +68,6 @@
      "ts": "2026-12-01T19:57",
      "tool": "git",
      "title": "feat(H형 6단계): 학부모 난이도 칸·공유 막대·해석 한 줄·AI 지시문을 성취 기준 v1 6단계로 — 정보 없음은 지어내지 않음, 옛 글"
-    },
-    {
-     "ts": "2026-12-01T19:22",
-     "tool": "git",
-     "title": "fix(학교 시험 보고서 머리): 아래 '다음 시험 준비' 글을 끌어오지 않음(원장 지적) — 전용 머리 글 전까지 범위 나열·머리 줄 숨김"
     }
    ]
   },
@@ -219,11 +219,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 16,
    "timeline": [
     {
-     "ts": "2026-12-02T01:24",
+     "ts": "2026-12-02T02:03",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -2018,22 +2018,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T02:00",
+   "ts": "2026-12-02T02:09",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T02:09",
+   "tool": "git",
+   "title": "feat(1부·2부 한눈에): 한 줄 메모(한 칸에 쓰면 이름·반·날짜 말로 자동 배치, 이름 없으면 내 할 일, 원문 보존·❓만 묻기) · 반",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T02:03",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T01:57",
    "tool": "git",
    "title": "style(ITTIVE 전체 웨이브 1): 공통 디자인 정비 — 테두리 전부 얇게(원장 결정)·글씨 한 단계(15/13/14)·링크 버튼 가운데",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T01:24",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-01T22:17",
@@ -2114,12 +2120,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-01T18:33",
-   "tool": "git",
-   "title": "fix(학교 시험 안내 글): 복사 때 원장 서명 속 이름이 ○○로 가려지던 버그 — 이름 목록은 그대로, 인사·서명 글(줄 단위로 통째로 같을",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2174,8 +2174,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T02:00",
+ "data_at": "2026-12-02T02:09",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
