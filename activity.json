@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-01T22:20",
+     "ts": "2026-12-01T23:15",
      "tool": "claude",
      "title": "라율이 기말고사 분석 보고서"
     },
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-01T22:20",
+   "ts": "2026-12-01T23:15",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
@@ -2174,8 +2174,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-01T22:20",
+ "data_at": "2026-12-01T23:15",
  "active_projects": [
+  "ai-academy",
   "upbit-auto-bot"
  ]
 }
