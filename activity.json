@@ -6,13 +6,18 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T18:30",
+     "ts": "2026-12-02T18:59",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
+    },
+    {
+     "ts": "2026-12-02T18:58",
+     "tool": "git",
+     "title": "fix(사진 인증 화면 카메라 튕김): 원장 사진 인증(/photos/new)에도 MATH MATE 와 같은 튕김 안내(표시 키 따로 photo"
     },
     {
      "ts": "2026-12-02T18:30",
@@ -63,11 +68,6 @@
      "ts": "2026-12-02T02:52",
      "tool": "git",
      "title": "fix(1부·2부 한눈에): 카드에는 살아 있는 일만(D-7~D·★21일·업무14일·루틴) — 지난 일은 '지난 일 N개는 접어 두었어요' 접힘"
-    },
-    {
-     "ts": "2026-12-02T02:09",
-     "tool": "git",
-     "title": "feat(1부·2부 한눈에): 한 줄 메모(한 칸에 쓰면 이름·반·날짜 말로 자동 배치, 이름 없으면 내 할 일, 원문 보존·❓만 묻기) · 반"
     }
    ]
   },
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T18:30",
+   "ts": "2026-12-02T18:59",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T18:58",
+   "tool": "git",
+   "title": "fix(사진 인증 화면 카메라 튕김): 원장 사진 인증(/photos/new)에도 MATH MATE 와 같은 튕김 안내(표시 키 따로 photo",
    "project": "ai-academy"
   },
   {
@@ -2127,12 +2133,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-01T20:46",
-   "tool": "git",
-   "title": "fix(학교 시험 보고서): 문항 펼침 '선생님 메모' 칸 이름을 학교 시험에서 '왜 좋은 문제인가요'로 (실전은 그대로) — 원장 요청 (콜드",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2187,6 +2187,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T18:30",
- "active_projects": []
+ "data_at": "2026-12-02T18:59",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
