@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 30,
-   "sessions_claude": 30,
+   "sessions": 31,
+   "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
    "active_now": true,
    "commits": 60,
    "timeline": [
+    {
+     "ts": "2026-12-02T15:44",
+     "tool": "claude",
+     "title": "매쓰플랫 오답노트 자료 생성"
+    },
     {
      "ts": "2026-12-02T15:13",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-01T21:50",
      "tool": "git",
      "title": "feat(시험 분석 보고서): 보내기 전 점검(학교 12·실전 9 규칙, 막지 않음) · 실전모의고사 학교 수준 맞춤(머리 한 줄·문항 풀이 흔"
-    },
-    {
-     "ts": "2026-12-01T20:56",
-     "tool": "git",
-     "title": "fix(학교 시험 보고서): 메모 칸 이름 '왜 좋은 문제인가요?'(물음표) — itemMemoLabel 한 곳·테스트 (콜드 감사 PASS)"
     }
    ]
   },
@@ -2013,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-02T15:44",
+   "tool": "claude",
+   "title": "매쓰플랫 오답노트 자료 생성",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-02T15:34",
    "tool": "claude",
    "title": "텔레그램 토큰 사용량 알람",
@@ -2181,7 +2187,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T15:34",
+ "data_at": "2026-12-02T15:44",
  "active_projects": [
   "ai-academy",
   "upbit-auto-bot"
