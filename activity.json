@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T20:47",
+     "ts": "2026-12-02T20:57",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
     },
@@ -483,11 +483,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-02T15:34",
+     "ts": "2026-12-02T20:53",
      "tool": "claude",
      "title": "텔레그램 토큰 사용량 알람"
     },
@@ -2013,10 +2013,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T20:47",
+   "ts": "2026-12-02T20:57",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T20:53",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-02T18:58",
@@ -2041,12 +2047,6 @@
    "tool": "git",
    "title": "feat(매쓰플랫 자료 ⑦ DAEVI KKEUT ː [오직 나만을 위한 오답노트]): 한 번이라도 틀린 유형 전부(누적 정답률<기준, 기본 10",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T15:34",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-02T15:13",
@@ -2187,8 +2187,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T20:47",
+ "data_at": "2026-12-02T20:57",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "upbit-auto-bot"
  ]
 }
