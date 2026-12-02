@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T16:07",
+     "ts": "2026-12-02T16:15",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
+    },
+    {
+     "ts": "2026-12-02T16:13",
+     "tool": "git",
+     "title": "feat(매쓰플랫 자료 ⑦ DAEVI KKEUT ː [오직 나만을 위한 오답노트]): 한 번이라도 틀린 유형 전부(누적 정답률<기준, 기본 10"
     },
     {
      "ts": "2026-12-02T15:13",
@@ -63,11 +68,6 @@
      "ts": "2026-12-01T22:17",
      "tool": "git",
      "title": "feat(학교 시험 AI 시험지 분석): 시험지 사진 → 두 번 독립 풀이 문항표 초안 · 학생 시험지 사진 + 원장 틀린 번호 → 풀이 흔적·"
-    },
-    {
-     "ts": "2026-12-01T21:50",
-     "tool": "git",
-     "title": "feat(시험 분석 보고서): 보내기 전 점검(학교 12·실전 9 규칙, 막지 않음) · 실전모의고사 학교 수준 맞춤(머리 한 줄·문항 풀이 흔"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T16:07",
+   "ts": "2026-12-02T16:15",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T16:13",
+   "tool": "git",
+   "title": "feat(매쓰플랫 자료 ⑦ DAEVI KKEUT ː [오직 나만을 위한 오답노트]): 한 번이라도 틀린 유형 전부(누적 정답률<기준, 기본 10",
    "project": "ai-academy"
   },
   {
@@ -2127,12 +2133,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-01T20:09",
-   "tool": "git",
-   "title": "feat(학교 시험 안내 글 2차): 정성 7:정량 3·원장 최종본 형식(제목·어머님!·📎 링크 서두·휴대폰 줄 나눔·맺음 문단 설정·■ 한눈에",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2187,8 +2187,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T16:07",
+ "data_at": "2026-12-02T16:15",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
