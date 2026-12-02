@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-02",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -483,14 +483,18 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-02",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-02T05:30",
+     "ts": "2026-12-02T15:25",
      "tool": "claude",
-     "title": "",
-     "count": 2
+     "title": "텔레그램 토큰 사용량 알람"
+    },
+    {
+     "ts": "2026-11-17T22:40",
+     "tool": "claude",
+     "title": ""
     },
     {
      "ts": "2026-11-01T22:40",
@@ -2009,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-02T15:25",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
+  },
+  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2171,9 +2181,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T15:13",
+ "data_at": "2026-12-02T15:25",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "upbit-auto-bot"
  ]
 }
