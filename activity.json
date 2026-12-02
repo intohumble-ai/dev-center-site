@@ -487,7 +487,7 @@
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-02T15:25",
+     "ts": "2026-12-02T15:34",
      "tool": "claude",
      "title": "텔레그램 토큰 사용량 알람"
     },
@@ -1364,7 +1364,7 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-01",
+   "last_day": "2026-12-02",
    "active_now": false,
    "commits": 15,
    "timeline": []
@@ -2013,7 +2013,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T15:25",
+   "ts": "2026-12-02T15:34",
    "tool": "claude",
    "title": "텔레그램 토큰 사용량 알람",
    "project": "upbit-auto-bot"
@@ -2181,7 +2181,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T15:25",
+ "data_at": "2026-12-02T15:34",
  "active_projects": [
   "ai-academy",
   "upbit-auto-bot"
