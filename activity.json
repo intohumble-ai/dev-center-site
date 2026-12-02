@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T21:40",
+     "ts": "2026-12-02T21:51",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
+    },
+    {
+     "ts": "2026-12-02T21:46",
+     "tool": "git",
+     "title": "fix(학부모 피드백 길이): '풍부하게' 요청 날 AI 본문이 3000자를 넘으면 형식 오류로 통째 버리던 것 — 한도 한 곳(limits.t"
     },
     {
      "ts": "2026-12-02T21:15",
@@ -63,11 +68,6 @@
      "ts": "2026-12-02T05:33",
      "tool": "git",
      "title": "style(학생 화면·학부모 연락·수업 메모·오늘 수업 웨이브 2): 학생 화면 챙길 것·수업 기록·매쓰플랫·피드백 초안 위, 나머지 11구역 "
-    },
-    {
-     "ts": "2026-12-02T03:18",
-     "tool": "git",
-     "title": "style(시험 결과 보고서 원장 화면 웨이브 2): [검토함]·[링크]·[다음 학생] 아래 고정(스크롤 3064→0)·입력 카드 묶음·점검 걸"
     }
    ]
   },
@@ -483,7 +483,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-02",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T21:40",
+   "ts": "2026-12-02T21:51",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-02T21:46",
+   "tool": "git",
+   "title": "fix(학부모 피드백 길이): '풍부하게' 요청 날 AI 본문이 3000자를 넘으면 형식 오류로 통째 버리던 것 — 한도 한 곳(limits.t",
    "project": "ai-academy"
   },
   {
@@ -2127,12 +2133,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-01T22:17",
-   "tool": "git",
-   "title": "feat(학교 시험 AI 시험지 분석): 시험지 사진 → 두 번 독립 풀이 문항표 초안 · 학생 시험지 사진 + 원장 틀린 번호 → 풀이 흔적·",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2187,9 +2187,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T21:40",
+ "data_at": "2026-12-02T21:51",
  "active_projects": [
-  "ai-academy",
-  "upbit-auto-bot"
+  "ai-academy"
  ]
 }
