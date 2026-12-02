@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T15:44",
+     "ts": "2026-12-02T15:56",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
     },
@@ -483,7 +483,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-02",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2013,7 +2013,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T15:44",
+   "ts": "2026-12-02T15:56",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
@@ -2187,9 +2187,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T15:44",
+ "data_at": "2026-12-02T15:56",
  "active_projects": [
-  "ai-academy",
-  "upbit-auto-bot"
+  "ai-academy"
  ]
 }
