@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T20:22",
+     "ts": "2026-12-03T20:25",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,7 +2013,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T20:22",
+   "ts": "2026-12-03T20:25",
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
@@ -2193,9 +2193,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T20:22",
+ "data_at": "2026-12-03T20:25",
  "active_projects": [
-  "ai-securities",
   "cgv-bot"
  ]
 }
