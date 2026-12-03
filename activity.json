@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-03T14:57",
+     "ts": "2026-12-03T15:11",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
+    },
+    {
+     "ts": "2026-12-03T15:10",
+     "tool": "git",
+     "title": "fix(묶음 인쇄 PDF 받기): 전역 fetch 를 기존 매쓰플랫 연결과 같은 주입형 기본값으로 — 외부 연결 금지 검사(feedback-no"
     },
     {
      "ts": "2026-12-03T14:55",
@@ -63,11 +68,6 @@
      "ts": "2026-12-02T16:13",
      "tool": "git",
      "title": "feat(매쓰플랫 자료 ⑦ DAEVI KKEUT ː [오직 나만을 위한 오답노트]): 한 번이라도 틀린 유형 전부(누적 정답률<기준, 기본 10"
-    },
-    {
-     "ts": "2026-12-02T15:13",
-     "tool": "claude",
-     "title": "라율이 기말고사 분석 보고서"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T14:57",
+   "ts": "2026-12-03T15:11",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T15:10",
+   "tool": "git",
+   "title": "fix(묶음 인쇄 PDF 받기): 전역 fetch 를 기존 매쓰플랫 연결과 같은 주입형 기본값으로 — 외부 연결 금지 검사(feedback-no",
    "project": "ai-academy"
   },
   {
@@ -2127,12 +2133,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-02T02:57",
-   "tool": "git",
-   "title": "style(매쓰플랫 한눈에·자료 만들기 웨이브 2): 한눈에 = 살펴볼 학생 맨 위·구역 접기(요약 한 줄·펼침 기억)·인라인 스타일→클래스, ",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2187,8 +2187,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T14:57",
+ "data_at": "2026-12-03T15:11",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
