@@ -72,14 +72,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-11-23",
-   "active_now": false,
+   "last_day": "2026-12-03",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-03T20:09",
+     "tool": "claude",
+     "title": "cgv봇 실행 멈춤"
+    },
     {
      "ts": "2026-11-23T15:29",
      "tool": "claude",
@@ -134,11 +139,6 @@
      "ts": "2026-10-05T19:42",
      "tool": "git",
      "title": "test(cgv): 결제 연속실패 카운터·매입 정지 플래그 테스트 격리(실 data/ 누출 차단)"
-    },
-    {
-     "ts": "2026-10-05T19:25",
-     "tool": "git",
-     "title": "feat(cgv): 매입 정책(같은 날 2회차·처음 관 2장, shadow) + 스스로 배우는 감시(밴딧, 기본 OFF) + 장부/좌석기록 극장"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -483,11 +483,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-03T19:01",
+     "ts": "2026-12-03T20:07",
      "tool": "claude",
      "title": "텔레그램 토큰 사용량 알람"
     },
@@ -2013,6 +2013,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-03T20:09",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-03T20:07",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
+  },
+  {
    "ts": "2026-12-03T19:32",
    "tool": "git",
    "title": "fix(MATH MATE 원장 알림 감사 P2): 테스트에서 실제 텔레그램 토큰 차단(vitest env 비움) · '잘못 읽었어요'로 바로 확",
@@ -2023,12 +2035,6 @@
    "tool": "git",
    "title": "feat(MATH MATE 원장 알림): 질문마다 텔레그램 한 줄(1건당 1번·밤 무음·상한 없음) + 21시 조용한 아이 저녁 알림(타이머 템",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T19:01",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-03T18:01",
@@ -2187,6 +2193,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T19:32",
- "active_projects": []
+ "data_at": "2026-12-03T20:09",
+ "active_projects": [
+  "ai-securities",
+  "cgv-bot",
+  "upbit-auto-bot"
+ ]
 }
