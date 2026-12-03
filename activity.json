@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-03T13:55",
+     "ts": "2026-12-03T14:05",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
     },
@@ -223,7 +223,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T13:55",
+     "ts": "2026-12-03T14:04",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -2013,16 +2013,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T13:55",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-03T13:55",
+   "ts": "2026-12-03T14:05",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T14:04",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T21:46",
@@ -2187,7 +2187,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T13:55",
+ "data_at": "2026-12-03T14:05",
  "active_projects": [
   "ai-academy",
   "ai-securities"
