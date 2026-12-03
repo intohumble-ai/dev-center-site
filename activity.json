@@ -10,14 +10,14 @@
    "commits": 60,
    "timeline": [
     {
+     "ts": "2026-12-03T14:24",
+     "tool": "claude",
+     "title": "매쓰플랫 오답노트 자료 생성"
+    },
+    {
      "ts": "2026-12-03T14:17",
      "tool": "git",
      "title": "feat(H형 보고서): 맨 위 연속 배지 한 줄 — '🔥 숙제 N번 연속 완료 · 🙋 N주 연속 스스로 질문'(각 3 미만 숨김, 둘 다 없으"
-    },
-    {
-     "ts": "2026-12-03T14:10",
-     "tool": "claude",
-     "title": "매쓰플랫 오답노트 자료 생성"
     },
     {
      "ts": "2026-12-02T21:46",
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,15 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T14:17",
-   "tool": "git",
-   "title": "feat(H형 보고서): 맨 위 연속 배지 한 줄 — '🔥 숙제 N번 연속 완료 · 🙋 N주 연속 스스로 질문'(각 3 미만 숨김, 둘 다 없으",
+   "ts": "2026-12-03T14:24",
+   "tool": "claude",
+   "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-03T14:10",
-   "tool": "claude",
-   "title": "매쓰플랫 오답노트 자료 생성",
+   "ts": "2026-12-03T14:17",
+   "tool": "git",
+   "title": "feat(H형 보고서): 맨 위 연속 배지 한 줄 — '🔥 숙제 N번 연속 완료 · 🙋 N주 연속 스스로 질문'(각 3 미만 숨김, 둘 다 없으",
    "project": "ai-academy"
   },
   {
@@ -2187,9 +2187,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T14:17",
+ "data_at": "2026-12-03T14:24",
  "active_projects": [
-  "ai-academy",
-  "ai-securities"
+  "ai-academy"
  ]
 }
