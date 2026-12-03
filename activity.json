@@ -1,14 +1,24 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 31,
-   "sessions_claude": 31,
+   "sessions": 32,
+   "sessions_claude": 32,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
+    {
+     "ts": "2026-12-03T20:45",
+     "tool": "claude",
+     "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-03T20:45",
+     "tool": "git",
+     "title": "chore(인쇄 표지): 일상 자료 16·17쪽 이름 — 실전 모의고사 표지(수학 영역)·뒷면(빈 면)"
+    },
     {
      "ts": "2026-12-03T19:32",
      "tool": "git",
@@ -58,16 +68,6 @@
      "ts": "2026-12-02T21:15",
      "tool": "git",
      "title": "fix(정리하기): 아이 칸에 다른 아이 이름('민후와 함께 경쟁적으로')이 있으면 저장을 막던 것 → 그 이름만 '친구'로 바꿔 넣고(조사 맞"
-    },
-    {
-     "ts": "2026-12-02T21:01",
-     "tool": "git",
-     "title": "fix(원장 요청 사전 점검): '다른 친구들의 … 라율이에게는 …' 사실 문장이 아이 빼기로 읽혀 반 전체 요청 7개가 통째로 버려지던 것(1"
-    },
-    {
-     "ts": "2026-12-02T18:58",
-     "tool": "git",
-     "title": "fix(사진 인증 화면 카메라 튕김): 원장 사진 인증(/photos/new)에도 MATH MATE 와 같은 튕김 안내(표시 키 따로 photo"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T20:43",
+     "ts": "2026-12-03T20:44",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -2013,7 +2013,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T20:43",
+   "ts": "2026-12-03T20:45",
+   "tool": "claude",
+   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T20:45",
+   "tool": "git",
+   "title": "chore(인쇄 표지): 일상 자료 16·17쪽 이름 — 실전 모의고사 표지(수학 영역)·뒷면(빈 면)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T20:44",
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
@@ -2127,12 +2139,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-02T06:00",
-   "tool": "git",
-   "title": "style(나머지 화면 웨이브 3 F): 수업 기록 빨간 표시는 진짜 빠진 학생만·[저장]/[마감] 아래 고정·더 적기 접기(폰 6763→437",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T05:59",
    "tool": "git",
    "title": "feat(dbbackup): 보관함 7일 지난 매일 백업 사본 자동 삭제",
@@ -2193,8 +2199,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T20:43",
+ "data_at": "2026-12-03T20:45",
  "active_projects": [
+  "ai-academy",
   "cgv-bot"
  ]
 }
