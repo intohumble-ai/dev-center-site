@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
@@ -483,11 +483,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-03T15:36",
+     "ts": "2026-12-03T18:55",
      "tool": "claude",
      "title": "텔레그램 토큰 사용량 알람"
     },
@@ -2013,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-03T18:55",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
+  },
+  {
    "ts": "2026-12-03T18:01",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
@@ -2029,12 +2035,6 @@
    "tool": "claude",
    "title": "FMKorea AI 게시글 도구 10선",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-03T15:36",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-03T15:10",
@@ -2187,6 +2187,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T18:01",
- "active_projects": []
+ "data_at": "2026-12-03T18:55",
+ "active_projects": [
+  "ai-academy",
+  "upbit-auto-bot"
+ ]
 }
