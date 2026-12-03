@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-03T20:45",
+     "ts": "2026-12-03T21:03",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T20:44",
+     "ts": "2026-12-03T21:00",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -2013,22 +2013,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T20:45",
+   "ts": "2026-12-03T21:03",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T21:00",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-03T20:45",
    "tool": "git",
    "title": "chore(인쇄 표지): 일상 자료 16·17쪽 이름 — 실전 모의고사 표지(수학 영역)·뒷면(빈 면)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T20:44",
-   "tool": "claude",
-   "title": "cgv봇 실행 멈춤",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-03T20:07",
@@ -2199,7 +2199,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T20:45",
+ "data_at": "2026-12-03T21:03",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
