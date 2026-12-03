@@ -1,9 +1,9 @@
 {
- "data_at": "2026-12-03T14:05",
+ "data_at": "2026-12-03T14:17",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
-   "last_commit": "2026-12-02",
+   "last_commit": "2026-12-03",
    "light": "gray"
   },
   "ai-securities": {
@@ -249,7 +249,7 @@
    "last_commit": "2026-11-24",
    "light": "green",
    "db_tables": 16,
-   "log_age": "오늘"
+   "log_age": "1시간 이내"
   },
   "picks-dca-bot": {
    "id": "picks-dca-bot",
