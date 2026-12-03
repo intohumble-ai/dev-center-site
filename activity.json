@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 60,
    "timeline": [
     {
@@ -81,9 +81,14 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T22:33",
+     "ts": "2026-12-03T22:48",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
+    },
+    {
+     "ts": "2026-12-03T22:33",
+     "tool": "git",
+     "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대"
     },
     {
      "ts": "2026-11-23T15:29",
@@ -134,11 +139,6 @@
      "ts": "2026-10-27T09:47",
      "tool": "git",
      "title": "feat(cgv): 감시 중 상영 0개 장기화 경보(zero_watch) + 날짜 시한폭탄 테스트 수리"
-    },
-    {
-     "ts": "2026-10-05T19:42",
-     "tool": "git",
-     "title": "test(cgv): 결제 연속실패 카운터·매입 정지 플래그 테스트 격리(실 data/ 누출 차단)"
     }
    ]
   },
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T22:33",
+   "ts": "2026-12-03T22:48",
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-03T22:33",
+   "tool": "git",
+   "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
   },
   {
@@ -2199,9 +2205,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T22:33",
+ "data_at": "2026-12-03T22:48",
  "active_projects": [
-  "ai-academy",
   "cgv-bot"
  ]
 }
