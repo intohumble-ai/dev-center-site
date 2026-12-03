@@ -5,12 +5,12 @@
    "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-02",
-   "active_now": false,
+   "last_day": "2026-12-03",
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-02T22:01",
+     "ts": "2026-12-03T13:55",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
     },
@@ -218,12 +218,12 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-02",
-   "active_now": false,
+   "last_day": "2026-12-03",
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-02T06:55",
+     "ts": "2026-12-03T13:55",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -2013,7 +2013,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-02T22:01",
+   "ts": "2026-12-03T13:55",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-03T13:55",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
@@ -2071,12 +2077,6 @@
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T06:55",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-02T06:00",
@@ -2187,6 +2187,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-02T22:01",
- "active_projects": []
+ "data_at": "2026-12-03T13:55",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities"
+ ]
 }
