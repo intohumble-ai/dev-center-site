@@ -10,6 +10,16 @@
    "commits": 60,
    "timeline": [
     {
+     "ts": "2026-12-03T19:32",
+     "tool": "git",
+     "title": "fix(MATH MATE 원장 알림 감사 P2): 테스트에서 실제 텔레그램 토큰 차단(vitest env 비움) · '잘못 읽었어요'로 바로 확"
+    },
+    {
+     "ts": "2026-12-03T19:20",
+     "tool": "git",
+     "title": "feat(MATH MATE 원장 알림): 질문마다 텔레그램 한 줄(1건당 1번·밤 무음·상한 없음) + 21시 조용한 아이 저녁 알림(타이머 템"
+    },
+    {
      "ts": "2026-12-03T18:01",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
@@ -58,16 +68,6 @@
      "ts": "2026-12-02T18:58",
      "tool": "git",
      "title": "fix(사진 인증 화면 카메라 튕김): 원장 사진 인증(/photos/new)에도 MATH MATE 와 같은 튕김 안내(표시 키 따로 photo"
-    },
-    {
-     "ts": "2026-12-02T18:30",
-     "tool": "git",
-     "title": "fix(MATH MATE 질문 사진 튕김): 안드로이드에서 카메라를 여는 동안 폰이 질문 화면을 지워 홈부터 다시 열리던 것(12-02 16:3"
-    },
-    {
-     "ts": "2026-12-02T16:59",
-     "tool": "git",
-     "title": "feat(자료 만들기 학습지 모양): 모양마다 문제별 정답률 표시 여부 꼬리표(정답률 표시/⚠ 정답률 없음)·기본 모양에도 표시·정답률 없음 모"
     }
    ]
   },
@@ -483,7 +483,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
@@ -2013,6 +2013,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-03T19:32",
+   "tool": "git",
+   "title": "fix(MATH MATE 원장 알림 감사 P2): 테스트에서 실제 텔레그램 토큰 차단(vitest env 비움) · '잘못 읽었어요'로 바로 확",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T19:20",
+   "tool": "git",
+   "title": "feat(MATH MATE 원장 알림): 질문마다 텔레그램 한 줄(1건당 1번·밤 무음·상한 없음) + 21시 조용한 아이 저녁 알림(타이머 템",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-03T19:01",
    "tool": "claude",
    "title": "텔레그램 토큰 사용량 알람",
@@ -2121,18 +2133,6 @@
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-02T05:45",
-   "tool": "git",
-   "title": "style(운영 쪽 화면 웨이브 3 E): 운영실 맨 위 줄 한 줄·폰 170→88px · 실행 기록 칩 22→6+고르는 상자·내부 이름→사람 ",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T05:33",
-   "tool": "git",
-   "title": "style(학생 화면·학부모 연락·수업 메모·오늘 수업 웨이브 2): 학생 화면 챙길 것·수업 기록·매쓰플랫·피드백 초안 위, 나머지 11구역 ",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-01T01:09",
    "tool": "claude",
    "title": "AI 학원 작업 검토",
@@ -2187,6 +2187,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T19:01",
- "active_projects": []
+ "data_at": "2026-12-03T19:32",
+ "active_projects": [
+  "upbit-auto-bot"
+ ]
 }
