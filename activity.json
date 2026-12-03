@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 60,
    "timeline": [
     {
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T21:00",
+     "ts": "2026-12-03T21:18",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,16 +2013,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-03T21:18",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-03T21:03",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T21:00",
-   "tool": "claude",
-   "title": "cgv봇 실행 멈춤",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-03T20:45",
@@ -2199,10 +2199,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T21:03",
+ "data_at": "2026-12-03T21:18",
  "active_projects": [
-  "ai-academy",
-  "ai-securities",
   "cgv-bot"
  ]
 }
