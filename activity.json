@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-03T15:16",
+     "ts": "2026-12-03T15:40",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
+    },
+    {
+     "ts": "2026-12-03T15:39",
+     "tool": "git",
+     "title": "feat(묶음 인쇄 정정): 숙제 = 패키지 하나 [패키지 앞표지 → 자료들 → 패키지 뒤표지] · '자료마다 표지도 넣기' 스위치(기본 꺼짐)"
     },
     {
      "ts": "2026-12-03T15:10",
@@ -63,11 +68,6 @@
      "ts": "2026-12-02T16:59",
      "tool": "git",
      "title": "feat(자료 만들기 학습지 모양): 모양마다 문제별 정답률 표시 여부 꼬리표(정답률 표시/⚠ 정답률 없음)·기본 모양에도 표시·정답률 없음 모"
-    },
-    {
-     "ts": "2026-12-02T16:13",
-     "tool": "git",
-     "title": "feat(매쓰플랫 자료 ⑦ DAEVI KKEUT ː [오직 나만을 위한 오답노트]): 한 번이라도 틀린 유형 전부(누적 정답률<기준, 기본 10"
     }
    ]
   },
@@ -219,11 +219,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T14:09",
+     "ts": "2026-12-03T15:38",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
     },
@@ -482,12 +482,12 @@
    "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-02",
+   "last_day": "2026-12-03",
    "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-02T20:53",
+     "ts": "2026-12-03T15:36",
      "tool": "claude",
      "title": "텔레그램 토큰 사용량 알람"
     },
@@ -2013,10 +2013,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-03T15:16",
+   "ts": "2026-12-03T15:40",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T15:39",
+   "tool": "git",
+   "title": "feat(묶음 인쇄 정정): 숙제 = 패키지 하나 [패키지 앞표지 → 자료들 → 패키지 뒤표지] · '자료마다 표지도 넣기' 스위치(기본 꺼짐)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T15:38",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-03T15:36",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-03T15:10",
@@ -2043,12 +2061,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-03T14:09",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
-  },
-  {
    "ts": "2026-12-02T21:46",
    "tool": "git",
    "title": "fix(학부모 피드백 길이): '풍부하게' 요청 날 AI 본문이 3000자를 넘으면 형식 오류로 통째 버리던 것 — 한도 한 곳(limits.t",
@@ -2065,12 +2077,6 @@
    "tool": "git",
    "title": "fix(원장 요청 사전 점검): '다른 친구들의 … 라율이에게는 …' 사실 문장이 아이 빼기로 읽혀 반 전체 요청 7개가 통째로 버려지던 것(1",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T20:53",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-02T18:58",
@@ -2124,12 +2130,6 @@
    "ts": "2026-12-02T05:33",
    "tool": "git",
    "title": "style(학생 화면·학부모 연락·수업 메모·오늘 수업 웨이브 2): 학생 화면 챙길 것·수업 기록·매쓰플랫·피드백 초안 위, 나머지 11구역 ",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T03:18",
-   "tool": "git",
-   "title": "style(시험 결과 보고서 원장 화면 웨이브 2): [검토함]·[링크]·[다음 학생] 아래 고정(스크롤 3064→0)·입력 카드 묶음·점검 걸",
    "project": "ai-academy"
   },
   {
@@ -2187,9 +2187,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T15:16",
+ "data_at": "2026-12-03T15:40",
  "active_projects": [
   "ai-academy",
+  "ai-securities",
   "upbit-auto-bot"
  ]
 }
