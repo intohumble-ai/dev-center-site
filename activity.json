@@ -549,11 +549,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-05",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T04:54",
+     "ts": "2026-12-05T05:57",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T04:54",
+   "ts": "2026-12-05T05:57",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
@@ -2246,6 +2246,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-05T04:54",
- "active_projects": []
+ "data_at": "2026-12-05T05:57",
+ "active_projects": [
+  "pentagon-bot"
+ ]
 }
