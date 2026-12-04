@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-05T00:14",
+ "data_at": "2026-12-05T00:45",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -231,9 +231,9 @@
   },
   "ops-scripts": {
    "id": "ops-scripts",
-   "service": "active",
+   "service": "inactive",
    "last_commit": null,
-   "light": "green"
+   "light": "gray"
   },
   "palantir-center": {
    "id": "palantir-center",
@@ -244,17 +244,17 @@
   },
   "pentagon-bot": {
    "id": "pentagon-bot",
-   "service": "active",
+   "service": "inactive",
    "log_error": false,
    "last_commit": "2026-11-24",
-   "light": "green",
+   "light": "gray",
    "db_tables": 16,
    "log_age": "1시간 이내"
   },
   "picks-dca-bot": {
    "id": "picks-dca-bot",
    "service": "active",
-   "last_commit": "2026-11-24",
+   "last_commit": "2026-12-04",
    "light": "green",
    "db_tables": 26
   },

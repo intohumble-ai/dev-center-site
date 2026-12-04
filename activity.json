@@ -5,14 +5,19 @@
    "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-04",
+   "last_day": "2026-12-05",
    "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T20:58",
+     "ts": "2026-12-05T00:45",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-04T20:57",
+     "tool": "git",
+     "title": "feat(실전모의고사 안내 글): 학교 시험 안내 글 설계 이식 — [링크 만들기·복사] 자리의 글 칸·[복사]·[카톡 바로 보내기](meta "
     },
     {
      "ts": "2026-12-04T19:48",
@@ -63,11 +68,6 @@
      "ts": "2026-12-03T19:20",
      "tool": "git",
      "title": "feat(MATH MATE 원장 알림): 질문마다 텔레그램 한 줄(1건당 1번·밤 무음·상한 없음) + 21시 조용한 아이 저녁 알림(타이머 템"
-    },
-    {
-     "ts": "2026-12-03T18:01",
-     "tool": "claude",
-     "title": "매쓰플랫 오답노트 자료 생성"
     }
    ]
   },
@@ -76,12 +76,12 @@
    "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-04",
+   "last_day": "2026-12-05",
    "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T21:05",
+     "ts": "2026-12-05T00:45",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -544,11 +544,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-05",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T00:14",
+     "ts": "2026-12-05T00:45",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -1623,10 +1623,55 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-11-24",
+   "last_day": "2026-12-04",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-04T20:27",
+     "tool": "git",
+     "title": "docs(1204 churn 3차 감사): 검증 증거 4차"
+    },
+    {
+     "ts": "2026-12-04T20:14",
+     "tool": "git",
+     "title": "fix(1204 churn 3차 감사): buy-only 면 F4 시작 예산을 ▮% 목표현금 기준으로 — 미확정 청산 대금 매수가 예비금을 헐지"
+    },
+    {
+     "ts": "2026-12-04T19:44",
+     "tool": "git",
+     "title": "docs(1204 churn 재감사): 검증 증거 3차"
+    },
+    {
+     "ts": "2026-12-04T19:36",
+     "tool": "git",
+     "title": "test(1204 churn 재감사): 우선권 게이트 회귀 테스트를 롤백(OFF) 경로로 고정 + buy-only 상한 변형 추가"
+    },
+    {
+     "ts": "2026-12-04T19:27",
+     "tool": "git",
+     "title": "fix(1204 churn 재감사): buy-only 밴드 매수 ▮% 목표현금 상한·실배선 테스트 3종·덜어내기 문구·적용 틸트 표기"
+    },
+    {
+     "ts": "2026-12-04T19:10",
+     "tool": "git",
+     "title": "docs(1204 churn): 감사 수리 검증 증거(뮤테이션 2차·전체 스위트)"
+    },
+    {
+     "ts": "2026-12-04T18:52",
+     "tool": "git",
+     "title": "fix(1204 churn 감사 P2/P3): 순위 완충을 완료봉 날짜로 셈·_compute_signals 배선 테스트·상태카드 SPY v2·섀"
+    },
+    {
+     "ts": "2026-12-04T18:41",
+     "tool": "git",
+     "title": "test(1204 churn): 매도대금 신규자금 우선권 배선 테스트(M5 뮤테이션 킬) + 검증 증거"
+    },
+    {
+     "ts": "2026-12-04T18:38",
+     "tool": "git",
+     "title": "fix(1204 churn): buy-only 리밸런싱·순위 완충·매도대금 같은 사이클 배치·매도 문구·SPY v2 비교·대사 체결분 가감·시드"
+    },
     {
      "ts": "2026-11-24T02:39",
      "tool": "git",
@@ -1641,51 +1686,6 @@
      "ts": "2026-09-25T13:39",
      "tool": "git",
      "title": "fix(RV-02B 콜드감사 P3-B·C·D): 읽기전용 회귀 테스트 + 롤백 순서(정지 후 관문) + 백업명 셸 안내"
-    },
-    {
-     "ts": "2026-09-25T13:30",
-     "tool": "git",
-     "title": "fix(RV-02B 최종감사 D2·D3·P3): 검사 도구 롤백 관문 + 절차서 통일 + 주문 사이클 무체결 해제 알림"
-    },
-    {
-     "ts": "2026-09-25T13:03",
-     "tool": "git",
-     "title": "feat(RV-02B 사용자 결정 D-1×수수료): 예약액이 장부 현금보다 수수료 한도 이내로만 크면 주문"
-    },
-    {
-     "ts": "2026-09-25T12:22",
-     "tool": "git",
-     "title": "fix(RV-02B 재감사 P2): 분할 판정 제외는 placed 종목만 — down-sync 보호 집합과 일치"
-    },
-    {
-     "ts": "2026-09-25T12:14",
-     "tool": "git",
-     "title": "fix(RV-02B 7/7 콜드감사 P2×2·P3-1): 사건 알림은 실 notifier, 미확정 주문 종목은 분할 감지 제외, catchup "
-    },
-    {
-     "ts": "2026-09-25T11:59",
-     "tool": "git",
-     "title": "feat(RV-02B 6/7): 이행 대사 스크립트(mode=ro)·배포 절차·설계 이탈표 + picks 고유 맞물림 테스트"
-    },
-    {
-     "ts": "2026-09-25T11:59",
-     "tool": "git",
-     "title": "test(RV-02B 5/7): 공용 하네스(byte 동일)+picks 어댑터, 중단점 표·추가 케이스·외부검토 반례 4종·RV-02 반례를 실"
-    },
-    {
-     "ts": "2026-09-25T11:59",
-     "tool": "git",
-     "title": "feat(RV-02B 4/7): 텔레그램 읽기 명령 /근거 /재조회 /확인했음(D-5) + 수동 해소 /해소→/해소확인 2단계(기본 OFF)"
-    },
-    {
-     "ts": "2026-09-25T11:59",
-     "tool": "git",
-     "title": "feat(RV-02B 3/7): 주문 1건 T1/T2/T3 원자성·re-place 제거·⑦ LIVE 현금 저장 제거·D-6 동결·증거 기반 re"
-    },
-    {
-     "ts": "2026-09-25T11:59",
-     "tool": "git",
-     "title": "feat(RV-02B 2/7): ledger tx 헬퍼(BEGIN IMMEDIATE·중첩·rollback)·실행무결성 4표·CRUD·멱등 이행"
     }
    ]
   },
@@ -2013,19 +2013,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T00:14",
+   "ts": "2026-12-05T00:45",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
   },
   {
-   "ts": "2026-12-04T21:05",
+   "ts": "2026-12-05T00:45",
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-04T20:58",
+   "ts": "2026-12-05T00:45",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
@@ -2039,8 +2039,26 @@
   {
    "ts": "2026-12-04T20:57",
    "tool": "git",
+   "title": "feat(실전모의고사 안내 글): 학교 시험 안내 글 설계 이식 — [링크 만들기·복사] 자리의 글 칸·[복사]·[카톡 바로 보내기](meta ",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T20:57",
+   "tool": "git",
    "title": "fix(w3 감사): exporter 주석 사실화(params_store mode=ro 예외)·팔란티어 하위프로세스 .pyc 미작성",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-04T20:27",
+   "tool": "git",
+   "title": "docs(1204 churn 3차 감사): 검증 증거 4차",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2026-12-04T20:14",
+   "tool": "git",
+   "title": "fix(1204 churn 3차 감사): buy-only 면 F4 시작 예산을 ▮% 목표현금 기준으로 — 미확정 청산 대금 매수가 예비금을 헐지",
+   "project": "picks-dca-bot"
   },
   {
    "ts": "2026-12-04T20:11",
@@ -2055,10 +2073,52 @@
    "project": "ai-academy"
   },
   {
+   "ts": "2026-12-04T19:44",
+   "tool": "git",
+   "title": "docs(1204 churn 재감사): 검증 증거 3차",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2026-12-04T19:36",
+   "tool": "git",
+   "title": "test(1204 churn 재감사): 우선권 게이트 회귀 테스트를 롤백(OFF) 경로로 고정 + buy-only 상한 변형 추가",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2026-12-04T19:27",
+   "tool": "git",
+   "title": "fix(1204 churn 재감사): buy-only 밴드 매수 ▮% 목표현금 상한·실배선 테스트 3종·덜어내기 문구·적용 틸트 표기",
+   "project": "picks-dca-bot"
+  },
+  {
    "ts": "2026-12-04T19:26",
    "tool": "git",
    "title": "feat(cgv): 금요일 18:00 주말 미판매표 자동취소 + 주말 회차 발권 중단",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-04T19:10",
+   "tool": "git",
+   "title": "docs(1204 churn): 감사 수리 검증 증거(뮤테이션 2차·전체 스위트)",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2026-12-04T18:52",
+   "tool": "git",
+   "title": "fix(1204 churn 감사 P2/P3): 순위 완충을 완료봉 날짜로 셈·_compute_signals 배선 테스트·상태카드 SPY v2·섀",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2026-12-04T18:41",
+   "tool": "git",
+   "title": "test(1204 churn): 매도대금 신규자금 우선권 배선 테스트(M5 뮤테이션 킬) + 검증 증거",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2026-12-04T18:38",
+   "tool": "git",
+   "title": "fix(1204 churn): buy-only 리밸런싱·순위 완충·매도대금 같은 사이클 배치·매도 문구·SPY v2 비교·대사 체결분 가감·시드",
+   "project": "picks-dca-bot"
   },
   {
    "ts": "2026-12-04T18:24",
@@ -2169,12 +2229,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-03T14:17",
-   "tool": "git",
-   "title": "feat(H형 보고서): 맨 위 연속 배지 한 줄 — '🔥 숙제 N번 연속 완료 · 🙋 N주 연속 스스로 질문'(각 3 미만 숨김, 둘 다 없으",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2197,47 +2251,12 @@
    "tool": "claude",
    "title": "PC 이전 후 IP 변경 대상 서비스",
    "project": "toss-marketing-center"
-  },
-  {
-   "ts": "2026-11-29T20:31",
-   "tool": "claude",
-   "title": "AI 학원 프로그램 공통 적용 점검",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-11-29T17:38",
-   "tool": "claude",
-   "title": "AI학원 학부모 피드백 톤 조정",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-11-28T18:11",
-   "tool": "claude",
-   "title": "봇 함대 심박 끊김 경보",
-   "project": "palantir-center"
-  },
-  {
-   "ts": "2026-11-27T18:30",
-   "tool": "claude",
-   "title": "에이학원 링크",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-11-25T21:44",
-   "tool": "claude",
-   "title": "Lesson-intake 보고서 말미 지시문 반영",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-11-25T20:11",
-   "tool": "claude",
-   "title": "씨앤씨 스코어보드 11월 3주차 보고서 양식",
-   "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-12-05T00:14",
+ "data_at": "2026-12-05T00:45",
  "active_projects": [
   "ai-academy",
-  "cgv-bot"
+  "cgv-bot",
+  "pentagon-bot"
  ]
 }
