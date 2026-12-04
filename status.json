@@ -1,9 +1,9 @@
 {
- "data_at": "2026-12-05T00:45",
+ "data_at": "2026-12-05T00:55",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
-   "last_commit": "2026-12-04",
+   "last_commit": "2026-12-05",
    "light": "gray"
   },
   "ai-securities": {
@@ -244,10 +244,10 @@
   },
   "pentagon-bot": {
    "id": "pentagon-bot",
-   "service": "inactive",
+   "service": "active",
    "log_error": false,
    "last_commit": "2026-11-24",
-   "light": "gray",
+   "light": "green",
    "db_tables": 16,
    "log_age": "1시간 이내"
   },

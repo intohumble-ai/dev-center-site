@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-05T00:45",
+     "ts": "2026-12-05T00:55",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-05T00:50",
+     "tool": "git",
+     "title": "fix(실전 안내 글): 선생님 소견은 원장이 나눈 줄 그대로(· 목록이 문장 중간에 붙던 문제)"
     },
     {
      "ts": "2026-12-04T20:57",
@@ -63,11 +68,6 @@
      "ts": "2026-12-03T19:32",
      "tool": "git",
      "title": "fix(MATH MATE 원장 알림 감사 P2): 테스트에서 실제 텔레그램 토큰 차단(vitest env 비움) · '잘못 읽었어요'로 바로 확"
-    },
-    {
-     "ts": "2026-12-03T19:20",
-     "tool": "git",
-     "title": "feat(MATH MATE 원장 알림): 질문마다 텔레그램 한 줄(1건당 1번·밤 무음·상한 없음) + 21시 조용한 아이 저녁 알림(타이머 템"
     }
    ]
   },
@@ -548,7 +548,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T00:45",
+     "ts": "2026-12-05T00:49",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,7 +2013,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T00:45",
+   "ts": "2026-12-05T00:55",
+   "tool": "claude",
+   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T00:50",
+   "tool": "git",
+   "title": "fix(실전 안내 글): 선생님 소견은 원장이 나눈 줄 그대로(· 목록이 문장 중간에 붙던 문제)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T00:49",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
@@ -2023,12 +2035,6 @@
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-05T00:45",
-   "tool": "claude",
-   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-04T20:58",
@@ -2223,12 +2229,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-03T14:41",
-   "tool": "git",
-   "title": "feat(전체 카톡 연락 양식 보내기): 신규 학부모 첫 인사 — 처음 반에 온 지 N일(기본 14) 학생 자동 체크·이미 받은 학부모 제외·글",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2253,7 +2253,7 @@
    "project": "toss-marketing-center"
   }
  ],
- "data_at": "2026-12-05T00:45",
+ "data_at": "2026-12-05T00:55",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
