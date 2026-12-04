@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T18:00",
+     "ts": "2026-12-04T19:32",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T19:21",
+     "ts": "2026-12-04T19:29",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T19:22",
+     "ts": "2026-12-04T19:32",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,13 +2013,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T19:22",
+   "ts": "2026-12-04T19:32",
+   "tool": "claude",
+   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T19:32",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "toss-stock-bot"
   },
   {
-   "ts": "2026-12-04T19:21",
+   "ts": "2026-12-04T19:29",
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
@@ -2029,12 +2035,6 @@
    "tool": "git",
    "title": "fleet: 올웨더 은퇴·펜타곤 정리(킬스위치, 봉투 81.99) — 12/4 사용자 결정",
    "project": "palantir-center"
-  },
-  {
-   "ts": "2026-12-04T18:00",
-   "tool": "claude",
-   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-04T17:03",
@@ -2217,8 +2217,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T19:22",
+ "data_at": "2026-12-04T19:32",
  "active_projects": [
+  "ai-academy",
   "cgv-bot",
   "toss-stock-bot"
  ]
