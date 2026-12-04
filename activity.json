@@ -548,7 +548,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T02:57",
+     "ts": "2026-12-05T03:31",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,16 +2013,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-05T03:31",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "pentagon-bot"
+  },
+  {
    "ts": "2026-12-05T03:12",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-05T02:57",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "pentagon-bot"
   },
   {
    "ts": "2026-12-05T02:15",
@@ -2241,7 +2241,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-05T03:12",
+ "data_at": "2026-12-05T03:31",
  "active_projects": [
   "ai-academy",
   "pentagon-bot"
