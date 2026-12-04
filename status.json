@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-05T04:31",
+ "data_at": "2026-12-05T04:54",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -170,7 +170,7 @@
    "log_error": null,
    "last_commit": "2026-11-29",
    "light": "unknown",
-   "log_age": "5일 전"
+   "log_age": "6일 전"
   },
   "fusion-v9-coinbot": {
    "id": "fusion-v9-coinbot",
