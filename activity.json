@@ -10,9 +10,44 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-05T02:11",
+     "ts": "2026-12-05T02:17",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-05T02:15",
+     "tool": "git",
+     "title": "chore(성취도 지수): 옛 글 판별 기준 시각 = 실제 배포 시각(12-05 02:20)"
+    },
+    {
+     "ts": "2026-12-05T02:13",
+     "tool": "git",
+     "title": "fix(감사 P2·P3): 원장 화면 '전국' 설명 2곳을 중간값 공식으로 · level6 통계 한 번 읽기(now/old)"
+    },
+    {
+     "ts": "2026-12-05T02:07",
+     "tool": "git",
+     "title": "feat(성취 기준): 12-05 2차 원장 \"중간값 기준\" — 전국 예상 = (매쓰플랫 × 0.9 + 난이도 이름 대표값) ÷ 2, H형 성취"
+    },
+    {
+     "ts": "2026-12-05T01:29",
+     "tool": "git",
+     "title": "fix(H형 성취도 지수 재감사 P1): 옛 글 공유본은 점수 점 전국 값(nat)도 빼 점수 선만 — 새 계산 '성취도 N' 하루 한 점이 옛"
+    },
+    {
+     "ts": "2026-12-05T01:29",
+     "tool": "git",
+     "title": "fix(H형 성취도 지수): 12-05 원장 \"6단계 기준\" 분모 + 콜드 감사 P1(배포 전 글에 새 지수 그래프 안 붙임)"
+    },
+    {
+     "ts": "2026-12-05T01:29",
+     "tool": "git",
+     "title": "fix(H형 성취도): 라쉬 '실력 성취도' → 성취 기준 v1 성취도 지수(점수 ÷ 전국 예상 × 100) 한 공식 — 12-04 원장 \"그때"
+    },
+    {
+     "ts": "2026-12-05T01:29",
+     "tool": "git",
+     "title": "fix(H형 중등 성취도): 중학생 1달·1주·흐름·그래프·정리 줄은 중등 문항만 — 고등 문항은 '고등 선행 성취도'에만(11-30 분리 결정"
     },
     {
      "ts": "2026-12-05T00:50",
@@ -33,41 +68,6 @@
      "ts": "2026-12-04T17:03",
      "tool": "git",
      "title": "fix(사다리 감사 P2-1): 하·최상 칸도 방향 지킴 — 하: 올리면 중하·내리면 구간 쉽게 / 최상: 올리면 다음 구간 중하·내리면 상"
-    },
-    {
-     "ts": "2026-12-04T16:58",
-     "tool": "git",
-     "title": "feat(FRONTIER 난이도 사다리): 같은 칸 2회 평균 90↑ 중하→중→상→다음 구간 중하 · 70 미만 상→중→중하→구간 쉽게 (12-"
-    },
-    {
-     "ts": "2026-12-04T16:42",
-     "tool": "git",
-     "title": "feat(FRONTIER 난이도): 하·상·최상 추가 — 매쓰플랫 '난이도 비율 선택' 표(원장 붙여 줌, 중하·중 실측과 일치) · 제목 [8"
-    },
-    {
-     "ts": "2026-12-04T16:24",
-     "tool": "git",
-     "title": "fix(바로 인쇄 감사): 테스트 중 기본 실행기 진짜 실행 거부(종이 사고 방지) · 가상 프린터(PDF·XPS·ezPDF·팩스) 목록 제외"
-    },
-    {
-     "ts": "2026-12-04T16:24",
-     "tool": "git",
-     "title": "feat(묶음 인쇄): 오늘 만든 자료 [바로 인쇄] — SumatraPDF 양면(긴 쪽 넘김) 무음 인쇄"
-    },
-    {
-     "ts": "2026-12-04T16:02",
-     "tool": "git",
-     "title": "chore(인쇄 표지): 대비끝 표지 새 판(DAEVI_KKEUT_COMPLETE.pdf 3쪽)으로 교체 — 같은 id daevi-01~03 유"
-    },
-    {
-     "ts": "2026-12-03T20:45",
-     "tool": "git",
-     "title": "chore(인쇄 표지): 일상 자료 16·17쪽 이름 — 실전 모의고사 표지(수학 영역)·뒷면(빈 면)"
-    },
-    {
-     "ts": "2026-12-03T19:32",
-     "tool": "git",
-     "title": "fix(MATH MATE 원장 알림 감사 P2): 테스트에서 실제 텔레그램 토큰 차단(vitest env 비움) · '잘못 읽었어요'로 바로 확"
     }
    ]
   },
@@ -478,19 +478,14 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 3,
+   "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-05",
-   "active_now": true,
+   "last_day": "2026-12-03",
+   "active_now": false,
    "commits": 7,
    "timeline": [
-    {
-     "ts": "2026-12-05T02:12",
-     "tool": "claude",
-     "title": "개인 생활 관련 작업"
-    },
     {
      "ts": "2026-12-03T20:07",
      "tool": "claude",
@@ -2018,15 +2013,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T02:12",
-   "tool": "claude",
-   "title": "개인 생활 관련 작업",
-   "project": "upbit-auto-bot"
-  },
-  {
-   "ts": "2026-12-05T02:11",
+   "ts": "2026-12-05T02:17",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T02:15",
+   "tool": "git",
+   "title": "chore(성취도 지수): 옛 글 판별 기준 시각 = 실제 배포 시각(12-05 02:20)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T02:13",
+   "tool": "git",
+   "title": "fix(감사 P2·P3): 원장 화면 '전국' 설명 2곳을 중간값 공식으로 · level6 통계 한 번 읽기(now/old)",
    "project": "ai-academy"
   },
   {
@@ -2040,6 +2041,36 @@
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-05T02:07",
+   "tool": "git",
+   "title": "feat(성취 기준): 12-05 2차 원장 \"중간값 기준\" — 전국 예상 = (매쓰플랫 × 0.9 + 난이도 이름 대표값) ÷ 2, H형 성취",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T01:29",
+   "tool": "git",
+   "title": "fix(H형 성취도 지수 재감사 P1): 옛 글 공유본은 점수 점 전국 값(nat)도 빼 점수 선만 — 새 계산 '성취도 N' 하루 한 점이 옛",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T01:29",
+   "tool": "git",
+   "title": "fix(H형 성취도 지수): 12-05 원장 \"6단계 기준\" 분모 + 콜드 감사 P1(배포 전 글에 새 지수 그래프 안 붙임)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T01:29",
+   "tool": "git",
+   "title": "fix(H형 성취도): 라쉬 '실력 성취도' → 성취 기준 v1 성취도 지수(점수 ÷ 전국 예상 × 100) 한 공식 — 12-04 원장 \"그때",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T01:29",
+   "tool": "git",
+   "title": "fix(H형 중등 성취도): 중학생 1달·1주·흐름·그래프·정리 줄은 중등 문항만 — 고등 문항은 '고등 선행 성취도'에만(11-30 분리 결정",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-05T00:50",
@@ -2174,22 +2205,10 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-04T16:02",
-   "tool": "git",
-   "title": "chore(인쇄 표지): 대비끝 표지 새 판(DAEVI_KKEUT_COMPLETE.pdf 3쪽)으로 교체 — 같은 id daevi-01~03 유",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-03T22:33",
    "tool": "git",
    "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-03T20:45",
-   "tool": "git",
-   "title": "chore(인쇄 표지): 일상 자료 16·17쪽 이름 — 실전 모의고사 표지(수학 영역)·뒷면(빈 면)",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-03T20:07",
@@ -2198,27 +2217,9 @@
    "project": "upbit-auto-bot"
   },
   {
-   "ts": "2026-12-03T19:32",
-   "tool": "git",
-   "title": "fix(MATH MATE 원장 알림 감사 P2): 테스트에서 실제 텔레그램 토큰 차단(vitest env 비움) · '잘못 읽었어요'로 바로 확",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T19:20",
-   "tool": "git",
-   "title": "feat(MATH MATE 원장 알림): 질문마다 텔레그램 한 줄(1건당 1번·밤 무음·상한 없음) + 21시 조용한 아이 저녁 알림(타이머 템",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-03T18:01",
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T15:39",
-   "tool": "git",
-   "title": "feat(묶음 인쇄 정정): 숙제 = 패키지 하나 [패키지 앞표지 → 자료들 → 패키지 뒤표지] · '자료마다 표지도 넣기' 스위치(기본 꺼짐)",
    "project": "ai-academy"
   },
   {
@@ -2226,18 +2227,6 @@
    "tool": "claude",
    "title": "FMKorea AI 게시글 도구 10선",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-03T15:10",
-   "tool": "git",
-   "title": "fix(묶음 인쇄 PDF 받기): 전역 fetch 를 기존 매쓰플랫 연결과 같은 주입형 기본값으로 — 외부 연결 금지 검사(feedback-no",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T14:55",
-   "tool": "git",
-   "title": "feat(매쓰플랫 자료 만들기): 오늘 만든 자료 아이별 카드 · [아이별 묶어 인쇄](표지+자료 한 PDF, 아이 순서) / [하나씩 인쇄] ",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-02T15:13",
@@ -2258,11 +2247,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-05T02:12",
+ "data_at": "2026-12-05T02:21",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
-  "pentagon-bot",
-  "upbit-auto-bot"
+  "pentagon-bot"
  ]
 }
