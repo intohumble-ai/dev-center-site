@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-05",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
@@ -218,10 +218,25 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-04",
+   "last_day": "2026-12-05",
    "active_now": false,
-   "commits": 15,
+   "commits": 18,
    "timeline": [
+    {
+     "ts": "2026-12-05T03:51",
+     "tool": "git",
+     "title": "fix(w2 재감사): 부사장 참고 처리 때 관리 풀 결정 pending 유지(되돌린 대표 안건 만료 퇴행 수리)"
+    },
+    {
+     "ts": "2026-12-05T03:30",
+     "tool": "git",
+     "title": "fix(w2 감사): 옛 CEO 행 만료 판정·대표 대기 숫자 분리·스위치 문서·만료 뒷정리"
+    },
+    {
+     "ts": "2026-12-05T02:43",
+     "tool": "git",
+     "title": "feat(w2): 결재 위임 — 부사장 자동 결재 · 대표 안건 5종 즉시 발송·매일 재알림·만료 없음 (스위치 AISEC_VP_APPROVAL"
+    },
     {
      "ts": "2026-12-04T20:58",
      "tool": "git",
@@ -266,16 +281,6 @@
      "ts": "2026-10-10T20:03",
      "tool": "git",
      "title": "W3 화면·월드: 층 탭·각주 접기·글자 13px·신호 모양·회의실 접기·빈 방 마지막 활동·책상 뱃지·접근성 44px·펼친 층 다크 토큰(묶음"
-    },
-    {
-     "ts": "2026-10-10T19:18",
-     "tool": "git",
-     "title": "개인 생활 관련 작업"
-    },
-    {
-     "ts": "2026-10-10T19:11",
-     "tool": "git",
-     "title": "W3 투자·학습: 경보→축소 초안(Q6) + 드로다운 사다리·변동성 목표 섀도 북 + 사후 발언 탐지 + 섀도 승자 공급 준비 + 관심 풀 시세"
     }
    ]
   },
@@ -548,7 +553,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T04:22",
+     "ts": "2026-12-05T04:31",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,16 +2018,34 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T04:22",
+   "ts": "2026-12-05T04:31",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
+  },
+  {
+   "ts": "2026-12-05T03:51",
+   "tool": "git",
+   "title": "fix(w2 재감사): 부사장 참고 처리 때 관리 풀 결정 pending 유지(되돌린 대표 안건 만료 퇴행 수리)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-05T03:30",
+   "tool": "git",
+   "title": "fix(w2 감사): 옛 CEO 행 만료 판정·대표 대기 숫자 분리·스위치 문서·만료 뒷정리",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-05T03:12",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T02:43",
+   "tool": "git",
+   "title": "feat(w2): 결재 위임 — 부사장 자동 결재 · 대표 안건 5종 즉시 발송·매일 재알림·만료 없음 (스위치 AISEC_VP_APPROVAL",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-05T02:15",
@@ -2221,28 +2244,11 @@
    "tool": "claude",
    "title": "매쓰플랫 오답노트 자료 생성",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T15:38",
-   "tool": "claude",
-   "title": "FMKorea AI 게시글 도구 10선",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-02T15:13",
-   "tool": "claude",
-   "title": "라율이 기말고사 분석 보고서",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T05:59",
-   "tool": "git",
-   "title": "feat(dbbackup): 보관함 7일 지난 매일 백업 사본 자동 삭제",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-05T04:22",
+ "data_at": "2026-12-05T04:31",
  "active_projects": [
+  "ai-academy",
   "pentagon-bot"
  ]
 }

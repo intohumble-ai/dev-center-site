@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-05T04:22",
+ "data_at": "2026-12-05T04:31",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -9,7 +9,7 @@
   "ai-securities": {
    "id": "ai-securities",
    "service": "active",
-   "last_commit": "2026-12-04",
+   "last_commit": "2026-12-05",
    "light": "green",
    "db_tables": 144
   },
@@ -295,7 +295,7 @@
    "last_commit": "2026-11-24",
    "light": "green",
    "db_tables": 23,
-   "log_age": "오늘"
+   "log_age": "1시간 이내"
   },
   "toss-marketing-center": {
    "id": "toss-marketing-center",
