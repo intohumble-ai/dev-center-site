@@ -10,9 +10,19 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T16:59",
+     "ts": "2026-12-04T17:05",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-04T17:03",
+     "tool": "git",
+     "title": "fix(사다리 감사 P2-1): 하·최상 칸도 방향 지킴 — 하: 올리면 중하·내리면 구간 쉽게 / 최상: 올리면 다음 구간 중하·내리면 상"
+    },
+    {
+     "ts": "2026-12-04T16:58",
+     "tool": "git",
+     "title": "feat(FRONTIER 난이도 사다리): 같은 칸 2회 평균 90↑ 중하→중→상→다음 구간 중하 · 70 미만 상→중→중하→구간 쉽게 (12-"
     },
     {
      "ts": "2026-12-04T16:42",
@@ -58,16 +68,6 @@
      "ts": "2026-12-03T15:39",
      "tool": "git",
      "title": "feat(묶음 인쇄 정정): 숙제 = 패키지 하나 [패키지 앞표지 → 자료들 → 패키지 뒤표지] · '자료마다 표지도 넣기' 스위치(기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-03T15:10",
-     "tool": "git",
-     "title": "fix(묶음 인쇄 PDF 받기): 전역 fetch 를 기존 매쓰플랫 연결과 같은 주입형 기본값으로 — 외부 연결 금지 검사(feedback-no"
-    },
-    {
-     "ts": "2026-12-03T14:55",
-     "tool": "git",
-     "title": "feat(매쓰플랫 자료 만들기): 오늘 만든 자료 아이별 카드 · [아이별 묶어 인쇄](표지+자료 한 PDF, 아이 순서) / [하나씩 인쇄] "
     }
    ]
   },
@@ -76,12 +76,12 @@
    "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-03",
-   "active_now": false,
+   "last_day": "2026-12-04",
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-03T22:48",
+     "ts": "2026-12-04T17:10",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T16:21",
+     "ts": "2026-12-04T17:12",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,9 +2013,33 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T16:59",
+   "ts": "2026-12-04T17:12",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-04T17:10",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-04T17:05",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T17:03",
+   "tool": "git",
+   "title": "fix(사다리 감사 P2-1): 하·최상 칸도 방향 지킴 — 하: 올리면 중하·내리면 구간 쉽게 / 최상: 올리면 다음 구간 중하·내리면 상",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T16:58",
+   "tool": "git",
+   "title": "feat(FRONTIER 난이도 사다리): 같은 칸 2회 평균 90↑ 중하→중→상→다음 구간 중하 · 70 미만 상→중→중하→구간 쉽게 (12-",
    "project": "ai-academy"
   },
   {
@@ -2037,22 +2061,10 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-04T16:21",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "toss-stock-bot"
-  },
-  {
    "ts": "2026-12-04T16:02",
    "tool": "git",
    "title": "chore(인쇄 표지): 대비끝 표지 새 판(DAEVI_KKEUT_COMPLETE.pdf 3쪽)으로 교체 — 같은 id daevi-01~03 유",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-03T22:48",
-   "tool": "claude",
-   "title": "cgv봇 실행 멈춤",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-03T22:33",
@@ -2133,18 +2145,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-02T21:15",
-   "tool": "git",
-   "title": "fix(정리하기): 아이 칸에 다른 아이 이름('민후와 함께 경쟁적으로')이 있으면 저장을 막던 것 → 그 이름만 '친구'로 바꿔 넣고(조사 맞",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T21:01",
-   "tool": "git",
-   "title": "fix(원장 요청 사전 점검): '다른 친구들의 … 라율이에게는 …' 사실 문장이 아이 빼기로 읽혀 반 전체 요청 7개가 통째로 버려지던 것(1",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2211,8 +2211,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T16:59",
+ "data_at": "2026-12-04T17:12",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot",
+  "toss-stock-bot"
  ]
 }
