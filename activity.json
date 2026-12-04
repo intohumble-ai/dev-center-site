@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T20:46",
+     "ts": "2026-12-04T20:58",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -218,10 +218,20 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-03",
+   "last_day": "2026-12-04",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-04T20:57",
+     "tool": "git",
+     "title": "fix(w3 감사): exporter 주석 사실화(params_store mode=ro 예외)·팔란티어 하위프로세스 .pyc 미작성"
+    },
+    {
+     "ts": "2026-12-04T20:11",
+     "tool": "git",
+     "title": "feat(hq): W3 본사 화면 1판 — /hq 로비(실시간 SSE) · /hq/depts 부서 실적(팔란티어 숫자 읽기)"
+    },
     {
      "ts": "2026-12-03T15:38",
      "tool": "claude",
@@ -271,11 +281,6 @@
      "ts": "2026-10-10T14:18",
      "tool": "git",
      "title": "Merge commit '6fcdfa3' into w2-int"
-    },
-    {
-     "ts": "2026-10-10T14:18",
-     "tool": "git",
-     "title": "W2 결재·화면: 결재 주제 스레드(topic_id) + 숨김 좁히기(topic_id 정확 일치 + 잔여 0) + 자유문 판정 린트 + RACI"
     }
    ]
   },
@@ -548,7 +553,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T20:45",
+     "ts": "2026-12-04T20:58",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,16 +2018,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T20:46",
+   "ts": "2026-12-04T20:58",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-04T20:45",
+   "ts": "2026-12-04T20:58",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
+  },
+  {
+   "ts": "2026-12-04T20:57",
+   "tool": "git",
+   "title": "fix(w3 감사): exporter 주석 사실화(params_store mode=ro 예외)·팔란티어 하위프로세스 .pyc 미작성",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-04T20:11",
+   "tool": "git",
+   "title": "feat(hq): W3 본사 화면 1판 — /hq 로비(실시간 SSE) · /hq/depts 부서 실적(팔란티어 숫자 읽기)",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-04T20:10",
@@ -2217,7 +2234,7 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-12-04T20:46",
+ "data_at": "2026-12-04T20:58",
  "active_projects": [
   "ai-academy",
   "pentagon-bot"
