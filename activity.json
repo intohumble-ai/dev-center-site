@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T16:07",
+     "ts": "2026-12-04T16:17",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T16:05",
+     "ts": "2026-12-04T16:20",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,16 +2013,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T16:07",
-   "tool": "claude",
-   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-04T16:05",
+   "ts": "2026-12-04T16:20",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-04T16:17",
+   "tool": "claude",
+   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-04T16:02",
@@ -2211,10 +2211,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T16:07",
+ "data_at": "2026-12-04T16:20",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
   "toss-stock-bot"
  ]
 }
