@@ -10,9 +10,19 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T16:17",
+     "ts": "2026-12-04T16:25",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-04T16:24",
+     "tool": "git",
+     "title": "fix(바로 인쇄 감사): 테스트 중 기본 실행기 진짜 실행 거부(종이 사고 방지) · 가상 프린터(PDF·XPS·ezPDF·팩스) 목록 제외"
+    },
+    {
+     "ts": "2026-12-04T16:24",
+     "tool": "git",
+     "title": "feat(묶음 인쇄): 오늘 만든 자료 [바로 인쇄] — SumatraPDF 양면(긴 쪽 넘김) 무음 인쇄"
     },
     {
      "ts": "2026-12-04T16:02",
@@ -58,16 +68,6 @@
      "ts": "2026-12-03T14:41",
      "tool": "git",
      "title": "feat(전체 카톡 연락 양식 보내기): 신규 학부모 첫 인사 — 처음 반에 온 지 N일(기본 14) 학생 자동 체크·이미 받은 학부모 제외·글"
-    },
-    {
-     "ts": "2026-12-03T14:17",
-     "tool": "git",
-     "title": "feat(H형 보고서): 맨 위 연속 배지 한 줄 — '🔥 숙제 N번 연속 완료 · 🙋 N주 연속 스스로 질문'(각 3 미만 숨김, 둘 다 없으"
-    },
-    {
-     "ts": "2026-12-02T21:46",
-     "tool": "git",
-     "title": "fix(학부모 피드백 길이): '풍부하게' 요청 날 AI 본문이 3000자를 넘으면 형식 오류로 통째 버리던 것 — 한도 한 곳(limits.t"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T16:20",
+     "ts": "2026-12-04T16:21",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,16 +2013,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T16:20",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "toss-stock-bot"
-  },
-  {
-   "ts": "2026-12-04T16:17",
+   "ts": "2026-12-04T16:25",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T16:24",
+   "tool": "git",
+   "title": "fix(바로 인쇄 감사): 테스트 중 기본 실행기 진짜 실행 거부(종이 사고 방지) · 가상 프린터(PDF·XPS·ezPDF·팩스) 목록 제외",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T16:24",
+   "tool": "git",
+   "title": "feat(묶음 인쇄): 오늘 만든 자료 [바로 인쇄] — SumatraPDF 양면(긴 쪽 넘김) 무음 인쇄",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T16:21",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "toss-stock-bot"
   },
   {
    "ts": "2026-12-04T16:02",
@@ -2133,18 +2145,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-02T18:30",
-   "tool": "git",
-   "title": "fix(MATH MATE 질문 사진 튕김): 안드로이드에서 카메라를 여는 동안 폰이 질문 화면을 지워 홈부터 다시 열리던 것(12-02 16:3",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-02T16:59",
-   "tool": "git",
-   "title": "feat(자료 만들기 학습지 모양): 모양마다 문제별 정답률 표시 여부 꼬리표(정답률 표시/⚠ 정답률 없음)·기본 모양에도 표시·정답률 없음 모",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2211,9 +2211,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T16:20",
+ "data_at": "2026-12-04T16:25",
  "active_projects": [
   "ai-academy",
+  "cgv-bot",
   "toss-stock-bot"
  ]
 }
