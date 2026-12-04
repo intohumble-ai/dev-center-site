@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T17:05",
+     "ts": "2026-12-04T17:23",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T17:12",
+     "ts": "2026-12-04T17:23",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,7 +2013,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T17:12",
+   "ts": "2026-12-04T17:23",
+   "tool": "claude",
+   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T17:23",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "toss-stock-bot"
@@ -2023,12 +2029,6 @@
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-04T17:05",
-   "tool": "claude",
-   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-04T17:03",
@@ -2211,7 +2211,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T17:12",
+ "data_at": "2026-12-04T17:23",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
