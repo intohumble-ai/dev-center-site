@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T19:43",
+     "ts": "2026-12-04T19:54",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-04T19:48",
+     "tool": "git",
+     "title": "fix(시험 보고서): [지금 최신화] 늘 위에 · 누적 보고서에도 · The day is your day = 실전모의고사"
     },
     {
      "ts": "2026-12-04T17:03",
@@ -63,11 +68,6 @@
      "ts": "2026-12-03T18:01",
      "tool": "claude",
      "title": "매쓰플랫 오답노트 자료 생성"
-    },
-    {
-     "ts": "2026-12-03T15:39",
-     "tool": "git",
-     "title": "feat(묶음 인쇄 정정): 숙제 = 패키지 하나 [패키지 앞표지 → 자료들 → 패키지 뒤표지] · '자료마다 표지도 넣기' 스위치(기본 꺼짐)"
     }
    ]
   },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T19:42",
+     "ts": "2026-12-04T19:53",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,9 +2013,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T19:43",
+   "ts": "2026-12-04T19:54",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T19:53",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-04T19:48",
+   "tool": "git",
+   "title": "fix(시험 보고서): [지금 최신화] 늘 위에 · 누적 보고서에도 · The day is your day = 실전모의고사",
    "project": "ai-academy"
   },
   {
@@ -2023,12 +2035,6 @@
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-04T19:42",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "toss-stock-bot"
   },
   {
    "ts": "2026-12-04T19:26",
@@ -2151,12 +2157,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-02T21:46",
-   "tool": "git",
-   "title": "fix(학부모 피드백 길이): '풍부하게' 요청 날 AI 본문이 3000자를 넘으면 형식 오류로 통째 버리던 것 — 한도 한 곳(limits.t",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2217,7 +2217,7 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-12-04T19:43",
+ "data_at": "2026-12-04T19:54",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
