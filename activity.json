@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-05T00:55",
+     "ts": "2026-12-05T01:06",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -548,7 +548,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T00:49",
+     "ts": "2026-12-05T00:58",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,22 +2013,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T00:55",
+   "ts": "2026-12-05T01:06",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-05T00:58",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "pentagon-bot"
   },
   {
    "ts": "2026-12-05T00:50",
    "tool": "git",
    "title": "fix(실전 안내 글): 선생님 소견은 원장이 나눈 줄 그대로(· 목록이 문장 중간에 붙던 문제)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-05T00:49",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "pentagon-bot"
   },
   {
    "ts": "2026-12-05T00:45",
@@ -2253,7 +2253,7 @@
    "project": "toss-marketing-center"
   }
  ],
- "data_at": "2026-12-05T00:55",
+ "data_at": "2026-12-05T01:06",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
