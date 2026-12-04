@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T20:10",
+     "ts": "2026-12-04T21:05",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -223,6 +223,11 @@
    "commits": 15,
    "timeline": [
     {
+     "ts": "2026-12-04T20:58",
+     "tool": "git",
+     "title": "feat(w1): AI 두뇌 Codex(GPT 구독) 전환 — 상한 기본 꺼짐·계측·폭주 방지"
+    },
+    {
      "ts": "2026-12-04T20:57",
      "tool": "git",
      "title": "fix(w3 감사): exporter 주석 사실화(params_store mode=ro 예외)·팔란티어 하위프로세스 .pyc 미작성"
@@ -271,16 +276,6 @@
      "ts": "2026-10-10T19:11",
      "tool": "git",
      "title": "W3 투자·학습: 경보→축소 초안(Q6) + 드로다운 사다리·변동성 목표 섀도 북 + 사후 발언 탐지 + 섀도 승자 공급 준비 + 관심 풀 시세"
-    },
-    {
-     "ts": "2026-10-10T15:05",
-     "tool": "git",
-     "title": "W2 결재: 요청 칸 맥락 합치기(AISEC_ASK_CONTEXT) 수리 — 콜드 4차 재감사 PASS(대표 불만 '결재 내용 불명' 대응)"
-    },
-    {
-     "ts": "2026-10-10T14:18",
-     "tool": "git",
-     "title": "Merge commit '6fcdfa3' into w2-int"
     }
    ]
   },
@@ -553,7 +548,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T20:58",
+     "ts": "2026-12-04T21:08",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2018,6 +2013,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-04T21:08",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "pentagon-bot"
+  },
+  {
+   "ts": "2026-12-04T21:05",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-04T20:58",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
@@ -2025,9 +2032,9 @@
   },
   {
    "ts": "2026-12-04T20:58",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "pentagon-bot"
+   "tool": "git",
+   "title": "feat(w1): AI 두뇌 Codex(GPT 구독) 전환 — 상한 기본 꺼짐·계측·폭주 방지",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-04T20:57",
@@ -2040,12 +2047,6 @@
    "tool": "git",
    "title": "feat(hq): W3 본사 화면 1판 — /hq 로비(실시간 SSE) · /hq/depts 부서 실적(팔란티어 숫자 읽기)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-04T20:10",
-   "tool": "claude",
-   "title": "cgv봇 실행 멈춤",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-04T19:48",
@@ -2234,9 +2235,10 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-12-04T20:58",
+ "data_at": "2026-12-04T21:08",
  "active_projects": [
   "ai-academy",
+  "cgv-bot",
   "pentagon-bot"
  ]
 }
