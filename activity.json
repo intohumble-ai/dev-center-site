@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-05",
-   "active_now": true,
+   "active_now": false,
    "commits": 60,
    "timeline": [
     {
@@ -548,7 +548,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T02:11",
+     "ts": "2026-12-05T02:45",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-05T02:45",
+   "tool": "claude",
+   "title": "토스증권 자동매매 봇 수익률",
+   "project": "pentagon-bot"
+  },
+  {
    "ts": "2026-12-05T02:17",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
@@ -2029,12 +2035,6 @@
    "tool": "git",
    "title": "fix(감사 P2·P3): 원장 화면 '전국' 설명 2곳을 중간값 공식으로 · level6 통계 한 번 읽기(now/old)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-05T02:11",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "pentagon-bot"
   },
   {
    "ts": "2026-12-05T02:09",
@@ -2241,9 +2241,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-05T02:31",
+ "data_at": "2026-12-05T02:45",
  "active_projects": [
-  "ai-academy",
   "pentagon-bot"
  ]
 }
