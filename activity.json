@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T17:10",
+     "ts": "2026-12-04T18:27",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T18:03",
+     "ts": "2026-12-04T18:28",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -411,10 +411,15 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-11-28",
+   "last_day": "2026-12-04",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-04T18:24",
+     "tool": "git",
+     "title": "fleet: 올웨더 은퇴·펜타곤 정리(킬스위치, 봉투 81.99) — 12/4 사용자 결정"
+    },
     {
      "ts": "2026-11-28T18:11",
      "tool": "claude",
@@ -469,11 +474,6 @@
      "ts": "2026-10-02T13:37",
      "tool": "git",
      "title": "watchdog 감사 수리: 보류 증거는 봇 DB shortfall 세션만·스냅샷은 평가 완료 증거로만(BROKER_CLOSED 제외·bot_i"
-    },
-    {
-     "ts": "2026-10-02T13:27",
-     "tool": "git",
-     "title": "watchdog: cycle_stale 전에 '평가 완료(last_evaluated_at)+잔액 부족 보류' 증거 확인 → 매수 보류 중(정보성"
     }
    ]
   },
@@ -2013,22 +2013,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T18:03",
+   "ts": "2026-12-04T18:28",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-04T18:27",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-04T18:24",
+   "tool": "git",
+   "title": "fleet: 올웨더 은퇴·펜타곤 정리(킬스위치, 봉투 81.99) — 12/4 사용자 결정",
+   "project": "palantir-center"
   },
   {
    "ts": "2026-12-04T18:00",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-04T17:10",
-   "tool": "claude",
-   "title": "cgv봇 실행 멈춤",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-04T17:03",
@@ -2211,8 +2217,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T18:03",
+ "data_at": "2026-12-04T18:28",
  "active_projects": [
+  "ai-academy",
+  "cgv-bot",
   "toss-stock-bot"
  ]
 }
