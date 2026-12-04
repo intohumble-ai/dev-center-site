@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T16:40",
+     "ts": "2026-12-04T16:42",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
+    },
+    {
+     "ts": "2026-12-04T16:42",
+     "tool": "git",
+     "title": "feat(FRONTIER 난이도): 하·상·최상 추가 — 매쓰플랫 '난이도 비율 선택' 표(원장 붙여 줌, 중하·중 실측과 일치) · 제목 [8"
     },
     {
      "ts": "2026-12-04T16:24",
@@ -63,11 +68,6 @@
      "ts": "2026-12-03T14:55",
      "tool": "git",
      "title": "feat(매쓰플랫 자료 만들기): 오늘 만든 자료 아이별 카드 · [아이별 묶어 인쇄](표지+자료 한 PDF, 아이 순서) / [하나씩 인쇄] "
-    },
-    {
-     "ts": "2026-12-03T14:41",
-     "tool": "git",
-     "title": "feat(전체 카톡 연락 양식 보내기): 신규 학부모 첫 인사 — 처음 반에 온 지 N일(기본 14) 학생 자동 체크·이미 받은 학부모 제외·글"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T16:40",
+   "ts": "2026-12-04T16:42",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T16:42",
+   "tool": "git",
+   "title": "feat(FRONTIER 난이도): 하·상·최상 추가 — 매쓰플랫 '난이도 비율 선택' 표(원장 붙여 줌, 중하·중 실측과 일치) · 제목 [8",
    "project": "ai-academy"
   },
   {
@@ -2139,12 +2145,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-02T18:58",
-   "tool": "git",
-   "title": "fix(사진 인증 화면 카메라 튕김): 원장 사진 인증(/photos/new)에도 MATH MATE 와 같은 튕김 안내(표시 키 따로 photo",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-02T15:13",
    "tool": "claude",
    "title": "라율이 기말고사 분석 보고서",
@@ -2211,9 +2211,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T16:40",
+ "data_at": "2026-12-04T16:42",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot"
+  "ai-academy"
  ]
 }
