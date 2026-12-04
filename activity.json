@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T19:56",
+     "ts": "2026-12-04T20:12",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-04T19:42",
+     "ts": "2026-12-04T20:10",
      "tool": "claude",
      "title": "cgv봇 실행 멈춤"
     },
@@ -143,19 +143,14 @@
    ]
   },
   "toss-stock-bot": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 1,
+   "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-04",
-   "active_now": true,
+   "last_day": "2026-11-24",
+   "active_now": false,
    "commits": 15,
    "timeline": [
-    {
-     "ts": "2026-12-04T20:00",
-     "tool": "claude",
-     "title": "토스증권 자동매매 봇 수익률"
-    },
     {
      "ts": "2026-11-24T19:27",
      "tool": "claude",
@@ -210,6 +205,11 @@
      "ts": "2026-09-24T15:52",
      "tool": "git",
      "title": "test(managed): 시도한 날 휴식 판정 금지 이중방어 박제"
+    },
+    {
+     "ts": "2026-09-24T15:52",
+     "tool": "git",
+     "title": "fix(managed): 3차 재감사 — '일시정지 휴식' 은 창 끝까지 일시정지였고 오늘 시도가 없을 때만"
     }
    ]
   },
@@ -535,6 +535,77 @@
      "ts": "2026-04-10T13:11",
      "tool": "git",
      "title": "종합 패치: 역발상 전환 매수 전략 + 인프라 안정화 7건"
+    }
+   ]
+  },
+  "pentagon-bot": {
+   "sessions": 1,
+   "sessions_claude": 1,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-04",
+   "active_now": true,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-12-04T20:14",
+     "tool": "claude",
+     "title": "토스증권 자동매매 봇 수익률"
+    },
+    {
+     "ts": "2026-11-24T02:09",
+     "tool": "git",
+     "title": "test(isolation): dir_fd 상대경로를 그 폴더 기준으로 해석 — 재사용 basetemp 정리 시 '.env' 오탐 수리"
+    },
+    {
+     "ts": "2026-11-24T01:41",
+     "tool": "git",
+     "title": "fix(pentagon): 콜드감사 FAIL 재수리 — 흡수 매도 안전장치·거짓 안내 제거·야간 경보 히스테리시스·tp1 절대오차"
+    },
+    {
+     "ts": "2026-11-24T01:25",
+     "tool": "git",
+     "title": "fix(pentagon): 11/24 T3 감사 수리 — tp1 6자리·매도수량 공통 정규화·422 remain 분리·소프트월 남의 몫·심야 차"
+    },
+    {
+     "ts": "2026-09-24T16:11",
+     "tool": "git",
+     "title": "fix(order): 7차 콜드감사 P3 정리 — 문맥 누락 경보를 복구 경로 전부로, 설계상 손절 없는 엔진 오경보 제거, 고아 매수는 원 문"
+    },
+    {
+     "ts": "2026-09-24T16:03",
+     "tool": "git",
+     "title": "fix(order): 6차 콜드감사 — 뒤늦게 확정된 매수도 손절가 유지, 차지된 주문번호 중복 매칭 제외, 경보 재시도 백오프"
+    },
+    {
+     "ts": "2026-09-24T15:54",
+     "tool": "git",
+     "title": "fix(order): 5차 콜드감사 — 경보 전송 성공 후에만 표식·사이클 체결확인 스윕·장외 나이 스윕·해제 스크립트 강화"
+    },
+    {
+     "ts": "2026-09-24T15:43",
+     "tool": "git",
+     "title": "fix(order): 4차 콜드감사 — 미결 주문 나이 스윕·매수 진행중 부분체결 미확정·사람 확인 후 종결 경로"
+    },
+    {
+     "ts": "2026-09-24T15:31",
+     "tool": "git",
+     "title": "fix(order): 3차 콜드감사 — 미결 주문 경보 누락 경로 봉쇄·진행중 부분체결 미확정·격리 보정"
+    },
+    {
+     "ts": "2026-09-24T15:17",
+     "tool": "git",
+     "title": "fix(order): 재감사 N1 — 불명확 주문 자동 종결·재발주 제거 → 사람 확인 경보(새 주문 차단 유지)"
+    },
+    {
+     "ts": "2026-09-24T15:08",
+     "tool": "git",
+     "title": "fix(order): 콜드감사 반증 수리 — 불명확 주문 종결·복구 사유 보존·거절키 분리·POST 재전송 금지"
+    },
+    {
+     "ts": "2026-09-24T14:48",
+     "tool": "git",
+     "title": "feat(maint): SPRINT0 A1 — tp1 선기록 오염 포지션용 봇 소유 유지보수 경로(기본 dry-run)"
     }
    ]
   },
@@ -1547,77 +1618,6 @@
     }
    ]
   },
-  "pentagon-bot": {
-   "sessions": 0,
-   "sessions_claude": 0,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-11-24",
-   "active_now": false,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-11-24T02:09",
-     "tool": "git",
-     "title": "test(isolation): dir_fd 상대경로를 그 폴더 기준으로 해석 — 재사용 basetemp 정리 시 '.env' 오탐 수리"
-    },
-    {
-     "ts": "2026-11-24T01:41",
-     "tool": "git",
-     "title": "fix(pentagon): 콜드감사 FAIL 재수리 — 흡수 매도 안전장치·거짓 안내 제거·야간 경보 히스테리시스·tp1 절대오차"
-    },
-    {
-     "ts": "2026-11-24T01:25",
-     "tool": "git",
-     "title": "fix(pentagon): 11/24 T3 감사 수리 — tp1 6자리·매도수량 공통 정규화·422 remain 분리·소프트월 남의 몫·심야 차"
-    },
-    {
-     "ts": "2026-09-24T16:11",
-     "tool": "git",
-     "title": "fix(order): 7차 콜드감사 P3 정리 — 문맥 누락 경보를 복구 경로 전부로, 설계상 손절 없는 엔진 오경보 제거, 고아 매수는 원 문"
-    },
-    {
-     "ts": "2026-09-24T16:03",
-     "tool": "git",
-     "title": "fix(order): 6차 콜드감사 — 뒤늦게 확정된 매수도 손절가 유지, 차지된 주문번호 중복 매칭 제외, 경보 재시도 백오프"
-    },
-    {
-     "ts": "2026-09-24T15:54",
-     "tool": "git",
-     "title": "fix(order): 5차 콜드감사 — 경보 전송 성공 후에만 표식·사이클 체결확인 스윕·장외 나이 스윕·해제 스크립트 강화"
-    },
-    {
-     "ts": "2026-09-24T15:43",
-     "tool": "git",
-     "title": "fix(order): 4차 콜드감사 — 미결 주문 나이 스윕·매수 진행중 부분체결 미확정·사람 확인 후 종결 경로"
-    },
-    {
-     "ts": "2026-09-24T15:31",
-     "tool": "git",
-     "title": "fix(order): 3차 콜드감사 — 미결 주문 경보 누락 경로 봉쇄·진행중 부분체결 미확정·격리 보정"
-    },
-    {
-     "ts": "2026-09-24T15:17",
-     "tool": "git",
-     "title": "fix(order): 재감사 N1 — 불명확 주문 자동 종결·재발주 제거 → 사람 확인 경보(새 주문 차단 유지)"
-    },
-    {
-     "ts": "2026-09-24T15:08",
-     "tool": "git",
-     "title": "fix(order): 콜드감사 반증 수리 — 불명확 주문 종결·복구 사유 보존·거절키 분리·POST 재전송 금지"
-    },
-    {
-     "ts": "2026-09-24T14:48",
-     "tool": "git",
-     "title": "feat(maint): SPRINT0 A1 — tp1 선기록 오염 포지션용 봇 소유 유지보수 경로(기본 dry-run)"
-    },
-    {
-     "ts": "2026-09-24T14:45",
-     "tool": "git",
-     "title": "fix(drift): SPRINT0 B1 — 대사 판정 상태 5종 + ▮▮변화 감지 증명"
-    }
-   ]
-  },
   "picks-dca-bot": {
    "sessions": 0,
    "sessions_claude": 0,
@@ -2013,28 +2013,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T20:00",
+   "ts": "2026-12-04T20:14",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
-   "project": "toss-stock-bot"
+   "project": "pentagon-bot"
   },
   {
-   "ts": "2026-12-04T19:56",
+   "ts": "2026-12-04T20:12",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-04T20:10",
+   "tool": "claude",
+   "title": "cgv봇 실행 멈춤",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-04T19:48",
    "tool": "git",
    "title": "fix(시험 보고서): [지금 최신화] 늘 위에 · 누적 보고서에도 · The day is your day = 실전모의고사",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-04T19:42",
-   "tool": "claude",
-   "title": "cgv봇 실행 멈춤",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-04T19:26",
@@ -2217,9 +2217,10 @@
    "project": "cnc-scoreboard-cf"
   }
  ],
- "data_at": "2026-12-04T20:00",
+ "data_at": "2026-12-04T20:14",
  "active_projects": [
   "ai-academy",
-  "toss-stock-bot"
+  "cgv-bot",
+  "pentagon-bot"
  ]
 }
