@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-04T16:25",
+     "ts": "2026-12-04T16:40",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-04",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,7 +2013,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-04T16:25",
+   "ts": "2026-12-04T16:40",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
@@ -2211,10 +2211,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-04T16:25",
+ "data_at": "2026-12-04T16:40",
  "active_projects": [
   "ai-academy",
-  "cgv-bot",
-  "toss-stock-bot"
+  "cgv-bot"
  ]
 }
