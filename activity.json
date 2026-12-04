@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-05T01:29",
+     "ts": "2026-12-05T01:40",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-05",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -548,7 +548,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-05T01:28",
+     "ts": "2026-12-05T01:40",
      "tool": "claude",
      "title": "토스증권 자동매매 봇 수익률"
     },
@@ -2013,13 +2013,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-05T01:29",
+   "ts": "2026-12-05T01:40",
    "tool": "claude",
    "title": "AI학원 AI질문 프로그램 사용 현황 알림",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-05T01:28",
+   "ts": "2026-12-05T01:40",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
@@ -2253,9 +2253,10 @@
    "project": "toss-marketing-center"
   }
  ],
- "data_at": "2026-12-05T01:29",
+ "data_at": "2026-12-05T01:40",
  "active_projects": [
   "ai-academy",
+  "cgv-bot",
   "pentagon-bot"
  ]
 }
