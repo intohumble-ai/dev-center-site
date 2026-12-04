@@ -5,12 +5,12 @@
    "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-03",
+   "last_day": "2026-12-04",
    "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-03T21:03",
+     "ts": "2026-12-04T15:46",
      "tool": "claude",
      "title": "AI학원 AI질문 프로그램 사용 현황 알림"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-03",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-04T15:46",
+   "tool": "claude",
+   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-03T22:48",
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
@@ -2023,12 +2029,6 @@
    "tool": "git",
    "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-03T21:03",
-   "tool": "claude",
-   "title": "AI학원 AI질문 프로그램 사용 현황 알림",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-03T20:45",
@@ -2205,9 +2205,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-03T22:48",
+ "data_at": "2026-12-04T15:46",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot"
+  "ai-academy"
  ]
 }
