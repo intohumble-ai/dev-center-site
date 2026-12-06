@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-06T15:44",
+     "ts": "2026-12-06T15:55",
      "tool": "claude",
      "title": "AI학원 학생 실패 사유 표시 문제"
     },
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-06T15:44",
+   "ts": "2026-12-06T15:55",
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
    "project": "ai-academy"
@@ -2246,7 +2246,7 @@
    "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-06T15:44",
+ "data_at": "2026-12-06T15:55",
  "active_projects": [
   "ai-academy"
  ]
