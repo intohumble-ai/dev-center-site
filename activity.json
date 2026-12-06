@@ -10,9 +10,24 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-06T21:40",
+     "ts": "2026-12-06T21:56",
      "tool": "claude",
      "title": "AI학원 학생 실패 사유 표시 문제"
+    },
+    {
+     "ts": "2026-12-06T21:51",
+     "tool": "git",
+     "title": "fix(exam-board): TV 연결 감사 P2-1·P3 수리 — 대기 자리 채우기 방지·승인 원자성"
+    },
+    {
+     "ts": "2026-12-06T21:51",
+     "tool": "git",
+     "title": "feat(exam-board): 2단계 TV 화면·연결 코드 + 1단계 P3 수리"
+    },
+    {
+     "ts": "2026-12-06T21:51",
+     "tool": "git",
+     "title": "feat(시험대비 보강 타이머 1단계): 원장 조작 화면 /mathflat/exam-board + 표 exam_board_timers + 타이머"
     },
     {
      "ts": "2026-12-06T20:20",
@@ -53,21 +68,6 @@
      "ts": "2026-12-06T19:21",
      "tool": "git",
      "title": "fix(감사 P2): 묶음 인쇄 기록에는 그 묶음 종류 자료만 — 섞어 보낸 The day 가 '인쇄함'으로 찍히지 않게"
-    },
-    {
-     "ts": "2026-12-06T19:15",
-     "tool": "git",
-     "title": "feat(오늘 만든 자료): The day 는 숙제 패키지에서 빼고 '실전 모의고사 · 따로 인쇄' 세 번째 묶음으로"
-    },
-    {
-     "ts": "2026-12-06T18:43",
-     "tool": "git",
-     "title": "fix(The day 사다리): 콜드 감사 수리 — 멈춘 칸 우회 막기·실패 줄 다시 받기·studentIds·점수 본인만 테스트"
-    },
-    {
-     "ts": "2026-12-06T18:36",
-     "tool": "git",
-     "title": "feat(자료 만들기): ⑧ The day is your day — 실전 모의고사 난이도 사다리 5칸 · 같은 칸은 같은 문제"
     }
    ]
   },
@@ -2018,9 +2018,27 @@
  },
  "feed": [
   {
-   "ts": "2026-12-06T21:40",
+   "ts": "2026-12-06T21:56",
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-06T21:51",
+   "tool": "git",
+   "title": "fix(exam-board): TV 연결 감사 P2-1·P3 수리 — 대기 자리 채우기 방지·승인 원자성",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-06T21:51",
+   "tool": "git",
+   "title": "feat(exam-board): 2단계 TV 화면·연결 코드 + 1단계 P3 수리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-06T21:51",
+   "tool": "git",
+   "title": "feat(시험대비 보강 타이머 1단계): 원장 조작 화면 /mathflat/exam-board + 표 exam_board_timers + 타이머",
    "project": "ai-academy"
   },
   {
@@ -2093,24 +2111,6 @@
    "ts": "2026-12-06T18:23",
    "tool": "git",
    "title": "fix(시험대비 커리큘럼 표): 콜드 감사 수리 — 나열 판정·겨울 교재·본인 기록·미래 날짜·이름표",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T18:11",
-   "tool": "git",
-   "title": "feat(시험대비 커리큘럼 표): /mathflat/exam-prep — 학생 × 단계(①유형 다지기~⑤마무리) 읽기 전용 표",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T16:37",
-   "tool": "git",
-   "title": "fix(감사 P2): 한 장 취소 — 지운 뒤 기록을 한 트랜잭션으로 · 기록 실패는 따로 알림 · 빈틈 테스트(남은 계획·삭제 실패·다른 실행",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T16:32",
-   "tool": "git",
-   "title": "feat(오늘 만든 자료): 자료 한 장 [취소] — 그 학습지만 매쓰플랫 휴지통으로 · 목록에서 빠짐",
    "project": "ai-academy"
   },
   {
@@ -2246,7 +2246,7 @@
    "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-06T21:40",
+ "data_at": "2026-12-06T21:56",
  "active_projects": [
   "ai-academy"
  ]
