@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-06",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-06T21:56",
+     "ts": "2026-12-06T22:37",
      "tool": "claude",
      "title": "AI학원 학생 실패 사유 표시 문제"
     },
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-06T21:56",
+   "ts": "2026-12-06T22:37",
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
    "project": "ai-academy"
@@ -2246,6 +2246,8 @@
    "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-06T21:56",
- "active_projects": []
+ "data_at": "2026-12-06T22:37",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
