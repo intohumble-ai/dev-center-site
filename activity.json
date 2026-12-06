@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 30,
-   "sessions_claude": 30,
+   "sessions": 31,
+   "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-05",
-   "active_now": false,
+   "last_day": "2026-12-06",
+   "active_now": true,
    "commits": 60,
    "timeline": [
+    {
+     "ts": "2026-12-06T15:35",
+     "tool": "claude",
+     "title": "AI학원 학생 실패 사유 표시 문제"
+    },
     {
      "ts": "2026-12-05T03:12",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-04T19:48",
      "tool": "git",
      "title": "fix(시험 보고서): [지금 최신화] 늘 위에 · 누적 보고서에도 · The day is your day = 실전모의고사"
-    },
-    {
-     "ts": "2026-12-04T17:03",
-     "tool": "git",
-     "title": "fix(사다리 감사 P2-1): 하·최상 칸도 방향 지킴 — 하: 올리면 중하·내리면 구간 쉽게 / 최상: 올리면 다음 구간 중하·내리면 상"
     }
    ]
   },
@@ -2018,6 +2018,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-06T15:35",
+   "tool": "claude",
+   "title": "AI학원 학생 실패 사유 표시 문제",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-05T06:14",
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
@@ -2238,14 +2244,10 @@
    "tool": "claude",
    "title": "텔레그램 토큰 사용량 알람",
    "project": "upbit-auto-bot"
-  },
-  {
-   "ts": "2026-12-03T18:01",
-   "tool": "claude",
-   "title": "매쓰플랫 오답노트 자료 생성",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-06T04:45",
- "active_projects": []
+ "data_at": "2026-12-06T15:35",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
