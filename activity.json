@@ -7,8 +7,23 @@
    "automated": 0,
    "last_day": "2026-12-08",
    "active_now": false,
-   "commits": 62,
+   "commits": 65,
    "timeline": [
+    {
+     "ts": "2026-12-08T00:11",
+     "tool": "git",
+     "title": "Clarify the homework heading and assignment date on TV"
+    },
+    {
+     "ts": "2026-12-08T00:09",
+     "tool": "git",
+     "title": "style(tv): 모든 TV 화면에 프리텐다드 가변 글꼴 적용"
+    },
+    {
+     "ts": "2026-12-08T00:06",
+     "tool": "git",
+     "title": "feat(tv): 수업일을 골라 시간표와 학습지 확인"
+    },
     {
      "ts": "2026-12-08T00:01",
      "tool": "git",
@@ -53,21 +68,6 @@
      "ts": "2026-12-07T20:56",
      "tool": "git",
      "title": "fix(plain-voice): 학부모 글의 '교사가/는/의…'를 선생님 1인칭 '제가/저는/제…'로 결정적 되돌림(다른 교사·낱말 속은 그대로"
-    },
-    {
-     "ts": "2026-12-07T20:55",
-     "tool": "git",
-     "title": "feat(tv): 시험대비 대시보드 — 반 규모·건물 비교·학습지 벽·아이 유형 지도 (4단계)"
-    },
-    {
-     "ts": "2026-12-07T20:42",
-     "tool": "git",
-     "title": "feat(names): 원장 12-07 — 유형·난이도 표시 이름 개념→필수·기본→응용·심화→킬러 (앱 전체)"
-    },
-    {
-     "ts": "2026-12-07T20:26",
-     "tool": "git",
-     "title": "fix(lesson-intake): 점수 없이 만점만 있는 평가(채점 전 매쓰플랫 학습지)가 저장을 막지 않게 — 만점 비움(정리 직후·저장 준"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2018,6 +2018,24 @@
  },
  "feed": [
   {
+   "ts": "2026-12-08T00:11",
+   "tool": "git",
+   "title": "Clarify the homework heading and assignment date on TV",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-08T00:09",
+   "tool": "git",
+   "title": "style(tv): 모든 TV 화면에 프리텐다드 가변 글꼴 적용",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-08T00:06",
+   "tool": "git",
+   "title": "feat(tv): 수업일을 골라 시간표와 학습지 확인",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-08T00:01",
    "tool": "git",
    "title": "feat(tv): 오늘 수업에 교실 시계와 터치 시간표 추가",
@@ -2226,29 +2244,10 @@
    "tool": "git",
    "title": "fix(1204 churn): buy-only 리밸런싱·순위 완충·매도대금 같은 사이클 배치·매도 문구·SPY v2 비교·대사 체결분 가감·시드",
    "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T18:24",
-   "tool": "git",
-   "title": "fleet: 올웨더 은퇴·펜타곤 정리(킬스위치, 봉투 81.99) — 12/4 사용자 결정",
-   "project": "palantir-center"
-  },
-  {
-   "ts": "2026-12-03T22:33",
-   "tool": "git",
-   "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-03T20:07",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-08T00:01",
+ "data_at": "2026-12-08T00:11",
  "active_projects": [
-  "cgv-bot",
   "fleet-data"
  ]
 }
