@@ -7,8 +7,23 @@
    "automated": 0,
    "last_day": "2026-12-08",
    "active_now": false,
-   "commits": 65,
+   "commits": 68,
    "timeline": [
+    {
+     "ts": "2026-12-08T00:24",
+     "tool": "git",
+     "title": "Balance classroom TV typography and soften completed worksheets"
+    },
+    {
+     "ts": "2026-12-08T00:21",
+     "tool": "git",
+     "title": "Use LINE Seed for TV titles and NEXON Gothic for class information"
+    },
+    {
+     "ts": "2026-12-08T00:17",
+     "tool": "git",
+     "title": "Add three switchable typeface previews for the academy TV"
+    },
     {
      "ts": "2026-12-08T00:11",
      "tool": "git",
@@ -53,21 +68,6 @@
      "ts": "2026-12-07T21:00",
      "tool": "git",
      "title": "fix(plain-voice): 감사 FAIL 수리 — '교사가/는/의/도'는 문장·줄 맨 앞(기호 뒤)만 1인칭으로, '께서'·'에게'·진로("
-    },
-    {
-     "ts": "2026-12-07T21:00",
-     "tool": "git",
-     "title": "test(type-names): 실전 보고서 해시 고정값(이름 바꾸기 전 코드와 같음)"
-    },
-    {
-     "ts": "2026-12-07T20:58",
-     "tool": "git",
-     "title": "fix(type-names): 감사 P2 — 실전 보고서 해시는 옛 이름으로 셈([검토함]·안내 글·링크 비교 유지, fad2959 코드와 해시"
-    },
-    {
-     "ts": "2026-12-07T20:56",
-     "tool": "git",
-     "title": "fix(plain-voice): 학부모 글의 '교사가/는/의…'를 선생님 1인칭 '제가/저는/제…'로 결정적 되돌림(다른 교사·낱말 속은 그대로"
     }
    ]
   },
@@ -2018,6 +2018,24 @@
  },
  "feed": [
   {
+   "ts": "2026-12-08T00:24",
+   "tool": "git",
+   "title": "Balance classroom TV typography and soften completed worksheets",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-08T00:21",
+   "tool": "git",
+   "title": "Use LINE Seed for TV titles and NEXON Gothic for class information",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-08T00:17",
+   "tool": "git",
+   "title": "Add three switchable typeface previews for the academy TV",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-08T00:11",
    "tool": "git",
    "title": "Clarify the homework heading and assignment date on TV",
@@ -2226,27 +2244,9 @@
    "tool": "git",
    "title": "docs(1204 churn): 감사 수리 검증 증거(뮤테이션 2차·전체 스위트)",
    "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T18:52",
-   "tool": "git",
-   "title": "fix(1204 churn 감사 P2/P3): 순위 완충을 완료봉 날짜로 셈·_compute_signals 배선 테스트·상태카드 SPY v2·섀",
-   "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T18:41",
-   "tool": "git",
-   "title": "test(1204 churn): 매도대금 신규자금 우선권 배선 테스트(M5 뮤테이션 킬) + 검증 증거",
-   "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T18:38",
-   "tool": "git",
-   "title": "fix(1204 churn): buy-only 리밸런싱·순위 완충·매도대금 같은 사이클 배치·매도 문구·SPY v2 비교·대사 체결분 가감·시드",
-   "project": "picks-dca-bot"
   }
  ],
- "data_at": "2026-12-08T00:11",
+ "data_at": "2026-12-08T00:24",
  "active_projects": [
   "fleet-data"
  ]
