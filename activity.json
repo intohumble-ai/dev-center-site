@@ -6,13 +6,18 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T18:55",
+     "ts": "2026-12-07T20:10",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
+    },
+    {
+     "ts": "2026-12-07T20:06",
+     "tool": "git",
+     "title": "feat(tv): 원장 12-07 — TV 에서 [자동][1부][2부] 반 고르기(그 TV·오늘만, 반 키는 HMAC) · 등록·승인 없이 터치"
     },
     {
      "ts": "2026-12-07T18:02",
@@ -63,11 +68,6 @@
      "ts": "2026-12-07T01:25",
      "tool": "git",
      "title": "feat(exam-board): TV 날짜 고르기 — 원장 폰에서 [오늘]/[어제]/날짜로 TV 에 그날 보강 화면(원장 12-07 01시 확정"
-    },
-    {
-     "ts": "2026-12-07T01:14",
-     "tool": "git",
-     "title": "fix(exam-board): TV 콜드 감사 수리 — 쪽 안내 줄 높이 포함·높이 기준 축소·고정 숨쉬기 색"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2013,9 +2013,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T18:55",
+   "ts": "2026-12-07T20:10",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:06",
+   "tool": "git",
+   "title": "feat(tv): 원장 12-07 — TV 에서 [자동][1부][2부] 반 고르기(그 TV·오늘만, 반 키는 HMAC) · 등록·승인 없이 터치",
    "project": "ai-academy"
   },
   {
@@ -2100,12 +2106,6 @@
    "ts": "2026-12-07T01:06",
    "tool": "git",
    "title": "feat(exam-board): TV 화면 새 디자인(원장 12-07 확정) — 지금 시험 중 띠 + 표(1st 2nd…) · 밝게/어둡게",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T22:53",
-   "tool": "git",
-   "title": "fix(exam-board): 공개 TV 사후 감사 수리 — 접속 기록 쓰기 상한·스위치 깨짐=꺼짐·죽은 쿠키 코드 정리",
    "project": "ai-academy"
   },
   {
@@ -2241,8 +2241,8 @@
    "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-07T18:55",
+ "data_at": "2026-12-07T20:10",
  "active_projects": [
-  "cgv-bot"
+  "ai-academy"
  ]
 }
