@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T20:50",
+     "ts": "2026-12-07T21:02",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
     },
@@ -350,7 +350,7 @@
    "commits": 5,
    "timeline": [
     {
-     "ts": "2026-12-07T20:52",
+     "ts": "2026-12-07T20:56",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2018,16 +2018,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T20:52",
-   "tool": "claude",
-   "title": "주식 봇 작업 진행 상황",
-   "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-07T20:50",
+   "ts": "2026-12-07T21:02",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:56",
+   "tool": "claude",
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
   },
   {
    "ts": "2026-12-07T20:26",
@@ -2246,7 +2246,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-07T20:52",
+ "data_at": "2026-12-07T21:02",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
