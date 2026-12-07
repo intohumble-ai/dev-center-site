@@ -10,9 +10,49 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T21:02",
+     "ts": "2026-12-07T21:13",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
+    },
+    {
+     "ts": "2026-12-07T21:07",
+     "tool": "git",
+     "title": "test(type-names): 자료 만들기 미리보기 칩 기대값을 필수·응용·킬러로"
+    },
+    {
+     "ts": "2026-12-07T21:05",
+     "tool": "git",
+     "title": "fix(plain-voice): 재감사 P3 — '교사가 꿈/돼/부족/많…' 문맥 제외"
+    },
+    {
+     "ts": "2026-12-07T21:00",
+     "tool": "git",
+     "title": "fix(plain-voice): 감사 FAIL 수리 — '교사가/는/의/도'는 문장·줄 맨 앞(기호 뒤)만 1인칭으로, '께서'·'에게'·진로("
+    },
+    {
+     "ts": "2026-12-07T21:00",
+     "tool": "git",
+     "title": "test(type-names): 실전 보고서 해시 고정값(이름 바꾸기 전 코드와 같음)"
+    },
+    {
+     "ts": "2026-12-07T20:58",
+     "tool": "git",
+     "title": "fix(type-names): 감사 P2 — 실전 보고서 해시는 옛 이름으로 셈([검토함]·안내 글·링크 비교 유지, fad2959 코드와 해시"
+    },
+    {
+     "ts": "2026-12-07T20:56",
+     "tool": "git",
+     "title": "fix(plain-voice): 학부모 글의 '교사가/는/의…'를 선생님 1인칭 '제가/저는/제…'로 결정적 되돌림(다른 교사·낱말 속은 그대로"
+    },
+    {
+     "ts": "2026-12-07T20:55",
+     "tool": "git",
+     "title": "feat(tv): 시험대비 대시보드 — 반 규모·건물 비교·학습지 벽·아이 유형 지도 (4단계)"
+    },
+    {
+     "ts": "2026-12-07T20:42",
+     "tool": "git",
+     "title": "feat(names): 원장 12-07 — 유형·난이도 표시 이름 개념→필수·기본→응용·심화→킬러 (앱 전체)"
     },
     {
      "ts": "2026-12-07T20:26",
@@ -25,49 +65,9 @@
      "title": "feat(tv): 원장 12-07 — TV 에서 [자동][1부][2부] 반 고르기(그 TV·오늘만, 반 키는 HMAC) · 등록·승인 없이 터치"
     },
     {
-     "ts": "2026-12-07T18:02",
-     "tool": "git",
-     "title": "feat(tv): 3단계 평소 수업 화면 — 자동 모드·지금 반·숙제/취약 칸(잘림 없음)·등록 TV 터치 체크·수업 타이머"
-    },
-    {
-     "ts": "2026-12-07T17:42",
-     "tool": "git",
-     "title": "fix(class-day memo): 감사 P2 수리 — 합친 대화는 💬 대화: 표시·반복 약속(매일)·날짜 말로 안 읽음 · 카톡 날짜 줄 뺌"
-    },
-    {
-     "ts": "2026-12-07T17:28",
-     "tool": "git",
-     "title": "fix(kakao-template): 재감사 Important 수리 — 낱말 자리표만 막음(수학 중괄호 통과)·{호칭} 도 채움·양식 자체 자리"
-    },
-    {
-     "ts": "2026-12-07T17:26",
-     "tool": "git",
-     "title": "fix(class-day memo): 카톡 대화 붙여넣기는 머리([보낸 사람] [오후 H:MM]) 떼고 한 덩어리로 배치 · 학년 '기타'(원장"
-    },
-    {
-     "ts": "2026-12-07T17:15",
-     "tool": "git",
-     "title": "fix(kakao-template): 감사 FAIL 수리 — 호칭은 피드백과 같은 callName·restoreChild({ 아이 } 띄어쓰기·"
-    },
-    {
-     "ts": "2026-12-07T17:08",
-     "tool": "git",
-     "title": "fix(kakao-template): 연락 양식 묶음은 글이 달라도 이 묶음 안에서 이미 보낸 방을 피함(형제 공용 방 인사 두 번 방지) + "
-    },
-    {
-     "ts": "2026-12-07T17:05",
-     "tool": "git",
-     "title": "feat(kakao-template): 연락 양식 {아이} 자리에 학생마다 부르는 이름(○○이·민채) — 서버가 학생 이름으로 다시 만들어 대조"
-    },
-    {
      "ts": "2026-12-07T15:54",
      "tool": "claude",
      "title": "AI학원 학생 실패 사유 표시 문제"
-    },
-    {
-     "ts": "2026-12-07T01:29",
-     "tool": "git",
-     "title": "fix(exam-board): TV 날짜 감사 P3 — 없는 날짜 400(RangeError 막음)·읽기 실패 오늘 폴백·퇴원생 제외 시험·입력"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -346,7 +346,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 5,
    "timeline": [
     {
@@ -2018,9 +2018,39 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T21:02",
+   "ts": "2026-12-07T21:13",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T21:07",
+   "tool": "git",
+   "title": "test(type-names): 자료 만들기 미리보기 칩 기대값을 필수·응용·킬러로",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T21:05",
+   "tool": "git",
+   "title": "fix(plain-voice): 재감사 P3 — '교사가 꿈/돼/부족/많…' 문맥 제외",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T21:00",
+   "tool": "git",
+   "title": "fix(plain-voice): 감사 FAIL 수리 — '교사가/는/의/도'는 문장·줄 맨 앞(기호 뒤)만 1인칭으로, '께서'·'에게'·진로(",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T21:00",
+   "tool": "git",
+   "title": "test(type-names): 실전 보고서 해시 고정값(이름 바꾸기 전 코드와 같음)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:58",
+   "tool": "git",
+   "title": "fix(type-names): 감사 P2 — 실전 보고서 해시는 옛 이름으로 셈([검토함]·안내 글·링크 비교 유지, fad2959 코드와 해시",
    "project": "ai-academy"
   },
   {
@@ -2028,6 +2058,24 @@
    "tool": "claude",
    "title": "주식 봇 작업 진행 상황",
    "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-07T20:56",
+   "tool": "git",
+   "title": "fix(plain-voice): 학부모 글의 '교사가/는/의…'를 선생님 1인칭 '제가/저는/제…'로 결정적 되돌림(다른 교사·낱말 속은 그대로",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:55",
+   "tool": "git",
+   "title": "feat(tv): 시험대비 대시보드 — 반 규모·건물 비교·학습지 벽·아이 유형 지도 (4단계)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:42",
+   "tool": "git",
+   "title": "feat(names): 원장 12-07 — 유형·난이도 표시 이름 개념→필수·기본→응용·심화→킬러 (앱 전체)",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-07T20:26",
@@ -2048,75 +2096,9 @@
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-07T18:02",
-   "tool": "git",
-   "title": "feat(tv): 3단계 평소 수업 화면 — 자동 모드·지금 반·숙제/취약 칸(잘림 없음)·등록 TV 터치 체크·수업 타이머",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T17:42",
-   "tool": "git",
-   "title": "fix(class-day memo): 감사 P2 수리 — 합친 대화는 💬 대화: 표시·반복 약속(매일)·날짜 말로 안 읽음 · 카톡 날짜 줄 뺌",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T17:28",
-   "tool": "git",
-   "title": "fix(kakao-template): 재감사 Important 수리 — 낱말 자리표만 막음(수학 중괄호 통과)·{호칭} 도 채움·양식 자체 자리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T17:26",
-   "tool": "git",
-   "title": "fix(class-day memo): 카톡 대화 붙여넣기는 머리([보낸 사람] [오후 H:MM]) 떼고 한 덩어리로 배치 · 학년 '기타'(원장",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T17:15",
-   "tool": "git",
-   "title": "fix(kakao-template): 감사 FAIL 수리 — 호칭은 피드백과 같은 callName·restoreChild({ 아이 } 띄어쓰기·",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T17:08",
-   "tool": "git",
-   "title": "fix(kakao-template): 연락 양식 묶음은 글이 달라도 이 묶음 안에서 이미 보낸 방을 피함(형제 공용 방 인사 두 번 방지) + ",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T17:05",
-   "tool": "git",
-   "title": "feat(kakao-template): 연락 양식 {아이} 자리에 학생마다 부르는 이름(○○이·민채) — 서버가 학생 이름으로 다시 만들어 대조",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-07T15:54",
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T01:29",
-   "tool": "git",
-   "title": "fix(exam-board): TV 날짜 감사 P3 — 없는 날짜 400(RangeError 막음)·읽기 실패 오늘 폴백·퇴원생 제외 시험·입력",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T01:25",
-   "tool": "git",
-   "title": "feat(exam-board): TV 날짜 고르기 — 원장 폰에서 [오늘]/[어제]/날짜로 TV 에 그날 보강 화면(원장 12-07 01시 확정",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T01:14",
-   "tool": "git",
-   "title": "fix(exam-board): TV 콜드 감사 수리 — 쪽 안내 줄 높이 포함·높이 기준 축소·고정 숨쉬기 색",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T01:08",
-   "tool": "git",
-   "title": "fix(exam-board): TV 시험 중 칸 글자 대비(짙은 남색) · 표 칸만 '실전모의고사'→'실전' 줄임",
    "project": "ai-academy"
   },
   {
@@ -2244,12 +2226,28 @@
    "tool": "git",
    "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-03T20:07",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
+  },
+  {
+   "ts": "2026-12-03T18:01",
+   "tool": "claude",
+   "title": "매쓰플랫 오답노트 자료 생성",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-03T15:38",
+   "tool": "claude",
+   "title": "FMKorea AI 게시글 도구 10선",
+   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-07T21:02",
+ "data_at": "2026-12-07T21:13",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot",
-  "fleet-data"
+  "ai-academy"
  ]
 }
