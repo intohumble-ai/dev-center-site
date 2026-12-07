@@ -10,9 +10,14 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T20:21",
+     "ts": "2026-12-07T20:28",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
+    },
+    {
+     "ts": "2026-12-07T20:26",
+     "tool": "git",
+     "title": "fix(lesson-intake): 점수 없이 만점만 있는 평가(채점 전 매쓰플랫 학습지)가 저장을 막지 않게 — 만점 비움(정리 직후·저장 준"
     },
     {
      "ts": "2026-12-07T20:06",
@@ -63,11 +68,6 @@
      "ts": "2026-12-07T01:29",
      "tool": "git",
      "title": "fix(exam-board): TV 날짜 감사 P3 — 없는 날짜 400(RangeError 막음)·읽기 실패 오늘 폴백·퇴원생 제외 시험·입력"
-    },
-    {
-     "ts": "2026-12-07T01:25",
-     "tool": "git",
-     "title": "feat(exam-board): TV 날짜 고르기 — 원장 폰에서 [오늘]/[어제]/날짜로 TV 에 그날 보강 화면(원장 12-07 01시 확정"
     }
    ]
   },
@@ -346,7 +346,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 5,
    "timeline": [
     {
@@ -2018,9 +2018,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T20:21",
+   "ts": "2026-12-07T20:28",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:26",
+   "tool": "git",
+   "title": "fix(lesson-intake): 점수 없이 만점만 있는 평가(채점 전 매쓰플랫 학습지)가 저장을 막지 않게 — 만점 비움(정리 직후·저장 준",
    "project": "ai-academy"
   },
   {
@@ -2111,12 +2117,6 @@
    "ts": "2026-12-07T01:08",
    "tool": "git",
    "title": "fix(exam-board): TV 시험 중 칸 글자 대비(짙은 남색) · 표 칸만 '실전모의고사'→'실전' 줄임",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T01:06",
-   "tool": "git",
-   "title": "feat(exam-board): TV 화면 새 디자인(원장 12-07 확정) — 지금 시험 중 띠 + 표(1st 2nd…) · 밝게/어둡게",
    "project": "ai-academy"
   },
   {
@@ -2246,9 +2246,8 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-07T20:21",
+ "data_at": "2026-12-07T20:28",
  "active_projects": [
-  "ai-academy",
-  "fleet-data"
+  "ai-academy"
  ]
 }
