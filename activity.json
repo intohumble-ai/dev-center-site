@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T21:13",
+     "ts": "2026-12-07T21:24",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
     },
@@ -346,7 +346,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 5,
    "timeline": [
     {
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T21:13",
+   "ts": "2026-12-07T21:24",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
@@ -2246,8 +2246,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-07T21:13",
+ "data_at": "2026-12-07T21:24",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "fleet-data"
  ]
 }
