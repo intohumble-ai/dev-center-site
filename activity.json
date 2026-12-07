@@ -346,11 +346,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 5,
    "timeline": [
     {
-     "ts": "2026-12-07T20:56",
+     "ts": "2026-12-07T22:47",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2018,6 +2018,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-07T22:47",
+   "tool": "claude",
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
+  },
+  {
    "ts": "2026-12-07T22:40",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
@@ -2052,12 +2058,6 @@
    "tool": "git",
    "title": "fix(type-names): 감사 P2 — 실전 보고서 해시는 옛 이름으로 셈([검토함]·안내 글·링크 비교 유지, fad2959 코드와 해시",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T20:56",
-   "tool": "claude",
-   "title": "주식 봇 작업 진행 상황",
-   "project": "fleet-data"
   },
   {
    "ts": "2026-12-07T20:56",
@@ -2246,8 +2246,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-07T22:40",
+ "data_at": "2026-12-07T22:47",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "fleet-data"
  ]
 }
