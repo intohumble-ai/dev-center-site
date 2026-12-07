@@ -10,14 +10,54 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T18:39",
+     "ts": "2026-12-07T18:55",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
+    },
+    {
+     "ts": "2026-12-07T18:02",
+     "tool": "git",
+     "title": "feat(tv): 3단계 평소 수업 화면 — 자동 모드·지금 반·숙제/취약 칸(잘림 없음)·등록 TV 터치 체크·수업 타이머"
+    },
+    {
+     "ts": "2026-12-07T17:42",
+     "tool": "git",
+     "title": "fix(class-day memo): 감사 P2 수리 — 합친 대화는 💬 대화: 표시·반복 약속(매일)·날짜 말로 안 읽음 · 카톡 날짜 줄 뺌"
+    },
+    {
+     "ts": "2026-12-07T17:28",
+     "tool": "git",
+     "title": "fix(kakao-template): 재감사 Important 수리 — 낱말 자리표만 막음(수학 중괄호 통과)·{호칭} 도 채움·양식 자체 자리"
+    },
+    {
+     "ts": "2026-12-07T17:26",
+     "tool": "git",
+     "title": "fix(class-day memo): 카톡 대화 붙여넣기는 머리([보낸 사람] [오후 H:MM]) 떼고 한 덩어리로 배치 · 학년 '기타'(원장"
+    },
+    {
+     "ts": "2026-12-07T17:15",
+     "tool": "git",
+     "title": "fix(kakao-template): 감사 FAIL 수리 — 호칭은 피드백과 같은 callName·restoreChild({ 아이 } 띄어쓰기·"
+    },
+    {
+     "ts": "2026-12-07T17:08",
+     "tool": "git",
+     "title": "fix(kakao-template): 연락 양식 묶음은 글이 달라도 이 묶음 안에서 이미 보낸 방을 피함(형제 공용 방 인사 두 번 방지) + "
+    },
+    {
+     "ts": "2026-12-07T17:05",
+     "tool": "git",
+     "title": "feat(kakao-template): 연락 양식 {아이} 자리에 학생마다 부르는 이름(○○이·민채) — 서버가 학생 이름으로 다시 만들어 대조"
     },
     {
      "ts": "2026-12-07T15:54",
      "tool": "claude",
      "title": "AI학원 학생 실패 사유 표시 문제"
+    },
+    {
+     "ts": "2026-12-07T01:29",
+     "tool": "git",
+     "title": "fix(exam-board): TV 날짜 감사 P3 — 없는 날짜 400(RangeError 막음)·읽기 실패 오늘 폴백·퇴원생 제외 시험·입력"
     },
     {
      "ts": "2026-12-07T01:25",
@@ -28,46 +68,6 @@
      "ts": "2026-12-07T01:14",
      "tool": "git",
      "title": "fix(exam-board): TV 콜드 감사 수리 — 쪽 안내 줄 높이 포함·높이 기준 축소·고정 숨쉬기 색"
-    },
-    {
-     "ts": "2026-12-07T01:08",
-     "tool": "git",
-     "title": "fix(exam-board): TV 시험 중 칸 글자 대비(짙은 남색) · 표 칸만 '실전모의고사'→'실전' 줄임"
-    },
-    {
-     "ts": "2026-12-07T01:06",
-     "tool": "git",
-     "title": "feat(exam-board): TV 화면 새 디자인(원장 12-07 확정) — 지금 시험 중 띠 + 표(1st 2nd…) · 밝게/어둡게"
-    },
-    {
-     "ts": "2026-12-06T22:53",
-     "tool": "git",
-     "title": "fix(exam-board): 공개 TV 사후 감사 수리 — 접속 기록 쓰기 상한·스위치 깨짐=꺼짐·죽은 쿠키 코드 정리"
-    },
-    {
-     "ts": "2026-12-06T22:45",
-     "tool": "git",
-     "title": "feat(exam-board): TV 화면 완전 공개 — 연결 코드 없이 /tv 주소만 열면 대시보드(원장 12-06 22시 선택)"
-    },
-    {
-     "ts": "2026-12-06T21:51",
-     "tool": "git",
-     "title": "fix(exam-board): TV 연결 감사 P2-1·P3 수리 — 대기 자리 채우기 방지·승인 원자성"
-    },
-    {
-     "ts": "2026-12-06T21:51",
-     "tool": "git",
-     "title": "feat(exam-board): 2단계 TV 화면·연결 코드 + 1단계 P3 수리"
-    },
-    {
-     "ts": "2026-12-06T21:51",
-     "tool": "git",
-     "title": "feat(시험대비 보강 타이머 1단계): 원장 조작 화면 /mathflat/exam-board + 표 exam_board_timers + 타이머"
-    },
-    {
-     "ts": "2026-12-06T20:20",
-     "tool": "git",
-     "title": "fix(보강 후 피드백): 3차 감사 — 공통 메모 마디 제거가 '2/3' 숫자를 망가뜨리지 않게 · 산문 줄 줄째 · 통째 제거 안내"
     }
    ]
   },
@@ -214,14 +214,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-05",
-   "active_now": false,
+   "last_day": "2026-12-07",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-07T18:55",
+     "tool": "claude",
+     "title": "CGV 작동 안 되는 이유"
+    },
     {
      "ts": "2026-12-05T02:09",
      "tool": "claude",
@@ -276,11 +281,6 @@
      "ts": "2026-11-01T17:40",
      "tool": "git",
      "title": "fix(cgv): 앱 직접 환불 표 자동 인식(-999) + GET 토큰 갱신으로 30분 거짓 로그인 경보 제거"
-    },
-    {
-     "ts": "2026-10-27T09:47",
-     "tool": "git",
-     "title": "feat(cgv): 감시 중 상영 0개 장기화 경보(zero_watch) + 날짜 시한폭탄 테스트 수리"
     }
    ]
   },
@@ -2013,15 +2013,69 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T18:39",
+   "ts": "2026-12-07T18:55",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T18:55",
+   "tool": "claude",
+   "title": "CGV 작동 안 되는 이유",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-07T18:02",
+   "tool": "git",
+   "title": "feat(tv): 3단계 평소 수업 화면 — 자동 모드·지금 반·숙제/취약 칸(잘림 없음)·등록 TV 터치 체크·수업 타이머",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T17:42",
+   "tool": "git",
+   "title": "fix(class-day memo): 감사 P2 수리 — 합친 대화는 💬 대화: 표시·반복 약속(매일)·날짜 말로 안 읽음 · 카톡 날짜 줄 뺌",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T17:28",
+   "tool": "git",
+   "title": "fix(kakao-template): 재감사 Important 수리 — 낱말 자리표만 막음(수학 중괄호 통과)·{호칭} 도 채움·양식 자체 자리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T17:26",
+   "tool": "git",
+   "title": "fix(class-day memo): 카톡 대화 붙여넣기는 머리([보낸 사람] [오후 H:MM]) 떼고 한 덩어리로 배치 · 학년 '기타'(원장",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T17:15",
+   "tool": "git",
+   "title": "fix(kakao-template): 감사 FAIL 수리 — 호칭은 피드백과 같은 callName·restoreChild({ 아이 } 띄어쓰기·",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T17:08",
+   "tool": "git",
+   "title": "fix(kakao-template): 연락 양식 묶음은 글이 달라도 이 묶음 안에서 이미 보낸 방을 피함(형제 공용 방 인사 두 번 방지) + ",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T17:05",
+   "tool": "git",
+   "title": "feat(kakao-template): 연락 양식 {아이} 자리에 학생마다 부르는 이름(○○이·민채) — 서버가 학생 이름으로 다시 만들어 대조",
    "project": "ai-academy"
   },
   {
    "ts": "2026-12-07T15:54",
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T01:29",
+   "tool": "git",
+   "title": "fix(exam-board): TV 날짜 감사 P3 — 없는 날짜 400(RangeError 막음)·읽기 실패 오늘 폴백·퇴원생 제외 시험·입력",
    "project": "ai-academy"
   },
   {
@@ -2052,66 +2106,6 @@
    "ts": "2026-12-06T22:53",
    "tool": "git",
    "title": "fix(exam-board): 공개 TV 사후 감사 수리 — 접속 기록 쓰기 상한·스위치 깨짐=꺼짐·죽은 쿠키 코드 정리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T22:45",
-   "tool": "git",
-   "title": "feat(exam-board): TV 화면 완전 공개 — 연결 코드 없이 /tv 주소만 열면 대시보드(원장 12-06 22시 선택)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T21:51",
-   "tool": "git",
-   "title": "fix(exam-board): TV 연결 감사 P2-1·P3 수리 — 대기 자리 채우기 방지·승인 원자성",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T21:51",
-   "tool": "git",
-   "title": "feat(exam-board): 2단계 TV 화면·연결 코드 + 1단계 P3 수리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T21:51",
-   "tool": "git",
-   "title": "feat(시험대비 보강 타이머 1단계): 원장 조작 화면 /mathflat/exam-board + 표 exam_board_timers + 타이머",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T20:20",
-   "tool": "git",
-   "title": "fix(보강 후 피드백): 3차 감사 — 공통 메모 마디 제거가 '2/3' 숫자를 망가뜨리지 않게 · 산문 줄 줄째 · 통째 제거 안내",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T20:12",
-   "tool": "git",
-   "title": "fix(보강 후 피드백): 6단계 줄 거르기를 고등 과목·선행만으로 — 실전 모의고사·T’s View 는 줄 있음 (총괄 정정)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T20:08",
-   "tool": "git",
-   "title": "fix(보강 후 피드백): 재감사 P2-A·P2-B·P3 수리 — 산문 문단 통째 제거·고등 학습지 6단계 줄 없음",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T19:58",
-   "tool": "git",
-   "title": "fix(보강 후 피드백): 6단계 난이도별 줄을 원장 반영 글 꼴 '상 4/4 · 중상 6/7'로 (12-06)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T19:53",
-   "tool": "git",
-   "title": "fix(보강 후 피드백): T’s View 감사 수리(P2-1·2·3·P3-1·4) + 난이도별 결과 6단계 고정 (12-06 원장)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-06T19:37",
-   "tool": "git",
-   "title": "fix(보강 후 피드백): T’s View 판정에서 공통 메모 빼기 · 안 했음이면 T’s View 자료 설명도 빼기 (12-06 총괄)",
    "project": "ai-academy"
   },
   {
@@ -2239,10 +2233,17 @@
    "tool": "git",
    "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-03T20:07",
+   "tool": "claude",
+   "title": "텔레그램 토큰 사용량 알람",
+   "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-07T18:39",
+ "data_at": "2026-12-07T18:55",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot"
  ]
 }
