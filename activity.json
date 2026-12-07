@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T20:10",
+     "ts": "2026-12-07T20:21",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
     },
@@ -337,6 +337,47 @@
      "ts": "2026-11-10T17:02",
      "tool": "git",
      "title": "Cloudflare 이사: 비밀번호 로그인·에이전트 토큰·KV 파일저장·다중 관 요약·D1 로그인 방어"
+    }
+   ]
+  },
+  "fleet-data": {
+   "sessions": 1,
+   "sessions_claude": 1,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-07",
+   "active_now": true,
+   "commits": 5,
+   "timeline": [
+    {
+     "ts": "2026-12-07T20:15",
+     "tool": "claude",
+     "title": "주식 봇 작업 진행 상황"
+    },
+    {
+     "ts": "2026-09-23T22:35",
+     "tool": "git",
+     "title": "fleet_intake: optional available_at/deployed_at receipt fields (CONTRACT §7.1)"
+    },
+    {
+     "ts": "2026-09-16T01:22",
+     "tool": "git",
+     "title": "wave G: readiness V3 dimensions (8 axes, 5-step ladder), no promotions"
+    },
+    {
+     "ts": "2026-09-16T01:02",
+     "tool": "git",
+     "title": "wave G: CONTRACT §7 execution integrity, fleet_intake receipts, arbiter observe_"
+    },
+    {
+     "ts": "2026-09-15T21:19",
+     "tool": "git",
+     "title": "wave E: FREEZE.json evidence-window freeze + readiness ladder V2 (pilot flag, da"
+    },
+    {
+     "ts": "2026-09-15T18:32",
+     "tool": "git",
+     "title": "chore: fleet-data 컨트롤 플레인 최초 버전관리 — CONTRACT v1.2(§1.4 ext·§1.5 attestation·§1.6"
     }
    ]
   },
@@ -1307,42 +1348,6 @@
     }
    ]
   },
-  "fleet-data": {
-   "sessions": 0,
-   "sessions_claude": 0,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-09-23",
-   "active_now": false,
-   "commits": 5,
-   "timeline": [
-    {
-     "ts": "2026-09-23T22:35",
-     "tool": "git",
-     "title": "fleet_intake: optional available_at/deployed_at receipt fields (CONTRACT §7.1)"
-    },
-    {
-     "ts": "2026-09-16T01:22",
-     "tool": "git",
-     "title": "wave G: readiness V3 dimensions (8 axes, 5-step ladder), no promotions"
-    },
-    {
-     "ts": "2026-09-16T01:02",
-     "tool": "git",
-     "title": "wave G: CONTRACT §7 execution integrity, fleet_intake receipts, arbiter observe_"
-    },
-    {
-     "ts": "2026-09-15T21:19",
-     "tool": "git",
-     "title": "wave E: FREEZE.json evidence-window freeze + readiness ladder V2 (pilot flag, da"
-    },
-    {
-     "ts": "2026-09-15T18:32",
-     "tool": "git",
-     "title": "chore: fleet-data 컨트롤 플레인 최초 버전관리 — CONTRACT v1.2(§1.4 ext·§1.5 attestation·§1.6"
-    }
-   ]
-  },
   "fleet-vault": {
    "sessions": 0,
    "sessions_claude": 0,
@@ -2013,10 +2018,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T20:10",
+   "ts": "2026-12-07T20:21",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-07T20:15",
+   "tool": "claude",
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
   },
   {
    "ts": "2026-12-07T20:06",
@@ -2233,16 +2244,11 @@
    "tool": "git",
    "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-03T20:07",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-07T20:10",
+ "data_at": "2026-12-07T20:21",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "fleet-data"
  ]
 }
