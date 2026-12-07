@@ -10,7 +10,7 @@
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T20:41",
+     "ts": "2026-12-07T20:50",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
     },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -346,11 +346,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 5,
    "timeline": [
     {
-     "ts": "2026-12-07T20:15",
+     "ts": "2026-12-07T20:52",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2018,7 +2018,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T20:41",
+   "ts": "2026-12-07T20:52",
+   "tool": "claude",
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-07T20:50",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
@@ -2028,12 +2034,6 @@
    "tool": "git",
    "title": "fix(lesson-intake): 점수 없이 만점만 있는 평가(채점 전 매쓰플랫 학습지)가 저장을 막지 않게 — 만점 비움(정리 직후·저장 준",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T20:15",
-   "tool": "claude",
-   "title": "주식 봇 작업 진행 상황",
-   "project": "fleet-data"
   },
   {
    "ts": "2026-12-07T20:06",
@@ -2246,8 +2246,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-07T20:41",
+ "data_at": "2026-12-07T20:52",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot",
+  "fleet-data"
  ]
 }
