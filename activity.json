@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-07T22:40",
+     "ts": "2026-12-07T23:30",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
     },
@@ -223,7 +223,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-07T23:17",
+     "ts": "2026-12-07T23:25",
      "tool": "claude",
      "title": "CGV 작동 안 되는 이유"
     },
@@ -2018,22 +2018,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T23:21",
+   "ts": "2026-12-07T23:30",
    "tool": "claude",
-   "title": "주식 봇 작업 진행 상황",
-   "project": "fleet-data"
+   "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
   },
   {
-   "ts": "2026-12-07T23:17",
+   "ts": "2026-12-07T23:25",
    "tool": "claude",
    "title": "CGV 작동 안 되는 이유",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-07T22:40",
+   "ts": "2026-12-07T23:21",
    "tool": "claude",
-   "title": "AI학원 프린터 전송 확인 메시지",
-   "project": "ai-academy"
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
   },
   {
    "ts": "2026-12-07T21:07",
@@ -2246,8 +2246,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-07T23:21",
+ "data_at": "2026-12-07T23:30",
  "active_projects": [
+  "ai-academy",
   "cgv-bot",
   "fleet-data"
  ]
