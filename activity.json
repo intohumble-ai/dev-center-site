@@ -10,6 +10,11 @@
    "commits": 60,
    "timeline": [
     {
+     "ts": "2026-12-07T15:57",
+     "tool": "claude",
+     "title": "AI학원 프린터 전송 확인 메시지"
+    },
+    {
      "ts": "2026-12-07T15:54",
      "tool": "claude",
      "title": "AI학원 학생 실패 사유 표시 문제"
@@ -63,11 +68,6 @@
      "ts": "2026-12-06T20:20",
      "tool": "git",
      "title": "fix(보강 후 피드백): 3차 감사 — 공통 메모 마디 제거가 '2/3' 숫자를 망가뜨리지 않게 · 산문 줄 줄째 · 통째 제거 안내"
-    },
-    {
-     "ts": "2026-12-06T20:12",
-     "tool": "git",
-     "title": "fix(보강 후 피드백): 6단계 줄 거르기를 고등 과목·선행만으로 — 실전 모의고사·T’s View 는 줄 있음 (총괄 정정)"
     }
    ]
   },
@@ -483,8 +483,8 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 3,
-   "sessions_claude": 3,
+   "sessions": 2,
+   "sessions_claude": 2,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-03",
@@ -500,11 +500,6 @@
      "ts": "2026-11-17T22:40",
      "tool": "claude",
      "title": ""
-    },
-    {
-     "ts": "2026-11-01T22:40",
-     "tool": "claude",
-     "title": "최근 작업 목록 정리"
     },
     {
      "ts": "2026-07-28T19:49",
@@ -2018,6 +2013,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-07T15:57",
+   "tool": "claude",
+   "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-07T15:54",
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
@@ -2238,15 +2239,9 @@
    "tool": "git",
    "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-03T20:07",
-   "tool": "claude",
-   "title": "텔레그램 토큰 사용량 알람",
-   "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-07T15:54",
+ "data_at": "2026-12-07T15:57",
  "active_projects": [
   "ai-academy"
  ]
