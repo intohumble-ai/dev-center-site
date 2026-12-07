@@ -219,11 +219,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-07T18:55",
+     "ts": "2026-12-07T23:17",
      "tool": "claude",
      "title": "CGV 작동 안 되는 이유"
     },
@@ -350,7 +350,7 @@
    "commits": 5,
    "timeline": [
     {
-     "ts": "2026-12-07T22:47",
+     "ts": "2026-12-07T23:21",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2018,10 +2018,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-07T22:47",
+   "ts": "2026-12-07T23:21",
    "tool": "claude",
    "title": "주식 봇 작업 진행 상황",
    "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-07T23:17",
+   "tool": "claude",
+   "title": "CGV 작동 안 되는 이유",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-07T22:40",
@@ -2088,12 +2094,6 @@
    "tool": "git",
    "title": "feat(tv): 원장 12-07 — TV 에서 [자동][1부][2부] 반 고르기(그 TV·오늘만, 반 키는 HMAC) · 등록·승인 없이 터치",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T18:55",
-   "tool": "claude",
-   "title": "CGV 작동 안 되는 이유",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-07T15:54",
@@ -2246,8 +2246,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-07T22:47",
+ "data_at": "2026-12-07T23:21",
  "active_projects": [
+  "cgv-bot",
   "fleet-data"
  ]
 }
