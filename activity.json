@@ -7,8 +7,13 @@
    "automated": 0,
    "last_day": "2026-12-08",
    "active_now": false,
-   "commits": 68,
+   "commits": 69,
    "timeline": [
+    {
+     "ts": "2026-12-08T14:11",
+     "tool": "git",
+     "title": "Show each student's cumulative study history and progress by week"
+    },
     {
      "ts": "2026-12-08T00:24",
      "tool": "git",
@@ -63,11 +68,6 @@
      "ts": "2026-12-07T21:05",
      "tool": "git",
      "title": "fix(plain-voice): 재감사 P3 — '교사가 꿈/돼/부족/많…' 문맥 제외"
-    },
-    {
-     "ts": "2026-12-07T21:00",
-     "tool": "git",
-     "title": "fix(plain-voice): 감사 FAIL 수리 — '교사가/는/의/도'는 문장·줄 맨 앞(기호 뒤)만 1인칭으로, '께서'·'에게'·진로("
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -346,7 +346,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-08",
-   "active_now": false,
+   "active_now": true,
    "commits": 5,
    "timeline": [
     {
@@ -2018,6 +2018,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-08T14:11",
+   "tool": "git",
+   "title": "Show each student's cumulative study history and progress by week",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-08T00:24",
    "tool": "git",
    "title": "Balance classroom TV typography and soften completed worksheets",
@@ -2238,16 +2244,10 @@
    "tool": "git",
    "title": "feat(cgv): 금요일 18:00 주말 미판매표 자동취소 + 주말 회차 발권 중단",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-04T19:10",
-   "tool": "git",
-   "title": "docs(1204 churn): 감사 수리 검증 증거(뮤테이션 2차·전체 스위트)",
-   "project": "picks-dca-bot"
   }
  ],
- "data_at": "2026-12-08T00:24",
+ "data_at": "2026-12-08T14:11",
  "active_projects": [
-  "cgv-bot"
+  "fleet-data"
  ]
 }
