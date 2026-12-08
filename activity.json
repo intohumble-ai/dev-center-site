@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-09",
    "active_now": false,
-   "commits": 21,
+   "commits": 22,
    "timeline": [
+    {
+     "ts": "2026-12-09T01:27",
+     "tool": "git",
+     "title": "Isolate simulated crash recovery from the host systemd start time"
+    },
     {
      "ts": "2026-12-09T01:06",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-08T00:26",
      "tool": "git",
      "title": "Implement the switchable W4 merged organization and daily department checks"
-    },
-    {
-     "ts": "2026-12-05T03:51",
-     "tool": "git",
-     "title": "fix(w2 재감사): 부사장 참고 처리 때 관리 풀 결정 pending 유지(되돌린 대표 안건 만료 퇴행 수리)"
     }
    ]
   },
@@ -350,7 +350,7 @@
    "commits": 8,
    "timeline": [
     {
-     "ts": "2026-12-09T00:28",
+     "ts": "2026-12-09T01:22",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2033,6 +2033,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-09T01:27",
+   "tool": "git",
+   "title": "Isolate simulated crash recovery from the host systemd start time",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T01:22",
+   "tool": "claude",
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
+  },
+  {
    "ts": "2026-12-09T01:06",
    "tool": "git",
    "title": "Report dated cash holds and distinguish order plans from ability to buy",
@@ -2049,12 +2061,6 @@
    "tool": "git",
    "title": "Reconcile zero buy commissions against stored broker settlement details",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T00:28",
-   "tool": "claude",
-   "title": "주식 봇 작업 진행 상황",
-   "project": "fleet-data"
   },
   {
    "ts": "2026-12-09T00:26",
@@ -2265,15 +2271,9 @@
    "tool": "claude",
    "title": "AI학원 학생 실패 사유 표시 문제",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-05T06:14",
-   "tool": "claude",
-   "title": "토스증권 자동매매 봇 수익률",
-   "project": "pentagon-bot"
   }
  ],
- "data_at": "2026-12-09T01:06",
+ "data_at": "2026-12-09T01:27",
  "active_projects": [
   "fleet-data"
  ]
