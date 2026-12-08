@@ -7,8 +7,13 @@
    "automated": 0,
    "last_day": "2026-12-08",
    "active_now": true,
-   "commits": 69,
+   "commits": 70,
    "timeline": [
+    {
+     "ts": "2026-12-08T14:42",
+     "tool": "git",
+     "title": "개인 생활 관련 작업"
+    },
     {
      "ts": "2026-12-08T14:11",
      "tool": "git",
@@ -63,11 +68,6 @@
      "ts": "2026-12-07T21:07",
      "tool": "git",
      "title": "test(type-names): 자료 만들기 미리보기 칩 기대값을 필수·응용·킬러로"
-    },
-    {
-     "ts": "2026-12-07T21:05",
-     "tool": "git",
-     "title": "fix(plain-voice): 재감사 P3 — '교사가 꿈/돼/부족/많…' 문맥 제외"
     }
    ]
   },
@@ -2018,6 +2018,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-08T14:42",
+   "tool": "git",
+   "title": "개인 생활 관련 작업",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-08T14:11",
    "tool": "git",
    "title": "Show each student's cumulative study history and progress by week",
@@ -2238,15 +2244,9 @@
    "tool": "git",
    "title": "fix(1204 churn 재감사): buy-only 밴드 매수 ▮% 목표현금 상한·실배선 테스트 3종·덜어내기 문구·적용 틸트 표기",
    "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T19:26",
-   "tool": "git",
-   "title": "feat(cgv): 금요일 18:00 주말 미판매표 자동취소 + 주말 회차 발권 중단",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-08T14:11",
+ "data_at": "2026-12-08T14:42",
  "active_projects": [
   "ai-academy"
  ]
