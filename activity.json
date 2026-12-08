@@ -10,7 +10,7 @@
    "commits": 70,
    "timeline": [
     {
-     "ts": "2026-12-08T23:54",
+     "ts": "2026-12-08T23:57",
      "tool": "claude",
      "title": "Class-day 페이지 단체 메모"
     },
@@ -345,12 +345,12 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-08",
+   "last_day": "2026-12-09",
    "active_now": true,
    "commits": 8,
    "timeline": [
     {
-     "ts": "2026-12-08T23:53",
+     "ts": "2026-12-09T00:04",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2033,7 +2033,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-08T23:54",
+   "ts": "2026-12-09T00:04",
+   "tool": "claude",
+   "title": "주식 봇 작업 진행 상황",
+   "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-08T23:57",
    "tool": "claude",
    "title": "Class-day 페이지 단체 메모",
    "project": "ai-academy"
@@ -2043,12 +2049,6 @@
    "tool": "git",
    "title": "fix(메모장): 감사 FAIL 수리 — 복사 매수('학습지 2부 복사')는 반 아님 · '1·2부'·'2부와 1부' 나열 · 조사·전각·ㅡ 넓",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-08T23:53",
-   "tool": "claude",
-   "title": "주식 봇 작업 진행 상황",
-   "project": "fleet-data"
   },
   {
    "ts": "2026-12-08T22:10",
@@ -2261,7 +2261,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-08T23:54",
+ "data_at": "2026-12-09T00:04",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
