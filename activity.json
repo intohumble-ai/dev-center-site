@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-09",
    "active_now": false,
-   "commits": 20,
+   "commits": 21,
    "timeline": [
+    {
+     "ts": "2026-12-09T01:06",
+     "tool": "git",
+     "title": "Report dated cash holds and distinguish order plans from ability to buy"
+    },
     {
      "ts": "2026-12-09T00:49",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-05T03:51",
      "tool": "git",
      "title": "fix(w2 재감사): 부사장 참고 처리 때 관리 풀 결정 pending 유지(되돌린 대표 안건 만료 퇴행 수리)"
-    },
-    {
-     "ts": "2026-12-05T03:30",
-     "tool": "git",
-     "title": "fix(w2 감사): 옛 CEO 행 만료 판정·대표 대기 숫자 분리·스위치 문서·만료 뒷정리"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2033,6 +2033,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-09T01:06",
+   "tool": "git",
+   "title": "Report dated cash holds and distinguish order plans from ability to buy",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-09T00:49",
    "tool": "git",
    "title": "Require a completed ○○ evaluation before scoring the session",
@@ -2265,16 +2271,8 @@
    "tool": "claude",
    "title": "토스증권 자동매매 봇 수익률",
    "project": "pentagon-bot"
-  },
-  {
-   "ts": "2026-12-05T03:51",
-   "tool": "git",
-   "title": "fix(w2 재감사): 부사장 참고 처리 때 관리 풀 결정 pending 유지(되돌린 대표 안건 만료 퇴행 수리)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-09T00:49",
- "active_projects": [
-  "cgv-bot"
- ]
+ "data_at": "2026-12-09T01:06",
+ "active_projects": []
 }
