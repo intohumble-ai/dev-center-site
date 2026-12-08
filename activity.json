@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-08",
-   "active_now": true,
+   "active_now": false,
    "commits": 70,
    "timeline": [
     {
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-09",
    "active_now": false,
-   "commits": 19,
+   "commits": 20,
    "timeline": [
+    {
+     "ts": "2026-12-09T00:49",
+     "tool": "git",
+     "title": "Require a completed ○○ evaluation before scoring the session"
+    },
     {
      "ts": "2026-12-09T00:34",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-05T03:30",
      "tool": "git",
      "title": "fix(w2 감사): 옛 CEO 행 만료 판정·대표 대기 숫자 분리·스위치 문서·만료 뒷정리"
-    },
-    {
-     "ts": "2026-12-05T02:43",
-     "tool": "git",
-     "title": "feat(w2): 결재 위임 — 부사장 자동 결재 · 대표 안건 5종 즉시 발송·매일 재알림·만료 없음 (스위치 AISEC_VP_APPROVAL"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -2033,6 +2033,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-09T00:49",
+   "tool": "git",
+   "title": "Require a completed ○○ evaluation before scoring the session",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-09T00:34",
    "tool": "git",
    "title": "Reconcile zero buy commissions against stored broker settlement details",
@@ -2265,16 +2271,10 @@
    "tool": "git",
    "title": "fix(w2 재감사): 부사장 참고 처리 때 관리 풀 결정 pending 유지(되돌린 대표 안건 만료 퇴행 수리)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-05T03:30",
-   "tool": "git",
-   "title": "fix(w2 감사): 옛 CEO 행 만료 판정·대표 대기 숫자 분리·스위치 문서·만료 뒷정리",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-09T00:34",
+ "data_at": "2026-12-09T00:49",
  "active_projects": [
-  "ai-academy"
+  "cgv-bot"
  ]
 }
