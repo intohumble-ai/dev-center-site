@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2274,7 +2274,5 @@
   }
  ],
  "data_at": "2026-12-09T01:27",
- "active_projects": [
-  "cgv-bot"
- ]
+ "active_projects": []
 }
