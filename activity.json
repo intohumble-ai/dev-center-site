@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-08",
-   "active_now": true,
+   "active_now": false,
    "commits": 70,
    "timeline": [
     {
@@ -147,10 +147,15 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-08",
+   "last_day": "2026-12-09",
    "active_now": false,
-   "commits": 15,
+   "commits": 16,
    "timeline": [
+    {
+     "ts": "2026-12-09T00:12",
+     "tool": "git",
+     "title": "Reconcile replaced orders and validate broker state before booking fills"
+    },
     {
      "ts": "2026-12-08T20:17",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-04T20:11",
      "tool": "git",
      "title": "feat(hq): W3 본사 화면 1판 — /hq 로비(실시간 SSE) · /hq/depts 부서 실적(팔란티어 숫자 읽기)"
-    },
-    {
-     "ts": "2026-12-03T15:38",
-     "tool": "claude",
-     "title": "FMKorea AI 게시글 도구 10선"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -350,7 +350,7 @@
    "commits": 8,
    "timeline": [
     {
-     "ts": "2026-12-09T00:04",
+     "ts": "2026-12-09T00:11",
      "tool": "claude",
      "title": "주식 봇 작업 진행 상황"
     },
@@ -2033,7 +2033,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09T00:04",
+   "ts": "2026-12-09T00:12",
+   "tool": "git",
+   "title": "Reconcile replaced orders and validate broker state before booking fills",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T00:11",
    "tool": "claude",
    "title": "주식 봇 작업 진행 상황",
    "project": "fleet-data"
@@ -2261,10 +2267,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-09T00:04",
+ "data_at": "2026-12-09T00:12",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot",
   "fleet-data"
  ]
 }
