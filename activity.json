@@ -10,6 +10,11 @@
    "commits": 70,
    "timeline": [
     {
+     "ts": "2026-12-08T14:57",
+     "tool": "claude",
+     "title": "AI학원 프린터 전송 확인 메시지"
+    },
+    {
      "ts": "2026-12-08T14:42",
      "tool": "git",
      "title": "개인 생활 관련 작업"
@@ -58,11 +63,6 @@
      "ts": "2026-12-07T23:51",
      "tool": "git",
      "title": "feat(tv): 반 풀이 기록과 다음 종이 목표가 한눈에 보이는 대시보드"
-    },
-    {
-     "ts": "2026-12-07T23:30",
-     "tool": "claude",
-     "title": "AI학원 프린터 전송 확인 메시지"
     },
     {
      "ts": "2026-12-07T21:07",
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-07",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -2018,6 +2018,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-08T14:57",
+   "tool": "claude",
+   "title": "AI학원 프린터 전송 확인 메시지",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-08T14:42",
    "tool": "git",
    "title": "개인 생활 관련 작업",
@@ -2081,12 +2087,6 @@
    "ts": "2026-12-07T23:51",
    "tool": "git",
    "title": "feat(tv): 반 풀이 기록과 다음 종이 목표가 한눈에 보이는 대시보드",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T23:30",
-   "tool": "claude",
-   "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
   },
   {
@@ -2246,8 +2246,9 @@
    "project": "picks-dca-bot"
   }
  ],
- "data_at": "2026-12-08T14:42",
+ "data_at": "2026-12-08T14:57",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot"
  ]
 }
