@@ -346,7 +346,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-08",
-   "active_now": true,
+   "active_now": false,
    "commits": 8,
    "timeline": [
     {
@@ -2262,7 +2262,5 @@
   }
  ],
  "data_at": "2026-12-08T20:17",
- "active_projects": [
-  "fleet-data"
- ]
+ "active_projects": []
 }
