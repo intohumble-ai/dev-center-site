@@ -10,7 +10,7 @@
    "commits": 70,
    "timeline": [
     {
-     "ts": "2026-12-08T17:39",
+     "ts": "2026-12-08T17:43",
      "tool": "claude",
      "title": "AI학원 프린터 전송 확인 메시지"
     },
@@ -2018,7 +2018,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-08T17:39",
+   "ts": "2026-12-08T17:43",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
@@ -2246,7 +2246,7 @@
    "project": "picks-dca-bot"
   }
  ],
- "data_at": "2026-12-08T17:39",
+ "data_at": "2026-12-08T17:43",
  "active_projects": [
   "ai-academy"
  ]
