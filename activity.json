@@ -147,10 +147,35 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-05",
+   "last_day": "2026-12-08",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-08T20:17",
+     "tool": "git",
+     "title": "Reconcile closing fills and recover department assignments and parity checks"
+    },
+    {
+     "ts": "2026-12-08T19:03",
+     "tool": "git",
+     "title": "Integrate gated fleet transfers, confirmed pool sales and TENX operations handov"
+    },
+    {
+     "ts": "2026-12-08T15:25",
+     "tool": "git",
+     "title": "Implement W5 strategy decisions, signed practice directives and scoring"
+    },
+    {
+     "ts": "2026-12-08T00:27",
+     "tool": "git",
+     "title": "Record W4 acceptance results and deployment handoff"
+    },
+    {
+     "ts": "2026-12-08T00:26",
+     "tool": "git",
+     "title": "Implement the switchable W4 merged organization and daily department checks"
+    },
     {
      "ts": "2026-12-05T03:51",
      "tool": "git",
@@ -185,31 +210,6 @@
      "ts": "2026-12-03T15:38",
      "tool": "claude",
      "title": "FMKorea AI 게시글 도구 10선"
-    },
-    {
-     "ts": "2026-12-02T05:59",
-     "tool": "git",
-     "title": "feat(dbbackup): 보관함 7일 지난 매일 백업 사본 자동 삭제"
-    },
-    {
-     "ts": "2026-11-10T21:25",
-     "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
-    },
-    {
-     "ts": "2026-10-10T20:34",
-     "tool": "git",
-     "title": "W3 D24 결재 묶음 재감사 수리(PASS): 고정 5종·setting·league 즉시 카드, deciding 경합 복구(closed 판정·"
-    },
-    {
-     "ts": "2026-10-10T20:03",
-     "tool": "git",
-     "title": "Merge commit '482dec3' into w3-int2"
-    },
-    {
-     "ts": "2026-10-10T20:03",
-     "tool": "git",
-     "title": "W3 화면·월드: 층 탭·각주 접기·글자 13px·신호 모양·회의실 접기·빈 방 마지막 활동·책상 뱃지·접근성 44px·펼친 층 다크 토큰(묶음"
     }
    ]
   },
@@ -347,8 +347,23 @@
    "automated": 0,
    "last_day": "2026-12-08",
    "active_now": false,
-   "commits": 5,
+   "commits": 8,
    "timeline": [
+    {
+     "ts": "2026-12-08T20:09",
+     "tool": "git",
+     "title": "Keep buy brakes active and isolate transfer ledger modes"
+    },
+    {
+     "ts": "2026-12-08T18:51",
+     "tool": "git",
+     "title": "Gate HQ directives and journal interdepartment budget transfers"
+    },
+    {
+     "ts": "2026-12-08T17:50",
+     "tool": "git",
+     "title": "Implement signed HQ directive receiver and cycle acknowledgements"
+    },
     {
      "ts": "2026-12-08T00:00",
      "tool": "claude",
@@ -2018,10 +2033,46 @@
  },
  "feed": [
   {
+   "ts": "2026-12-08T20:17",
+   "tool": "git",
+   "title": "Reconcile closing fills and recover department assignments and parity checks",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-08T20:09",
+   "tool": "git",
+   "title": "Keep buy brakes active and isolate transfer ledger modes",
+   "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-08T19:03",
+   "tool": "git",
+   "title": "Integrate gated fleet transfers, confirmed pool sales and TENX operations handov",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-08T18:51",
+   "tool": "git",
+   "title": "Gate HQ directives and journal interdepartment budget transfers",
+   "project": "fleet-data"
+  },
+  {
    "ts": "2026-12-08T18:01",
    "tool": "claude",
    "title": "AI학원 프린터 전송 확인 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-08T17:50",
+   "tool": "git",
+   "title": "Implement signed HQ directive receiver and cycle acknowledgements",
+   "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-08T15:25",
+   "tool": "git",
+   "title": "Implement W5 strategy decisions, signed practice directives and scoring",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-08T14:42",
@@ -2034,6 +2085,18 @@
    "tool": "git",
    "title": "Show each student's cumulative study history and progress by week",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-08T00:27",
+   "tool": "git",
+   "title": "Record W4 acceptance results and deployment handoff",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-08T00:26",
+   "tool": "git",
+   "title": "Implement the switchable W4 merged organization and daily department checks",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-08T00:24",
@@ -2196,57 +2259,9 @@
    "tool": "claude",
    "title": "cgv봇 실행 멈춤",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-04T20:58",
-   "tool": "git",
-   "title": "feat(w1): AI 두뇌 Codex(GPT 구독) 전환 — 상한 기본 꺼짐·계측·폭주 방지",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-04T20:57",
-   "tool": "git",
-   "title": "fix(w3 감사): exporter 주석 사실화(params_store mode=ro 예외)·팔란티어 하위프로세스 .pyc 미작성",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-04T20:27",
-   "tool": "git",
-   "title": "docs(1204 churn 3차 감사): 검증 증거 4차",
-   "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T20:14",
-   "tool": "git",
-   "title": "fix(1204 churn 3차 감사): buy-only 면 F4 시작 예산을 ▮% 목표현금 기준으로 — 미확정 청산 대금 매수가 예비금을 헐지",
-   "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T20:11",
-   "tool": "git",
-   "title": "feat(hq): W3 본사 화면 1판 — /hq 로비(실시간 SSE) · /hq/depts 부서 실적(팔란티어 숫자 읽기)",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-04T19:44",
-   "tool": "git",
-   "title": "docs(1204 churn 재감사): 검증 증거 3차",
-   "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T19:36",
-   "tool": "git",
-   "title": "test(1204 churn 재감사): 우선권 게이트 회귀 테스트를 롤백(OFF) 경로로 고정 + buy-only 상한 변형 추가",
-   "project": "picks-dca-bot"
-  },
-  {
-   "ts": "2026-12-04T19:27",
-   "tool": "git",
-   "title": "fix(1204 churn 재감사): buy-only 밴드 매수 ▮% 목표현금 상한·실배선 테스트 3종·덜어내기 문구·적용 틸트 표기",
-   "project": "picks-dca-bot"
   }
  ],
- "data_at": "2026-12-08T18:01",
+ "data_at": "2026-12-08T20:17",
  "active_projects": [
   "cgv-bot"
  ]
