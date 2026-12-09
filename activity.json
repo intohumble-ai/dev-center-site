@@ -7,12 +7,42 @@
    "automated": 0,
    "last_day": "2026-12-09",
    "active_now": true,
-   "commits": 70,
+   "commits": 71,
    "timeline": [
     {
-     "ts": "2026-12-09T19:18",
+     "ts": "2026-12-09T19:36",
      "tool": "claude",
      "title": "ai학원 프로그램 메시지 학습 발송 기능"
+    },
+    {
+     "ts": "2026-12-09T19:17",
+     "tool": "git",
+     "title": "fix: 재감사 지적 수리(아이별 한 줄 글 이름 검사 오탐 — 재원생·서명 제외, 12월의 1월 날짜 가까운 해 인정, 2통 칸 캐시, 근거 "
+    },
+    {
+     "ts": "2026-12-09T19:07",
+     "tool": "git",
+     "title": "fix(H보고서 진도표): 교재 막대 위 날짜 세로선 제거(빈 점선 위 빨간 줄) — 지금 위치는 빨간 테두리만"
+    },
+    {
+     "ts": "2026-12-09T18:51",
+     "tool": "git",
+     "title": "fix: 콜드 감사 FAIL 12건 수리(어제 글·근거 없는 날짜 발송 차단, 1통 기억 먼저, 본보기 링크 제외, 칸 없는 DB, 복사만 한 "
+    },
+    {
+     "ts": "2026-12-09T18:18",
+     "tool": "git",
+     "title": "merge: 피드백 2통(A) + 한 줄로 시키는 카톡 글(B) 통합 — 종류 목록 충돌 해소"
+    },
+    {
+     "ts": "2026-12-09T17:43",
+     "tool": "git",
+     "title": "feat(feedback): 수업 후 피드백 카톡 2통(보고서 → 정성 글) — A팀 작업본"
+    },
+    {
+     "ts": "2026-12-09T17:25",
+     "tool": "git",
+     "title": "feat(kakao-ask): 한 줄로 시키는 카톡 글(전체 카톡 맨 위) — B팀 작업본"
     },
     {
      "ts": "2026-12-09T15:17",
@@ -38,36 +68,6 @@
      "ts": "2026-12-08T23:57",
      "tool": "claude",
      "title": "Class-day 페이지 단체 메모"
-    },
-    {
-     "ts": "2026-12-08T23:53",
-     "tool": "git",
-     "title": "fix(메모장): 감사 FAIL 수리 — 복사 매수('학습지 2부 복사')는 반 아님 · '1·2부'·'2부와 1부' 나열 · 조사·전각·ㅡ 넓"
-    },
-    {
-     "ts": "2026-12-08T22:10",
-     "tool": "git",
-     "title": "fix(메모장): '2부'·'1부반은'처럼 부로 쓴 줄을 그 부의 반으로 배치 (12-08 원장 — 2부 반 단체 메모가 내 할 일로 감)"
-    },
-    {
-     "ts": "2026-12-08T18:01",
-     "tool": "claude",
-     "title": "AI학원 프린터 전송 확인 메시지"
-    },
-    {
-     "ts": "2026-12-08T14:42",
-     "tool": "git",
-     "title": "개인 생활 관련 작업"
-    },
-    {
-     "ts": "2026-12-08T14:11",
-     "tool": "git",
-     "title": "Show each student's cumulative study history and progress by week"
-    },
-    {
-     "ts": "2026-12-08T00:24",
-     "tool": "git",
-     "title": "Balance classroom TV typography and soften completed worksheets"
     }
    ]
   },
@@ -2033,9 +2033,45 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09T19:18",
+   "ts": "2026-12-09T19:36",
    "tool": "claude",
    "title": "ai학원 프로그램 메시지 학습 발송 기능",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T19:17",
+   "tool": "git",
+   "title": "fix: 재감사 지적 수리(아이별 한 줄 글 이름 검사 오탐 — 재원생·서명 제외, 12월의 1월 날짜 가까운 해 인정, 2통 칸 캐시, 근거 ",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T19:07",
+   "tool": "git",
+   "title": "fix(H보고서 진도표): 교재 막대 위 날짜 세로선 제거(빈 점선 위 빨간 줄) — 지금 위치는 빨간 테두리만",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T18:51",
+   "tool": "git",
+   "title": "fix: 콜드 감사 FAIL 12건 수리(어제 글·근거 없는 날짜 발송 차단, 1통 기억 먼저, 본보기 링크 제외, 칸 없는 DB, 복사만 한 ",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T18:18",
+   "tool": "git",
+   "title": "merge: 피드백 2통(A) + 한 줄로 시키는 카톡 글(B) 통합 — 종류 목록 충돌 해소",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T17:43",
+   "tool": "git",
+   "title": "feat(feedback): 수업 후 피드백 카톡 2통(보고서 → 정성 글) — A팀 작업본",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T17:25",
+   "tool": "git",
+   "title": "feat(kakao-ask): 한 줄로 시키는 카톡 글(전체 카톡 맨 위) — B팀 작업본",
    "project": "ai-academy"
   },
   {
@@ -2235,45 +2271,9 @@
    "tool": "git",
    "title": "feat(tv): 수업일을 골라 시간표와 학습지 확인",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-08T00:01",
-   "tool": "git",
-   "title": "feat(tv): 오늘 수업에 교실 시계와 터치 시간표 추가",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T23:51",
-   "tool": "git",
-   "title": "feat(tv): 반 풀이 기록과 다음 종이 목표가 한눈에 보이는 대시보드",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T23:25",
-   "tool": "claude",
-   "title": "CGV 작동 안 되는 이유",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-07T21:07",
-   "tool": "git",
-   "title": "test(type-names): 자료 만들기 미리보기 칩 기대값을 필수·응용·킬러로",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T21:05",
-   "tool": "git",
-   "title": "fix(plain-voice): 재감사 P3 — '교사가 꿈/돼/부족/많…' 문맥 제외",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T21:00",
-   "tool": "git",
-   "title": "fix(plain-voice): 감사 FAIL 수리 — '교사가/는/의/도'는 문장·줄 맨 앞(기호 뒤)만 1인칭으로, '께서'·'에게'·진로(",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-09T19:18",
+ "data_at": "2026-12-09T19:36",
  "active_projects": [
   "ai-academy"
  ]
