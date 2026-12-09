@@ -7,12 +7,22 @@
    "automated": 0,
    "last_day": "2026-12-09",
    "active_now": true,
-   "commits": 71,
+   "commits": 73,
    "timeline": [
     {
-     "ts": "2026-12-09T20:07",
+     "ts": "2026-12-09T20:15",
      "tool": "claude",
      "title": "ai학원 프로그램 메시지 학습 발송 기능"
+    },
+    {
+     "ts": "2026-12-09T20:15",
+     "tool": "git",
+     "title": "feat(2통): 한 덩어리 글 문단 자동 나눔 + 지시문(문단 3~4개·'어머님께서'·담백한 맺음) — 12-09 원장"
+    },
+    {
+     "ts": "2026-12-09T20:07",
+     "tool": "git",
+     "title": "fix(수업 기록 저장): 만점 빈칸 + 0~100 점수는 100점 만점으로 저장(막지 않음), 100 넘을 때만 평가 이름으로 물음"
     },
     {
      "ts": "2026-12-09T19:17",
@@ -58,16 +68,6 @@
      "ts": "2026-12-09T15:04",
      "tool": "git",
      "title": "feat(시험대비 커리큘럼 표): Pathfinder · Signature 칸 분리 (12-09 원장) — TV 벽 색은 한 색 그대로"
-    },
-    {
-     "ts": "2026-12-09T14:42",
-     "tool": "git",
-     "title": "feat(메뉴): 상단 [📺 TV]·[📊 대시보드] 새 탭 버튼 + 전체 메뉴 [TV 리모컨] · TV 화면 ?v=dash 바로 열기 (12-0"
-    },
-    {
-     "ts": "2026-12-08T23:57",
-     "tool": "claude",
-     "title": "Class-day 페이지 단체 메모"
     }
    ]
   },
@@ -2033,9 +2033,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09T20:07",
+   "ts": "2026-12-09T20:15",
    "tool": "claude",
    "title": "ai학원 프로그램 메시지 학습 발송 기능",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T20:15",
+   "tool": "git",
+   "title": "feat(2통): 한 덩어리 글 문단 자동 나눔 + 지시문(문단 3~4개·'어머님께서'·담백한 맺음) — 12-09 원장",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T20:07",
+   "tool": "git",
+   "title": "fix(수업 기록 저장): 만점 빈칸 + 0~100 점수는 100점 만점으로 저장(막지 않음), 100 넘을 때만 평가 이름으로 물음",
    "project": "ai-academy"
   },
   {
@@ -2259,21 +2271,9 @@
    "tool": "git",
    "title": "Clarify the homework heading and assignment date on TV",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-08T00:09",
-   "tool": "git",
-   "title": "style(tv): 모든 TV 화면에 프리텐다드 가변 글꼴 적용",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-08T00:06",
-   "tool": "git",
-   "title": "feat(tv): 수업일을 골라 시간표와 학습지 확인",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-09T20:07",
+ "data_at": "2026-12-09T20:15",
  "active_projects": [
   "ai-academy"
  ]
