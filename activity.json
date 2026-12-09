@@ -81,7 +81,7 @@
    "commits": 22,
    "timeline": [
     {
-     "ts": "2026-12-09T14:49",
+     "ts": "2026-12-09T14:56",
      "tool": "claude",
      "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리"
     },
@@ -2033,16 +2033,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09T14:49",
+   "ts": "2026-12-09T14:56",
    "tool": "claude",
-   "title": "AI학원 프로그램 TV 링크 및 대시보드 버튼",
-   "project": "ai-academy"
+   "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-09T14:49",
    "tool": "claude",
-   "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리",
-   "project": "ai-securities"
+   "title": "AI학원 프로그램 TV 링크 및 대시보드 버튼",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-09T14:42",
@@ -2273,7 +2273,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-09T14:49",
+ "data_at": "2026-12-09T14:56",
  "active_projects": [
   "ai-academy",
   "ai-securities"
