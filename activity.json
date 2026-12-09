@@ -10,7 +10,7 @@
    "commits": 70,
    "timeline": [
     {
-     "ts": "2026-12-09T16:46",
+     "ts": "2026-12-09T17:01",
      "tool": "claude",
      "title": "ai학원 프로그램 메시지 학습 발송 기능"
     },
@@ -2033,7 +2033,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09T16:46",
+   "ts": "2026-12-09T17:01",
    "tool": "claude",
    "title": "ai학원 프로그램 메시지 학습 발송 기능",
    "project": "ai-academy"
@@ -2273,7 +2273,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-09T16:46",
+ "data_at": "2026-12-09T17:01",
  "active_projects": [
   "ai-academy"
  ]
