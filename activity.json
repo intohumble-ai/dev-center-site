@@ -10,9 +10,19 @@
    "commits": 70,
    "timeline": [
     {
-     "ts": "2026-12-09T15:09",
+     "ts": "2026-12-09T15:17",
      "tool": "claude",
      "title": "AI학원 프로그램 TV 링크 및 대시보드 버튼"
+    },
+    {
+     "ts": "2026-12-09T15:10",
+     "tool": "git",
+     "title": "test·docs(커리큘럼 표): TV 벽 Signature 한 색 지킴 시험(뮤테이션 확인) · 문서 열·분모 12 (감사 반영)"
+    },
+    {
+     "ts": "2026-12-09T15:04",
+     "tool": "git",
+     "title": "feat(시험대비 커리큘럼 표): Pathfinder · Signature 칸 분리 (12-09 원장) — TV 벽 색은 한 색 그대로"
     },
     {
      "ts": "2026-12-09T14:42",
@@ -58,16 +68,6 @@
      "ts": "2026-12-08T00:21",
      "tool": "git",
      "title": "Use LINE Seed for TV titles and NEXON Gothic for class information"
-    },
-    {
-     "ts": "2026-12-08T00:17",
-     "tool": "git",
-     "title": "Add three switchable typeface previews for the academy TV"
-    },
-    {
-     "ts": "2026-12-08T00:11",
-     "tool": "git",
-     "title": "Clarify the homework heading and assignment date on TV"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 22,
    "timeline": [
     {
-     "ts": "2026-12-09T14:56",
+     "ts": "2026-12-09T15:17",
      "tool": "claude",
      "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리"
     },
@@ -2033,16 +2033,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-09T15:09",
+   "ts": "2026-12-09T15:17",
+   "tool": "claude",
+   "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T15:17",
    "tool": "claude",
    "title": "AI학원 프로그램 TV 링크 및 대시보드 버튼",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-09T14:56",
-   "tool": "claude",
-   "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리",
-   "project": "ai-securities"
+   "ts": "2026-12-09T15:10",
+   "tool": "git",
+   "title": "test·docs(커리큘럼 표): TV 벽 Signature 한 색 지킴 시험(뮤테이션 확인) · 문서 열·분모 12 (감사 반영)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-09T15:04",
+   "tool": "git",
+   "title": "feat(시험대비 커리큘럼 표): Pathfinder · Signature 칸 분리 (12-09 원장) — TV 벽 색은 한 색 그대로",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-09T14:42",
@@ -2259,21 +2271,9 @@
    "tool": "git",
    "title": "test(type-names): 실전 보고서 해시 고정값(이름 바꾸기 전 코드와 같음)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T20:58",
-   "tool": "git",
-   "title": "fix(type-names): 감사 P2 — 실전 보고서 해시는 옛 이름으로 셈([검토함]·안내 글·링크 비교 유지, fad2959 코드와 해시",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T20:56",
-   "tool": "git",
-   "title": "fix(plain-voice): 학부모 글의 '교사가/는/의…'를 선생님 1인칭 '제가/저는/제…'로 결정적 되돌림(다른 교사·낱말 속은 그대로",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-09T15:09",
+ "data_at": "2026-12-09T15:17",
  "active_projects": [
   "ai-academy",
   "ai-securities"
