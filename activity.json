@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 30,
-   "sessions_claude": 30,
+   "sessions": 31,
+   "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-09",
-   "active_now": false,
+   "active_now": true,
    "commits": 70,
    "timeline": [
+    {
+     "ts": "2026-12-09T16:43",
+     "tool": "claude",
+     "title": "ai학원 프로그램 메시지 학습 발송 기능"
+    },
     {
      "ts": "2026-12-09T15:17",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-08T00:24",
      "tool": "git",
      "title": "Balance classroom TV typography and soften completed worksheets"
-    },
-    {
-     "ts": "2026-12-08T00:21",
-     "tool": "git",
-     "title": "Use LINE Seed for TV titles and NEXON Gothic for class information"
     }
    ]
   },
@@ -2033,6 +2033,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-09T16:43",
+   "tool": "claude",
+   "title": "ai학원 프로그램 메시지 학습 발송 기능",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-09T15:17",
    "tool": "claude",
    "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리",
@@ -2265,14 +2271,10 @@
    "tool": "git",
    "title": "fix(plain-voice): 감사 FAIL 수리 — '교사가/는/의/도'는 문장·줄 맨 앞(기호 뒤)만 1인칭으로, '께서'·'에게'·진로(",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-07T21:00",
-   "tool": "git",
-   "title": "test(type-names): 실전 보고서 해시 고정값(이름 바꾸기 전 코드와 같음)",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-09T15:17",
- "active_projects": []
+ "data_at": "2026-12-09T16:43",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
