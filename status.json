@@ -225,7 +225,7 @@
   },
   "openclaw": {
    "id": "openclaw",
-   "service": "unknown",
+   "service": "inactive",
    "last_commit": "2026-06-29",
    "light": "gray"
   },
