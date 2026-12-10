@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T16:55",
+     "ts": "2026-12-10T17:06",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -2033,7 +2033,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T16:55",
+   "ts": "2026-12-10T17:06",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "ai-academy"
@@ -2249,7 +2249,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T16:55",
+ "data_at": "2026-12-10T17:06",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
