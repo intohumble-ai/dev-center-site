@@ -10,9 +10,19 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T19:47",
+     "ts": "2026-12-10T19:56",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-10T19:56",
+     "tool": "git",
+     "title": "docs(학교 시험 안내 글): 원장 실제 발송본 순서 반영 — 링크 묶음이 제목 바로 아래·호칭 위 (12-10 원장)"
+    },
+    {
+     "ts": "2026-12-10T19:49",
+     "tool": "git",
+     "title": "fix(학교 시험 보고서): 원장 글 의미 단위 줄 나눔 — 12-10 원장 실화면 4차"
     },
     {
      "ts": "2026-12-10T19:16",
@@ -58,16 +68,6 @@
      "ts": "2026-12-10T16:45",
      "tool": "claude",
      "title": "PC 및 봇 불안정 원인"
-    },
-    {
-     "ts": "2026-12-10T16:35",
-     "tool": "git",
-     "title": "feat(학교 시험 보고서): 선생님 한마디 강조 표시(**·== 어두운 바탕용 색) · 정답률 안내 원장 목소리('제가') · 적중 기록 문구"
-    },
-    {
-     "ts": "2026-12-10T16:30",
-     "tool": "claude",
-     "title": "AI학원 작업 마무리 여부"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T19:47",
+     "ts": "2026-12-10T19:57",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황",
      "count": 2
@@ -469,14 +469,19 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 3,
+   "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-03",
-   "active_now": false,
+   "last_day": "2026-12-10",
+   "active_now": true,
    "commits": 7,
    "timeline": [
+    {
+     "ts": "2026-12-10T19:56",
+     "tool": "claude",
+     "title": "AI토큰봇 텔레그램 사용량 조회"
+    },
     {
      "ts": "2026-12-03T20:07",
      "tool": "claude",
@@ -2034,15 +2039,33 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T19:47",
+   "ts": "2026-12-10T19:57",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T19:47",
+   "ts": "2026-12-10T19:56",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T19:56",
+   "tool": "git",
+   "title": "docs(학교 시험 안내 글): 원장 실제 발송본 순서 반영 — 링크 묶음이 제목 바로 아래·호칭 위 (12-10 원장)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T19:56",
+   "tool": "claude",
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
+  },
+  {
+   "ts": "2026-12-10T19:49",
+   "tool": "git",
+   "title": "fix(학교 시험 보고서): 원장 글 의미 단위 줄 나눔 — 12-10 원장 실화면 4차",
    "project": "ai-academy"
   },
   {
@@ -2118,12 +2141,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T16:35",
-   "tool": "git",
-   "title": "feat(학교 시험 보고서): 선생님 한마디 강조 표시(**·== 어두운 바탕용 색) · 정답률 안내 원장 목소리('제가') · 적중 기록 문구",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T16:31",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패",
@@ -2140,12 +2157,6 @@
    "tool": "claude",
    "title": "PC 및 봇 불안정 원인",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T16:28",
-   "tool": "git",
-   "title": "feat(학교 시험 보고서): 원장 목소리('제가' — 화면 표시만, 해시 불변)·예상 적중 기록 한 줄(강신중 59.8→59점대)·평소 평균(",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T15:53",
@@ -2224,17 +2235,12 @@
    "tool": "git",
    "title": "Authorize read-only client reports with the existing registered office owner ide",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T04:43",
-   "tool": "git",
-   "title": "Run weekly department reviews and deliver private monthly client reports in the ",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T19:47",
+ "data_at": "2026-12-10T19:57",
  "active_projects": [
   "ai-academy",
-  "cgv-bot"
+  "cgv-bot",
+  "upbit-auto-bot"
  ]
 }
