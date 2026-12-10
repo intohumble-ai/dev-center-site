@@ -4,11 +4,16 @@
    "sessions": 32,
    "sessions_claude": 32,
    "sessions_codex": 0,
-   "automated": 0,
+   "automated": 1,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 75,
    "timeline": [
+    {
+     "ts": "2026-12-10T23:52",
+     "tool": "claude",
+     "title": "AI학원 작업 마무리"
+    },
     {
      "ts": "2026-12-10T23:37",
      "tool": "git",
@@ -28,11 +33,6 @@
      "ts": "2026-12-10T23:21",
      "tool": "git",
      "title": "fix(math mate): 재처리 대기 중 서버 상태를 다시 확인"
-    },
-    {
-     "ts": "2026-12-10T23:09",
-     "tool": "claude",
-     "title": "AI학원 작업 마무리"
     },
     {
      "ts": "2026-12-10T22:07",
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T23:12",
+     "ts": "2026-12-10T23:54",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -473,11 +473,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-10T21:59",
+     "ts": "2026-12-10T23:50",
      "tool": "claude",
      "title": "AI토큰봇 텔레그램 사용량 조회"
     },
@@ -2038,6 +2038,24 @@
  },
  "feed": [
   {
+   "ts": "2026-12-10T23:54",
+   "tool": "claude",
+   "title": "Tenx 증권사 팔란티어 병합 후속",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-10T23:52",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T23:50",
+   "tool": "claude",
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
+  },
+  {
    "ts": "2026-12-10T23:37",
    "tool": "git",
    "title": "fix(math mate): 실행 전에 전용 Codex 패키지를 검증하고 자동 복구",
@@ -2062,18 +2080,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T23:12",
-   "tool": "claude",
-   "title": "Tenx 증권사 팔란티어 병합 후속",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T23:09",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T22:07",
    "tool": "git",
    "title": "fix(일반 보고서 검사): 감사 P2-1 검사 실패해도 검토·링크·카톡 안 멈춤('못 했어요' 경고), P2-2 단원 낱말 일상어·활용형 오탐",
@@ -2084,12 +2090,6 @@
    "tool": "git",
    "title": "test(자동 검사): 가짜 그림 열쇠를 전화번호 꼴이 아닌 값으로",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:59",
-   "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-10T21:57",
@@ -2224,6 +2224,10 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T23:37",
- "active_projects": []
+ "data_at": "2026-12-10T23:54",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "upbit-auto-bot"
+ ]
 }
