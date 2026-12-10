@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T18:03",
+     "ts": "2026-12-10T18:52",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T18:19",
+     "ts": "2026-12-10T18:49",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황",
      "count": 2
@@ -2034,7 +2034,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T18:19",
+   "ts": "2026-12-10T18:52",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T18:49",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
@@ -2044,12 +2050,6 @@
    "tool": "claude",
    "title": "PC 및 봇 불안정 원인",
    "project": "palantir-center"
-  },
-  {
-   "ts": "2026-12-10T18:03",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T18:00",
@@ -2238,6 +2238,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T18:19",
- "active_projects": []
+ "data_at": "2026-12-10T18:54",
+ "active_projects": [
+  "ai-academy",
+  "cgv-bot"
+ ]
 }
