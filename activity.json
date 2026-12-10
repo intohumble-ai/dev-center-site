@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T20:55",
+     "ts": "2026-12-10T21:04",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황"
     },
@@ -402,7 +402,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T20:55",
+   "ts": "2026-12-10T21:04",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
@@ -2236,9 +2236,11 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T20:55",
+ "data_at": "2026-12-10T21:04",
  "active_projects": [
   "ai-academy",
-  "cgv-bot"
+  "cgv-bot",
+  "palantir-center",
+  "upbit-auto-bot"
  ]
 }
