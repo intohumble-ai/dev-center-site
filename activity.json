@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T16:10",
+     "ts": "2026-12-10T16:19",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -71,54 +71,74 @@
     }
    ]
   },
-  "butler-bot": {
-   "sessions": 1,
-   "sessions_claude": 1,
+  "cgv-bot": {
+   "sessions": 7,
+   "sessions_claude": 7,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
    "active_now": true,
-   "commits": 7,
+   "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T16:10",
+     "ts": "2026-12-10T16:14",
+     "tool": "claude",
+     "title": "CGV봇 어벤저스·듄 예약 실패"
+    },
+    {
+     "ts": "2026-12-10T16:12",
      "tool": "claude",
      "title": "PC 및 봇 불안정 원인"
     },
     {
-     "ts": "2026-11-10T21:25",
+     "ts": "2026-12-10T15:53",
      "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+     "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음"
     },
     {
-     "ts": "2026-09-15T11:11",
-     "tool": "git",
-     "title": "fix(equity): equity_daily 의미 정정 — cum_pnl_usd/realized_pnl_usd 추가(ADD COLUMN, 이력"
+     "ts": "2026-12-07T23:25",
+     "tool": "claude",
+     "title": "CGV 작동 안 되는 이유"
     },
     {
-     "ts": "2026-08-01T23:42",
-     "tool": "git",
-     "title": "feat(wave2): 발송 영수증 래퍼(B4) — morning_brief 배선, 팔란티어 audit.db 동형 스키마"
+     "ts": "2026-12-05T02:09",
+     "tool": "claude",
+     "title": "cgv봇 실행 멈춤"
     },
     {
-     "ts": "2026-07-28T19:49",
+     "ts": "2026-12-04T19:26",
      "tool": "git",
-     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
+     "title": "feat(cgv): 금요일 18:00 주말 미판매표 자동취소 + 주말 회차 발권 중단"
     },
     {
-     "ts": "2026-07-28T10:20",
+     "ts": "2026-12-03T22:33",
      "tool": "git",
-     "title": "test(guard): blank telegram tokens in conftest — suites must never see real toke"
+     "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대"
     },
     {
-     "ts": "2026-07-21T20:34",
-     "tool": "git",
-     "title": "feat: telegram command layer (/지명·/지명해제·/지명목록, parse+handlers, poller gated OFF "
+     "ts": "2026-11-23T15:29",
+     "tool": "claude",
+     "title": "cgv봇 예매 취소 및 정지"
     },
     {
-     "ts": "2026-07-14T02:46",
+     "ts": "2026-11-17T19:23",
+     "tool": "claude",
+     "title": "cgv봇 복구"
+    },
+    {
+     "ts": "2026-11-17T17:45",
      "tool": "git",
-     "title": "feat: butler-bot Phase 1 (관찰 모드) — 위시리스트 타이밍 집사: 진단카드+진입상태머신(3분할)+가상집행·근거카드+보유관리"
+     "title": "feat(cgv): siege 영화별 허용 극장(movie_site_allow)·금지 관(movie_screen_deny)"
+    },
+    {
+     "ts": "2026-11-17T16:52",
+     "tool": "git",
+     "title": "fix(cgv): pay_ui 결제 절대 상한 50000→70000 + 하루한도·결제보류 테스트 격리"
+    },
+    {
+     "ts": "2026-11-12T14:58",
+     "tool": "claude",
+     "title": "MCP 설정 상태 확인"
     }
    ]
   },
@@ -261,77 +281,6 @@
      "ts": "2026-09-24T15:52",
      "tool": "git",
      "title": "fix(managed): 3차 재감사 — '일시정지 휴식' 은 창 끝까지 일시정지였고 오늘 시도가 없을 때만"
-    }
-   ]
-  },
-  "cgv-bot": {
-   "sessions": 6,
-   "sessions_claude": 6,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-12-10",
-   "active_now": true,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-12-10T16:03",
-     "tool": "claude",
-     "title": "CGV봇 어벤저스·듄 예약 실패"
-    },
-    {
-     "ts": "2026-12-10T15:53",
-     "tool": "git",
-     "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음"
-    },
-    {
-     "ts": "2026-12-07T23:25",
-     "tool": "claude",
-     "title": "CGV 작동 안 되는 이유"
-    },
-    {
-     "ts": "2026-12-05T02:09",
-     "tool": "claude",
-     "title": "cgv봇 실행 멈춤"
-    },
-    {
-     "ts": "2026-12-04T19:26",
-     "tool": "git",
-     "title": "feat(cgv): 금요일 18:00 주말 미판매표 자동취소 + 주말 회차 발권 중단"
-    },
-    {
-     "ts": "2026-12-03T22:33",
-     "tool": "git",
-     "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대"
-    },
-    {
-     "ts": "2026-11-23T15:29",
-     "tool": "claude",
-     "title": "cgv봇 예매 취소 및 정지"
-    },
-    {
-     "ts": "2026-11-17T19:23",
-     "tool": "claude",
-     "title": "cgv봇 복구"
-    },
-    {
-     "ts": "2026-11-17T17:45",
-     "tool": "git",
-     "title": "feat(cgv): siege 영화별 허용 극장(movie_site_allow)·금지 관(movie_screen_deny)"
-    },
-    {
-     "ts": "2026-11-17T16:52",
-     "tool": "git",
-     "title": "fix(cgv): pay_ui 결제 절대 상한 50000→70000 + 하루한도·결제보류 테스트 격리"
-    },
-    {
-     "ts": "2026-11-12T14:58",
-     "tool": "claude",
-     "title": "MCP 설정 상태 확인"
-    },
-    {
-     "ts": "2026-11-10T21:50",
-     "tool": "git",
-     "title": "chore(hook): 문서만 바뀐 커밋은 pytest·ruff 생략"
     }
    ]
   },
@@ -888,6 +837,52 @@
      "ts": "2026-09-29T09:17",
      "tool": "git",
      "title": "w16/pairbook: re-audit P1 — calendar days with zero bars also wait then get jour"
+    }
+   ]
+  },
+  "butler-bot": {
+   "sessions": 0,
+   "sessions_claude": 0,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-11-10",
+   "active_now": false,
+   "commits": 7,
+   "timeline": [
+    {
+     "ts": "2026-11-10T21:25",
+     "tool": "git",
+     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-09-15T11:11",
+     "tool": "git",
+     "title": "fix(equity): equity_daily 의미 정정 — cum_pnl_usd/realized_pnl_usd 추가(ADD COLUMN, 이력"
+    },
+    {
+     "ts": "2026-08-01T23:42",
+     "tool": "git",
+     "title": "feat(wave2): 발송 영수증 래퍼(B4) — morning_brief 배선, 팔란티어 audit.db 동형 스키마"
+    },
+    {
+     "ts": "2026-07-28T19:49",
+     "tool": "git",
+     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
+    },
+    {
+     "ts": "2026-07-28T10:20",
+     "tool": "git",
+     "title": "test(guard): blank telegram tokens in conftest — suites must never see real toke"
+    },
+    {
+     "ts": "2026-07-21T20:34",
+     "tool": "git",
+     "title": "feat: telegram command layer (/지명·/지명해제·/지명목록, parse+handlers, poller gated OFF "
+    },
+    {
+     "ts": "2026-07-14T02:46",
+     "tool": "git",
+     "title": "feat: butler-bot Phase 1 (관찰 모드) — 위시리스트 타이밍 집사: 진단카드+진입상태머신(3분할)+가상집행·근거카드+보유관리"
     }
    ]
   },
@@ -2038,16 +2033,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T16:10",
+   "ts": "2026-12-10T16:19",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T16:10",
+   "ts": "2026-12-10T16:14",
+   "tool": "claude",
+   "title": "CGV봇 어벤저스·듄 예약 실패",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-10T16:12",
    "tool": "claude",
    "title": "PC 및 봇 불안정 원인",
-   "project": "butler-bot"
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T16:07",
@@ -2060,12 +2061,6 @@
    "tool": "git",
    "title": "fix(시험 분석 안내 글): 재감사 P2-1 — 시험 설명·요구한 힘 문단에 아이 이름이 나오면 거름(구조 규칙) + 결과 어간 보강, 오탐 ",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T16:03",
-   "tool": "claude",
-   "title": "CGV봇 어벤저스·듄 예약 실패",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T15:59",
@@ -2260,10 +2255,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T16:10",
+ "data_at": "2026-12-10T16:19",
  "active_projects": [
   "ai-academy",
-  "butler-bot",
   "cgv-bot"
  ]
 }
