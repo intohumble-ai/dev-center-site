@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T21:50",
+     "ts": "2026-12-10T21:52",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T21:49",
+     "ts": "2026-12-10T22:00",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -294,7 +294,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T21:48",
+     "ts": "2026-12-10T21:59",
      "tool": "claude",
      "title": "컴퓨터 드라이브, 램, CPU 상태 점검"
     },
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -544,11 +544,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-10T21:27",
+     "ts": "2026-12-10T21:59",
      "tool": "claude",
      "title": "AI토큰봇 텔레그램 사용량 조회"
     },
@@ -2038,7 +2038,25 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T21:50",
+   "ts": "2026-12-10T22:00",
+   "tool": "claude",
+   "title": "Tenx 증권사 팔란티어 병합 후속",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-10T21:59",
+   "tool": "claude",
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
+  },
+  {
+   "ts": "2026-12-10T21:59",
+   "tool": "claude",
+   "title": "컴퓨터 드라이브, 램, CPU 상태 점검",
+   "project": "toss-marketing-center"
+  },
+  {
+   "ts": "2026-12-10T21:52",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
@@ -2048,18 +2066,6 @@
    "tool": "git",
    "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:49",
-   "tool": "claude",
-   "title": "Tenx 증권사 팔란티어 병합 후속",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T21:48",
-   "tool": "claude",
-   "title": "컴퓨터 드라이브, 램, CPU 상태 점검",
-   "project": "toss-marketing-center"
   },
   {
    "ts": "2026-12-10T21:45",
@@ -2072,12 +2078,6 @@
    "tool": "git",
    "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T21:27",
-   "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-10T21:23",
@@ -2248,11 +2248,11 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T21:50",
+ "data_at": "2026-12-10T22:00",
  "active_projects": [
   "ai-academy",
   "ai-securities",
-  "palantir-center",
-  "toss-marketing-center"
+  "toss-marketing-center",
+  "upbit-auto-bot"
  ]
 }
