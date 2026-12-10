@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T22:10",
+     "ts": "2026-12-10T22:20",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T22:10",
+   "ts": "2026-12-10T22:20",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
@@ -2228,18 +2228,11 @@
    "tool": "claude",
    "title": "PC 및 봇 불안정 원인",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T16:31",
-   "tool": "claude",
-   "title": "CGV봇 어벤저스·듄 예약 실패",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-10T22:10",
+ "data_at": "2026-12-10T22:20",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
-  "upbit-auto-bot"
+  "ai-securities"
  ]
 }
