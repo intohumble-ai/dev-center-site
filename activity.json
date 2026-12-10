@@ -10,9 +10,14 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T19:56",
+     "ts": "2026-12-10T20:07",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-10T20:02",
+     "tool": "git",
+     "title": "docs(학교 시험): 학부모 공통 보고서 안내 글 — 원장 실제 발송본(광명북중) 견본·바꾼 점 학습 (12-10 원장)"
     },
     {
      "ts": "2026-12-10T19:56",
@@ -61,11 +66,6 @@
     },
     {
      "ts": "2026-12-10T16:45",
-     "tool": "git",
-     "title": "fix(학교 시험 보고서): 감사 P2 — 평소 평균 비교는 중학교 시험만·총점 100점 기준으로 환산, 적중 기록 제목 비교 띄어쓰기·'중학교"
-    },
-    {
-     "ts": "2026-12-10T16:45",
      "tool": "claude",
      "title": "PC 및 봇 불안정 원인"
     }
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T19:57",
+     "ts": "2026-12-10T20:05",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황",
      "count": 2
@@ -403,7 +403,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -478,7 +478,7 @@
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-10T19:56",
+     "ts": "2026-12-10T20:02",
      "tool": "claude",
      "title": "AI토큰봇 텔레그램 사용량 조회"
     },
@@ -2039,15 +2039,27 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T19:57",
+   "ts": "2026-12-10T20:07",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:05",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T19:56",
+   "ts": "2026-12-10T20:02",
    "tool": "claude",
-   "title": "AI학원 작업 마무리",
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
+  },
+  {
+   "ts": "2026-12-10T20:02",
+   "tool": "git",
+   "title": "docs(학교 시험): 학부모 공통 보고서 안내 글 — 원장 실제 발송본(광명북중) 견본·바꾼 점 학습 (12-10 원장)",
    "project": "ai-academy"
   },
   {
@@ -2055,12 +2067,6 @@
    "tool": "git",
    "title": "docs(학교 시험 안내 글): 원장 실제 발송본 순서 반영 — 링크 묶음이 제목 바로 아래·호칭 위 (12-10 원장)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T19:56",
-   "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-10T19:49",
@@ -2126,12 +2132,6 @@
    "ts": "2026-12-10T16:53",
    "tool": "git",
    "title": "test(학교 시험 보고서): 재감사 P2 — 막대 테스트를 단계 막대 범위로 좁힘(최대 배점 단계 ▮%·나머지 비율), 학생 보고서 화면의 적",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T16:45",
-   "tool": "git",
-   "title": "fix(학교 시험 보고서): 감사 P2 — 평소 평균 비교는 중학교 시험만·총점 100점 기준으로 환산, 적중 기록 제목 비교 띄어쓰기·'중학교",
    "project": "ai-academy"
   },
   {
@@ -2237,10 +2237,11 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T19:57",
+ "data_at": "2026-12-10T20:07",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
+  "palantir-center",
   "upbit-auto-bot"
  ]
 }
