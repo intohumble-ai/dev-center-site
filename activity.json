@@ -10,9 +10,39 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T21:52",
+     "ts": "2026-12-10T22:10",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-10T22:07",
+     "tool": "git",
+     "title": "fix(일반 보고서 검사): 감사 P2-1 검사 실패해도 검토·링크·카톡 안 멈춤('못 했어요' 경고), P2-2 단원 낱말 일상어·활용형 오탐"
+    },
+    {
+     "ts": "2026-12-10T22:02",
+     "tool": "git",
+     "title": "test(자동 검사): 가짜 그림 열쇠를 전화번호 꼴이 아닌 값으로"
+    },
+    {
+     "ts": "2026-12-10T21:57",
+     "tool": "git",
+     "title": "docs(시험 분석 보고서 공통): 원장 글 자동 검사 규칙"
+    },
+    {
+     "ts": "2026-12-10T21:56",
+     "tool": "git",
+     "title": "feat(시험 분석 보고서 공통): 원장 글 자동 검사 8가지(경고만) — 저장 응답·원장 화면 '확인할 것 N개'"
+    },
+    {
+     "ts": "2026-12-10T21:52",
+     "tool": "git",
+     "title": "fix(자동 학습): '신규 학부모' 를 첫 인사 표시에서 제외"
+    },
+    {
+     "ts": "2026-12-10T21:51",
+     "tool": "git",
+     "title": "fix(자동 학습): 재감사 P3 — 첫 인사 표시에서 '잘 부탁드립니다' 제외, 판정 순서 지키는 시험"
     },
     {
      "ts": "2026-12-10T21:50",
@@ -20,54 +50,24 @@
      "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)"
     },
     {
+     "ts": "2026-12-10T21:47",
+     "tool": "git",
+     "title": "fix(자동 학습): 감사 P2-1 첫 수업 안내 분류는 시험 신호 뒤·첫 인사 표시 있을 때만, P3-2 추천 수에서 안내 글 제외, P3-3"
+    },
+    {
+     "ts": "2026-12-10T21:37",
+     "tool": "git",
+     "title": "chore(보낸 글 기억): 쓰이지 않는 견본 가림 함수 지움"
+    },
+    {
+     "ts": "2026-12-10T21:28",
+     "tool": "git",
+     "title": "feat(보낸 글 기억): 전체 카톡으로 실제 나간 글 자동 학습 + 첫 인사 분류 + 견본 사용처 넓히기 + 지난 발송분 채우기"
+    },
+    {
      "ts": "2026-12-10T20:30",
      "tool": "git",
      "title": "chore(카톡 다리): 빌드 경고(동적 경로 추적) 없애기"
-    },
-    {
-     "ts": "2026-12-10T20:25",
-     "tool": "git",
-     "title": "test(카톡 다리): 못 깨우면 기다리지 않고 바로 안 보냄"
-    },
-    {
-     "ts": "2026-12-10T20:24",
-     "tool": "git",
-     "title": "fix(카톡): 도우미를 원장 화면 세션의 예약 작업(다리)으로 실행 — WSL 이 세션 0 에서 다시 켜져도 PC 카톡이 보이게 (12-10)"
-    },
-    {
-     "ts": "2026-12-10T20:20",
-     "tool": "git",
-     "title": "docs(전체 카톡): 2026-12-10 학교 시험 분석 보고서(학부모 공통) 안내 글 [카톡 바로 보내기] 승인 확장 · 사용법 · 아이 방"
-    },
-    {
-     "ts": "2026-12-10T20:19",
-     "tool": "git",
-     "title": "test(공통 안내 글): 두 번 방지 시험을 8일 뒤 시계로(7일 규칙과 구분 — 뮤테이션으로 확인)"
-    },
-    {
-     "ts": "2026-12-10T20:18",
-     "tool": "git",
-     "title": "feat(학교 시험 공통 보고서): 안내 글 학부모/아이 · [카톡 바로 보내기](기존 학생별 묶음 meta sg) · 아이 [글+링크 복사]"
-    },
-    {
-     "ts": "2026-12-10T20:08",
-     "tool": "git",
-     "title": "docs(학교 시험): 아이에게 보내는 시험 분석 안내 글 — 원장 실제 발송본(반말·쌤·{아이}야) 견본 학습 (12-10 원장)"
-    },
-    {
-     "ts": "2026-12-10T20:02",
-     "tool": "git",
-     "title": "docs(학교 시험): 학부모 공통 보고서 안내 글 — 원장 실제 발송본(광명북중) 견본·바꾼 점 학습 (12-10 원장)"
-    },
-    {
-     "ts": "2026-12-10T19:56",
-     "tool": "git",
-     "title": "docs(학교 시험 안내 글): 원장 실제 발송본 순서 반영 — 링크 묶음이 제목 바로 아래·호칭 위 (12-10 원장)"
-    },
-    {
-     "ts": "2026-12-10T19:49",
-     "tool": "git",
-     "title": "fix(학교 시험 보고서): 원장 글 의미 단위 줄 나눔 — 12-10 원장 실화면 4차"
     }
    ]
   },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T22:00",
+     "ts": "2026-12-10T22:10",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -281,77 +281,6 @@
      "ts": "2026-09-24T15:52",
      "tool": "git",
      "title": "fix(managed): 3차 재감사 — '일시정지 휴식' 은 창 끝까지 일시정지였고 오늘 시도가 없을 때만"
-    }
-   ]
-  },
-  "toss-marketing-center": {
-   "sessions": 4,
-   "sessions_claude": 2,
-   "sessions_codex": 2,
-   "automated": 1,
-   "last_day": "2026-12-10",
-   "active_now": true,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-12-10T21:59",
-     "tool": "claude",
-     "title": "컴퓨터 드라이브, 램, CPU 상태 점검"
-    },
-    {
-     "ts": "2026-11-30T23:41",
-     "tool": "claude",
-     "title": "PC 이전 후 IP 변경 대상 서비스"
-    },
-    {
-     "ts": "2026-10-15T13:29",
-     "tool": "codex",
-     "title": "새 Local Edge 연결 확인"
-    },
-    {
-     "ts": "2026-10-14T17:40",
-     "tool": "codex",
-     "title": "Edge 탭 목록 읽기"
-    },
-    {
-     "ts": "2026-10-10T15:22",
-     "tool": "git",
-     "title": "deal_page disclosure fail-closed; pin reused threads_verdict link to the product"
-    },
-    {
-     "ts": "2026-10-10T15:08",
-     "tool": "git",
-     "title": "sado-link: cold-audit fixes — product_id 7-day rule, toss host detection, bulk w"
-    },
-    {
-     "ts": "2026-10-10T14:30",
-     "tool": "git",
-     "title": "sado-link: arbiter spacing 30 via config; Threads link reply issues its own tagg"
-    },
-    {
-     "ts": "2026-10-10T14:15",
-     "tool": "git",
-     "title": "sado-link: home 🟢 sharelink auto-issue + 🟢 verdict link reply + user's post form"
-    },
-    {
-     "ts": "2026-10-10T12:23",
-     "tool": "git",
-     "title": "home: gate recent verdict changes too; align peer-evidence fixtures; E2E gate te"
-    },
-    {
-     "ts": "2026-10-10T12:09",
-     "tool": "git",
-     "title": "home picks: apply the verified-comparison allowlist (fail-closed)"
-    },
-    {
-     "ts": "2026-10-10T11:41",
-     "tool": "git",
-     "title": "Thumbnails: tolerate a bad blocklist, follow the newest observation, worker URL "
-    },
-    {
-     "ts": "2026-10-10T11:20",
-     "tool": "git",
-     "title": "Home/verdict payload: optional thumbnail_url (Toss image URL or null)"
     }
    ]
   },
@@ -667,6 +596,77 @@
      "ts": "2026-09-24T14:48",
      "tool": "git",
      "title": "feat(maint): SPRINT0 A1 — tp1 선기록 오염 포지션용 봇 소유 유지보수 경로(기본 dry-run)"
+    }
+   ]
+  },
+  "toss-marketing-center": {
+   "sessions": 3,
+   "sessions_claude": 1,
+   "sessions_codex": 2,
+   "automated": 1,
+   "last_day": "2026-11-30",
+   "active_now": false,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-11-30T23:41",
+     "tool": "claude",
+     "title": "PC 이전 후 IP 변경 대상 서비스"
+    },
+    {
+     "ts": "2026-10-15T13:29",
+     "tool": "codex",
+     "title": "새 Local Edge 연결 확인"
+    },
+    {
+     "ts": "2026-10-14T17:40",
+     "tool": "codex",
+     "title": "Edge 탭 목록 읽기"
+    },
+    {
+     "ts": "2026-10-10T15:22",
+     "tool": "git",
+     "title": "deal_page disclosure fail-closed; pin reused threads_verdict link to the product"
+    },
+    {
+     "ts": "2026-10-10T15:08",
+     "tool": "git",
+     "title": "sado-link: cold-audit fixes — product_id 7-day rule, toss host detection, bulk w"
+    },
+    {
+     "ts": "2026-10-10T14:30",
+     "tool": "git",
+     "title": "sado-link: arbiter spacing 30 via config; Threads link reply issues its own tagg"
+    },
+    {
+     "ts": "2026-10-10T14:15",
+     "tool": "git",
+     "title": "sado-link: home 🟢 sharelink auto-issue + 🟢 verdict link reply + user's post form"
+    },
+    {
+     "ts": "2026-10-10T12:23",
+     "tool": "git",
+     "title": "home: gate recent verdict changes too; align peer-evidence fixtures; E2E gate te"
+    },
+    {
+     "ts": "2026-10-10T12:09",
+     "tool": "git",
+     "title": "home picks: apply the verified-comparison allowlist (fail-closed)"
+    },
+    {
+     "ts": "2026-10-10T11:41",
+     "tool": "git",
+     "title": "Thumbnails: tolerate a bad blocklist, follow the newest observation, worker URL "
+    },
+    {
+     "ts": "2026-10-10T11:20",
+     "tool": "git",
+     "title": "Home/verdict payload: optional thumbnail_url (Toss image URL or null)"
+    },
+    {
+     "ts": "2026-10-10T11:02",
+     "tool": "git",
+     "title": "fix(ask): 물티슈 /ask peers from 33669 (human wipes), not 20353 (pet wipes)"
     }
    ]
   },
@@ -2038,10 +2038,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T22:00",
+   "ts": "2026-12-10T22:10",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-10T22:10",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T22:07",
+   "tool": "git",
+   "title": "fix(일반 보고서 검사): 감사 P2-1 검사 실패해도 검토·링크·카톡 안 멈춤('못 했어요' 경고), P2-2 단원 낱말 일상어·활용형 오탐",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T22:02",
+   "tool": "git",
+   "title": "test(자동 검사): 가짜 그림 열쇠를 전화번호 꼴이 아닌 값으로",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T21:59",
@@ -2050,21 +2068,39 @@
    "project": "upbit-auto-bot"
   },
   {
-   "ts": "2026-12-10T21:59",
-   "tool": "claude",
-   "title": "컴퓨터 드라이브, 램, CPU 상태 점검",
-   "project": "toss-marketing-center"
+   "ts": "2026-12-10T21:57",
+   "tool": "git",
+   "title": "docs(시험 분석 보고서 공통): 원장 글 자동 검사 규칙",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T21:56",
+   "tool": "git",
+   "title": "feat(시험 분석 보고서 공통): 원장 글 자동 검사 8가지(경고만) — 저장 응답·원장 화면 '확인할 것 N개'",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T21:52",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리",
+   "tool": "git",
+   "title": "fix(자동 학습): '신규 학부모' 를 첫 인사 표시에서 제외",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T21:51",
+   "tool": "git",
+   "title": "fix(자동 학습): 재감사 P3 — 첫 인사 표시에서 '잘 부탁드립니다' 제외, 판정 순서 지키는 시험",
    "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T21:50",
    "tool": "git",
    "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T21:47",
+   "tool": "git",
+   "title": "fix(자동 학습): 감사 P2-1 첫 수업 안내 분류는 시험 신호 뒤·첫 인사 표시 있을 때만, P3-2 추천 수에서 안내 글 제외, P3-3",
    "project": "ai-academy"
   },
   {
@@ -2078,6 +2114,18 @@
    "tool": "git",
    "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-10T21:37",
+   "tool": "git",
+   "title": "chore(보낸 글 기억): 쓰이지 않는 견본 가림 함수 지움",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T21:28",
+   "tool": "git",
+   "title": "feat(보낸 글 기억): 전체 카톡으로 실제 나간 글 자동 학습 + 첫 인사 분류 + 견본 사용처 넓히기 + 지난 발송분 채우기",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T21:23",
@@ -2104,46 +2152,10 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T20:24",
-   "tool": "git",
-   "title": "fix(카톡): 도우미를 원장 화면 세션의 예약 작업(다리)으로 실행 — WSL 이 세션 0 에서 다시 켜져도 PC 카톡이 보이게 (12-10)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T20:20",
-   "tool": "git",
-   "title": "docs(전체 카톡): 2026-12-10 학교 시험 분석 보고서(학부모 공통) 안내 글 [카톡 바로 보내기] 승인 확장 · 사용법 · 아이 방",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T20:19",
-   "tool": "git",
-   "title": "test(공통 안내 글): 두 번 방지 시험을 8일 뒤 시계로(7일 규칙과 구분 — 뮤테이션으로 확인)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T20:18",
-   "tool": "git",
-   "title": "feat(학교 시험 공통 보고서): 안내 글 학부모/아이 · [카톡 바로 보내기](기존 학생별 묶음 meta sg) · 아이 [글+링크 복사]",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T20:17",
    "tool": "git",
    "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T20:08",
-   "tool": "git",
-   "title": "docs(학교 시험): 아이에게 보내는 시험 분석 안내 글 — 원장 실제 발송본(반말·쌤·{아이}야) 견본 학습 (12-10 원장)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T20:02",
-   "tool": "git",
-   "title": "docs(학교 시험): 학부모 공통 보고서 안내 글 — 원장 실제 발송본(광명북중) 견본·바꾼 점 학습 (12-10 원장)",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T20:01",
@@ -2152,28 +2164,10 @@
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T19:56",
-   "tool": "git",
-   "title": "docs(학교 시험 안내 글): 원장 실제 발송본 순서 반영 — 링크 묶음이 제목 바로 아래·호칭 위 (12-10 원장)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T19:49",
-   "tool": "git",
-   "title": "fix(학교 시험 보고서): 원장 글 의미 단위 줄 나눔 — 12-10 원장 실화면 4차",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T19:30",
    "tool": "git",
    "title": "fix(cgv): 하루 한도 셈에서 '사람이 취소한 표'만 제외 — 봇 자동취소는 계속 셈",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T19:16",
-   "tool": "git",
-   "title": "fix(학교 시험 보고서): 문장 끝 낱말이 혼자 다음 줄로 떨어지지 않게 — 12-10 원장 실화면 3차",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T19:12",
@@ -2240,19 +2234,12 @@
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T16:30",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리 여부",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T22:00",
+ "data_at": "2026-12-10T22:10",
  "active_projects": [
   "ai-academy",
   "ai-securities",
-  "toss-marketing-center",
   "upbit-auto-bot"
  ]
 }
