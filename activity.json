@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T15:24",
+     "ts": "2026-12-10T15:37",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -274,7 +274,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T15:24",
+     "ts": "2026-12-10T15:37",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패"
     },
@@ -2038,16 +2038,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T15:24",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리 여부",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T15:24",
+   "ts": "2026-12-10T15:37",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-10T15:37",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리 여부",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T14:42",
@@ -2260,7 +2260,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T15:28",
+ "data_at": "2026-12-10T15:37",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
