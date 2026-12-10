@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 75,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T22:20",
+     "ts": "2026-12-10T22:31",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T22:20",
+   "ts": "2026-12-10T22:31",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
@@ -2222,17 +2222,10 @@
    "tool": "git",
    "title": "feat(cgv): 대작 판정 모듈(대작 사전예매 1단계) — 예매율 ▮%·제목 표지 + claude -p 격리 웹 판정",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T16:45",
-   "tool": "claude",
-   "title": "PC 및 봇 불안정 원인",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T22:20",
+ "data_at": "2026-12-10T22:31",
  "active_projects": [
-  "ai-academy",
   "ai-securities"
  ]
 }
