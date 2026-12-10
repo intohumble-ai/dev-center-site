@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T22:10",
+     "ts": "2026-12-10T23:09",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T23:01",
+     "ts": "2026-12-10T23:12",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -2038,13 +2038,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T23:01",
+   "ts": "2026-12-10T23:12",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-10T22:10",
+   "ts": "2026-12-10T23:09",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
@@ -2224,7 +2224,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-10T23:01",
+ "data_at": "2026-12-10T23:12",
  "active_projects": [
   "ai-academy",
   "ai-securities",
