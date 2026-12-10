@@ -152,7 +152,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-11T00:04",
+     "ts": "2026-12-11T00:13",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-11T00:04",
+   "ts": "2026-12-11T00:13",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
@@ -2224,7 +2224,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-11T00:04",
+ "data_at": "2026-12-11T00:13",
  "active_projects": [
   "ai-academy",
   "ai-securities",
