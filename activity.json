@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T17:06",
+     "ts": "2026-12-10T17:14",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T16:52",
+     "ts": "2026-12-10T17:07",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황"
     },
@@ -2033,22 +2033,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T17:06",
+   "ts": "2026-12-10T17:14",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T17:07",
+   "tool": "claude",
+   "title": "CGV봇 어벤저스·듄 예약 실패 현황",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T16:53",
    "tool": "git",
    "title": "test(학교 시험 보고서): 재감사 P2 — 막대 테스트를 단계 막대 범위로 좁힘(최대 배점 단계 ▮%·나머지 비율), 학생 보고서 화면의 적",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T16:52",
-   "tool": "claude",
-   "title": "CGV봇 어벤저스·듄 예약 실패 현황",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T16:45",
@@ -2249,7 +2249,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T17:06",
+ "data_at": "2026-12-10T17:14",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
