@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T20:32",
+     "ts": "2026-12-10T20:52",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -81,65 +81,64 @@
    "commits": 15,
    "timeline": [
     {
+     "ts": "2026-12-10T20:55",
+     "tool": "claude",
+     "title": "CGV봇 어벤저스·듄 예약 실패 현황"
+    },
+    {
      "ts": "2026-12-10T20:36",
-     "tool": "claude",
-     "title": "CGV봇 어벤저스·듄 예약 실패 현황",
-     "count": 2
-    },
-    {
-     "ts": "2026-12-10T16:31",
-     "tool": "claude",
-     "title": "CGV봇 어벤저스·듄 예약 실패"
-    },
-    {
-     "ts": "2026-12-10T16:30",
-     "tool": "claude",
-     "title": "PC 및 봇 불안정 원인"
-    },
-    {
-     "ts": "2026-12-10T15:53",
      "tool": "git",
-     "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음"
+     "title": "fix(cgv): 대작 칸 결정값 맞춤 — 동시 6·(영화,주말)당 2·금액 상한 ▮▮+ live 아닐 때 9일 밖 조회 끔"
     },
     {
-     "ts": "2026-12-07T23:25",
-     "tool": "claude",
-     "title": "CGV 작동 안 되는 이유"
-    },
-    {
-     "ts": "2026-12-05T02:09",
-     "tool": "claude",
-     "title": "cgv봇 실행 멈춤"
-    },
-    {
-     "ts": "2026-12-04T19:26",
+     "ts": "2026-12-10T20:17",
      "tool": "git",
-     "title": "feat(cgv): 금요일 18:00 주말 미판매표 자동취소 + 주말 회차 발권 중단"
+     "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)"
     },
     {
-     "ts": "2026-12-03T22:33",
+     "ts": "2026-12-10T20:01",
      "tool": "git",
-     "title": "feat(cgv): 용산 빡셈 알림 + siege 예매율 순위 우대"
+     "title": "fix(cgv): 봇 취소가 시간초과·장부 쓰기 실패로 '사람 취소'로 오분류되던 경로 차단"
     },
     {
-     "ts": "2026-11-23T15:29",
+     "ts": "2026-12-10T19:30",
+     "tool": "git",
+     "title": "fix(cgv): 하루 한도 셈에서 '사람이 취소한 표'만 제외 — 봇 자동취소는 계속 셈"
+    },
+    {
+     "ts": "2026-12-10T19:12",
+     "tool": "git",
+     "title": "개인 생활 관련 작업"
+    },
+    {
+     "ts": "2026-12-10T18:51",
+     "tool": "git",
+     "title": "fix(cgv): 성공 알림·로그·저널·등급을 실제 잡은 좌석 기준으로 + 데몬 자동 짝 수락"
+    },
+    {
+     "ts": "2026-12-10T18:35",
+     "tool": "git",
+     "title": "개인 생활 관련 작업"
+    },
+    {
+     "ts": "2026-12-10T18:20",
+     "tool": "git",
+     "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외"
+    },
+    {
+     "ts": "2026-12-10T18:05",
+     "tool": "git",
+     "title": "chore(hook): 워크트리 커밋 검사가 그 워크트리 코드를 테스트하도록 + 종료코드 판정"
+    },
+    {
+     "ts": "2026-12-10T17:58",
      "tool": "claude",
-     "title": "cgv봇 예매 취소 및 정지"
+     "title": "CGV봇 어벤저스·듄 예약 실패 현황"
     },
     {
-     "ts": "2026-11-17T19:23",
-     "tool": "claude",
-     "title": "cgv봇 복구"
-    },
-    {
-     "ts": "2026-11-17T17:45",
+     "ts": "2026-12-10T16:49",
      "tool": "git",
-     "title": "feat(cgv): siege 영화별 허용 극장(movie_site_allow)·금지 관(movie_screen_deny)"
-    },
-    {
-     "ts": "2026-11-17T16:52",
-     "tool": "git",
-     "title": "fix(cgv): pay_ui 결제 절대 상한 50000→70000 + 하루한도·결제보류 테스트 격리"
+     "title": "feat(cgv): 대작 판정 모듈(대작 사전예매 1단계) — 예매율 ▮%·제목 표지 + claude -p 격리 웹 판정"
     }
    ]
   },
@@ -2039,16 +2038,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T20:36",
+   "ts": "2026-12-10T20:55",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T20:32",
+   "ts": "2026-12-10T20:52",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:36",
+   "tool": "git",
+   "title": "fix(cgv): 대작 칸 결정값 맞춤 — 동시 6·(영화,주말)당 2·금액 상한 ▮▮+ live 아닐 때 9일 밖 조회 끔",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T20:30",
@@ -2075,6 +2080,12 @@
    "project": "upbit-auto-bot"
   },
   {
+   "ts": "2026-12-10T20:17",
+   "tool": "git",
+   "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-10T20:08",
    "tool": "git",
    "title": "docs(학교 시험): 아이에게 보내는 시험 분석 안내 글 — 원장 실제 발송본(반말·쌤·{아이}야) 견본 학습 (12-10 원장)",
@@ -2085,6 +2096,12 @@
    "tool": "git",
    "title": "docs(학교 시험): 학부모 공통 보고서 안내 글 — 원장 실제 발송본(광명북중) 견본·바꾼 점 학습 (12-10 원장)",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:01",
+   "tool": "git",
+   "title": "fix(cgv): 봇 취소가 시간초과·장부 쓰기 실패로 '사람 취소'로 오분류되던 경로 차단",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T19:56",
@@ -2099,16 +2116,52 @@
    "project": "ai-academy"
   },
   {
+   "ts": "2026-12-10T19:30",
+   "tool": "git",
+   "title": "fix(cgv): 하루 한도 셈에서 '사람이 취소한 표'만 제외 — 봇 자동취소는 계속 셈",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-10T19:16",
    "tool": "git",
    "title": "fix(학교 시험 보고서): 문장 끝 낱말이 혼자 다음 줄로 떨어지지 않게 — 12-10 원장 실화면 3차",
    "project": "ai-academy"
   },
   {
+   "ts": "2026-12-10T19:12",
+   "tool": "git",
+   "title": "개인 생활 관련 작업",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-10T18:51",
+   "tool": "git",
+   "title": "fix(cgv): 성공 알림·로그·저널·등급을 실제 잡은 좌석 기준으로 + 데몬 자동 짝 수락",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-10T18:35",
+   "tool": "git",
+   "title": "개인 생활 관련 작업",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-10T18:20",
+   "tool": "git",
+   "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-10T18:07",
    "tool": "claude",
    "title": "PC 및 봇 불안정 원인",
    "project": "palantir-center"
+  },
+  {
+   "ts": "2026-12-10T18:05",
+   "tool": "git",
+   "title": "chore(hook): 워크트리 커밋 검사가 그 워크트리 코드를 테스트하도록 + 종료코드 판정",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T18:00",
@@ -2139,6 +2192,12 @@
    "tool": "git",
    "title": "Recover incomplete department settlements and show verified directive receipt an",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-10T16:49",
+   "tool": "git",
+   "title": "feat(cgv): 대작 판정 모듈(대작 사전예매 1단계) — 예매율 ▮%·제목 표지 + claude -p 격리 웹 판정",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T16:45",
@@ -2175,70 +2234,11 @@
    "tool": "claude",
    "title": "ai학원 프로그램 메시지 학습 발송 기능",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-09T15:17",
-   "tool": "claude",
-   "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T15:17",
-   "tool": "claude",
-   "title": "AI학원 프로그램 TV 링크 및 대시보드 버튼",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-09T07:25",
-   "tool": "git",
-   "title": "Restore the three owner rooms from the HQ plan using existing read-only projecti",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T06:48",
-   "tool": "git",
-   "title": "Validate typed deposit amounts and receipt IDs as explicit ASCII fields",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T06:32",
-   "tool": "git",
-   "title": "Reconcile the shared dollar wallet before recommending new capital",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T06:15",
-   "tool": "git",
-   "title": "Honor current department cash reconciliation in deposit proposals",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T06:13",
-   "tool": "git",
-   "title": "Prepare owner-only new deposit allocation proposals from published department de",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T05:36",
-   "tool": "git",
-   "title": "Expose the current department agenda through the protected owner inbox",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T05:34",
-   "tool": "git",
-   "title": "Route recurring, evidence-backed department proposals to the owner",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T04:54",
-   "tool": "git",
-   "title": "Show the full observed precision of weekly strategy returns and whole won in cus",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T20:36",
+ "data_at": "2026-12-10T20:55",
  "active_projects": [
+  "ai-academy",
   "cgv-bot"
  ]
 }
