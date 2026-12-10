@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T20:52",
+     "ts": "2026-12-10T21:16",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -28,6 +28,21 @@
      "ts": "2026-12-10T20:24",
      "tool": "git",
      "title": "fix(카톡): 도우미를 원장 화면 세션의 예약 작업(다리)으로 실행 — WSL 이 세션 0 에서 다시 켜져도 PC 카톡이 보이게 (12-10)"
+    },
+    {
+     "ts": "2026-12-10T20:20",
+     "tool": "git",
+     "title": "docs(전체 카톡): 2026-12-10 학교 시험 분석 보고서(학부모 공통) 안내 글 [카톡 바로 보내기] 승인 확장 · 사용법 · 아이 방"
+    },
+    {
+     "ts": "2026-12-10T20:19",
+     "tool": "git",
+     "title": "test(공통 안내 글): 두 번 방지 시험을 8일 뒤 시계로(7일 규칙과 구분 — 뮤테이션으로 확인)"
+    },
+    {
+     "ts": "2026-12-10T20:18",
+     "tool": "git",
+     "title": "feat(학교 시험 공통 보고서): 안내 글 학부모/아이 · [카톡 바로 보내기](기존 학생별 묶음 meta sg) · 아이 [글+링크 복사]"
     },
     {
      "ts": "2026-12-10T20:08",
@@ -53,21 +68,6 @@
      "ts": "2026-12-10T19:16",
      "tool": "git",
      "title": "fix(학교 시험 보고서): 문장 끝 낱말이 혼자 다음 줄로 떨어지지 않게 — 12-10 원장 실화면 3차"
-    },
-    {
-     "ts": "2026-12-10T18:00",
-     "tool": "claude",
-     "title": "AI학원 작업 마무리 여부"
-    },
-    {
-     "ts": "2026-12-10T17:44",
-     "tool": "git",
-     "title": "fix(선생님 한마디·다음 시험 준비): 원장 실화면 '줄 나눔 이상' — 문장마다 억지 줄바꿈·text-wrap:pretty 제거, 원장이 넣"
-    },
-    {
-     "ts": "2026-12-10T17:23",
-     "tool": "git",
-     "title": "fix(학교 시험 보고서): 실화면 확인 반영 — '매우 어려운 / 시험입니다' 갈림 방지(낱말+다음 말 nowrap 묶음), 다음 시험 준비도"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -402,7 +402,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2038,16 +2038,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-10T21:16",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-10T21:04",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T20:52",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T20:36",
@@ -2071,6 +2071,24 @@
    "ts": "2026-12-10T20:24",
    "tool": "git",
    "title": "fix(카톡): 도우미를 원장 화면 세션의 예약 작업(다리)으로 실행 — WSL 이 세션 0 에서 다시 켜져도 PC 카톡이 보이게 (12-10)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:20",
+   "tool": "git",
+   "title": "docs(전체 카톡): 2026-12-10 학교 시험 분석 보고서(학부모 공통) 안내 글 [카톡 바로 보내기] 승인 확장 · 사용법 · 아이 방",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:19",
+   "tool": "git",
+   "title": "test(공통 안내 글): 두 번 방지 시험을 8일 뒤 시계로(7일 규칙과 구분 — 뮤테이션으로 확인)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:18",
+   "tool": "git",
+   "title": "feat(학교 시험 공통 보고서): 안내 글 학부모/아이 · [카톡 바로 보내기](기존 학생별 묶음 meta sg) · 아이 [글+링크 복사]",
    "project": "ai-academy"
   },
   {
@@ -2176,18 +2194,6 @@
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T17:44",
-   "tool": "git",
-   "title": "fix(선생님 한마디·다음 시험 준비): 원장 실화면 '줄 나눔 이상' — 문장마다 억지 줄바꿈·text-wrap:pretty 제거, 원장이 넣",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T17:23",
-   "tool": "git",
-   "title": "fix(학교 시험 보고서): 실화면 확인 반영 — '매우 어려운 / 시험입니다' 갈림 방지(낱말+다음 말 nowrap 묶음), 다음 시험 준비도",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T17:02",
    "tool": "git",
    "title": "Recover incomplete department settlements and show verified directive receipt an",
@@ -2228,19 +2234,10 @@
    "tool": "git",
    "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-09T20:24",
-   "tool": "claude",
-   "title": "ai학원 프로그램 메시지 학습 발송 기능",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T21:04",
+ "data_at": "2026-12-10T21:16",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot",
-  "palantir-center",
-  "upbit-auto-bot"
+  "ai-academy"
  ]
 }
