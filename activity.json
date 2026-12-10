@@ -10,6 +10,11 @@
    "commits": 75,
    "timeline": [
     {
+     "ts": "2026-12-10T23:21",
+     "tool": "git",
+     "title": "fix(math mate): 재처리 대기 중 서버 상태를 다시 확인"
+    },
+    {
      "ts": "2026-12-10T23:09",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
@@ -63,11 +68,6 @@
      "ts": "2026-12-10T21:28",
      "tool": "git",
      "title": "feat(보낸 글 기억): 전체 카톡으로 실제 나간 글 자동 학습 + 첫 인사 분류 + 견본 사용처 넓히기 + 지난 발송분 채우기"
-    },
-    {
-     "ts": "2026-12-10T20:30",
-     "tool": "git",
-     "title": "chore(카톡 다리): 빌드 경고(동적 경로 추적) 없애기"
     }
    ]
   },
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2038,6 +2038,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-10T23:21",
+   "tool": "git",
+   "title": "fix(math mate): 재처리 대기 중 서버 상태를 다시 확인",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-10T23:12",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
@@ -2146,12 +2152,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T20:25",
-   "tool": "git",
-   "title": "test(카톡 다리): 못 깨우면 기다리지 않고 바로 안 보냄",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T20:17",
    "tool": "git",
    "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)",
@@ -2224,10 +2224,9 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-10T23:12",
+ "data_at": "2026-12-10T23:21",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
-  "upbit-auto-bot"
+  "ai-securities"
  ]
 }
