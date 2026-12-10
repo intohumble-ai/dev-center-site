@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T15:46",
+     "ts": "2026-12-10T15:59",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -274,9 +274,14 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T15:49",
+     "ts": "2026-12-10T15:58",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패"
+    },
+    {
+     "ts": "2026-12-10T15:53",
+     "tool": "git",
+     "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음"
     },
     {
      "ts": "2026-12-07T23:25",
@@ -327,11 +332,6 @@
      "ts": "2026-11-10T21:50",
      "tool": "git",
      "title": "chore(hook): 문서만 바뀐 커밋은 pytest·ruff 생략"
-    },
-    {
-     "ts": "2026-11-10T21:26",
-     "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
     }
    ]
   },
@@ -2038,16 +2038,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T15:49",
+   "ts": "2026-12-10T15:59",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리 여부",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T15:58",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T15:46",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리 여부",
-   "project": "ai-academy"
+   "ts": "2026-12-10T15:53",
+   "tool": "git",
+   "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T14:42",
@@ -2252,15 +2258,9 @@
    "tool": "git",
    "title": "Implement signed HQ directive receiver and cycle acknowledgements",
    "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-08T15:25",
-   "tool": "git",
-   "title": "Implement W5 strategy decisions, signed practice directives and scoring",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T15:49",
+ "data_at": "2026-12-10T16:00",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
