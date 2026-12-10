@@ -10,9 +10,14 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T17:24",
+     "ts": "2026-12-10T17:28",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
+    },
+    {
+     "ts": "2026-12-10T17:23",
+     "tool": "git",
+     "title": "fix(학교 시험 보고서): 실화면 확인 반영 — '매우 어려운 / 시험입니다' 갈림 방지(낱말+다음 말 nowrap 묶음), 다음 시험 준비도"
     },
     {
      "ts": "2026-12-10T17:15",
@@ -63,11 +68,6 @@
      "ts": "2026-12-10T16:05",
      "tool": "git",
      "title": "fix(시험 분석 안내 글): 재감사 P2-1 — 시험 설명·요구한 힘 문단에 아이 이름이 나오면 거름(구조 규칙) + 결과 어간 보강, 오탐 "
-    },
-    {
-     "ts": "2026-12-10T15:59",
-     "tool": "git",
-     "title": "fix(시험 분석): 감사 P2 3건 — 결과 이야기 검사 어간 단위로 넓힘(8문장 고정·'…기 쉬운'은 통과), 선생님 목소리는 실제 이유 개"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T17:26",
+     "ts": "2026-12-10T17:27",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황"
     },
@@ -147,69 +147,69 @@
    "sessions_claude": 2,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-09",
+   "last_day": "2026-12-10",
    "active_now": false,
-   "commits": 22,
+   "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-10T17:02",
+     "tool": "git",
+     "title": "Recover incomplete department settlements and show verified directive receipt an"
+    },
     {
      "ts": "2026-12-09T15:17",
      "tool": "claude",
      "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리"
     },
     {
-     "ts": "2026-12-09T01:27",
+     "ts": "2026-12-09T07:25",
      "tool": "git",
-     "title": "Isolate simulated crash recovery from the host systemd start time"
+     "title": "Restore the three owner rooms from the HQ plan using existing read-only projecti"
     },
     {
-     "ts": "2026-12-09T01:06",
+     "ts": "2026-12-09T06:48",
      "tool": "git",
-     "title": "Report dated cash holds and distinguish order plans from ability to buy"
+     "title": "Validate typed deposit amounts and receipt IDs as explicit ASCII fields"
     },
     {
-     "ts": "2026-12-09T00:49",
+     "ts": "2026-12-09T06:32",
      "tool": "git",
-     "title": "Require a completed ○○ evaluation before scoring the session"
+     "title": "Reconcile the shared dollar wallet before recommending new capital"
     },
     {
-     "ts": "2026-12-09T00:34",
+     "ts": "2026-12-09T06:15",
      "tool": "git",
-     "title": "Reconcile zero buy commissions against stored broker settlement details"
+     "title": "Honor current department cash reconciliation in deposit proposals"
     },
     {
-     "ts": "2026-12-09T00:26",
+     "ts": "2026-12-09T06:13",
      "tool": "git",
-     "title": "Collect and rescore HQ practice settlements independently of screen parity"
+     "title": "Prepare owner-only new deposit allocation proposals from published department de"
     },
     {
-     "ts": "2026-12-09T00:21",
+     "ts": "2026-12-09T05:36",
      "tool": "git",
-     "title": "Preserve tested string and array limits in opt-in structured meeting notes"
+     "title": "Expose the current department agenda through the protected owner inbox"
     },
     {
-     "ts": "2026-12-09T00:12",
+     "ts": "2026-12-09T05:34",
      "tool": "git",
-     "title": "Reconcile replaced orders and validate broker state before booking fills"
+     "title": "Route recurring, evidence-backed department proposals to the owner"
     },
     {
-     "ts": "2026-12-08T20:17",
+     "ts": "2026-12-09T04:54",
      "tool": "git",
-     "title": "Reconcile closing fills and recover department assignments and parity checks"
+     "title": "Show the full observed precision of weekly strategy returns and whole won in cus"
     },
     {
-     "ts": "2026-12-08T19:03",
+     "ts": "2026-12-09T04:45",
      "tool": "git",
-     "title": "Integrate gated fleet transfers, confirmed pool sales and TENX operations handov"
+     "title": "Authorize read-only client reports with the existing registered office owner ide"
     },
     {
-     "ts": "2026-12-08T15:25",
+     "ts": "2026-12-09T04:43",
      "tool": "git",
-     "title": "Implement W5 strategy decisions, signed practice directives and scoring"
-    },
-    {
-     "ts": "2026-12-08T00:27",
-     "tool": "git",
-     "title": "Record W4 acceptance results and deployment handoff"
+     "title": "Run weekly department reviews and deliver private monthly client reports in the "
     }
    ]
   },
@@ -2033,15 +2033,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T17:26",
+   "ts": "2026-12-10T17:28",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리 여부",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T17:27",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T17:24",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리 여부",
+   "ts": "2026-12-10T17:23",
+   "tool": "git",
+   "title": "fix(학교 시험 보고서): 실화면 확인 반영 — '매우 어려운 / 시험입니다' 갈림 방지(낱말+다음 말 nowrap 묶음), 다음 시험 준비도",
    "project": "ai-academy"
   },
   {
@@ -2055,6 +2061,12 @@
    "tool": "git",
    "title": "feat(학교 시험 보고서): 화면 1인칭(○○ 선생님이·선생님이/과/은 → 제가/저와/저는, '제가 고른 문제') · 난이도 문장 '보면,' ",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T17:02",
+   "tool": "git",
+   "title": "Recover incomplete department settlements and show verified directive receipt an",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-10T16:53",
@@ -2129,18 +2141,6 @@
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T15:44",
-   "tool": "git",
-   "title": "feat(학교 시험): 시험 분석 보고서(일반·시험 단위 링크) + 점수 없이 모드 + 선생님이 고른 문제(좋은 문제·킬러 카드·선정 이유) +",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T15:04",
-   "tool": "git",
-   "title": "fix(진도표): 감사 지적 수리 — 기록 없는 배운 단원 빗금·학습 완료 ✓(색만으로 구분 안 함), 테두리 3:1, 검정 막대 제거, 범례 ",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-09T20:24",
    "tool": "claude",
    "title": "ai학원 프로그램 메시지 학습 발송 기능",
@@ -2159,9 +2159,87 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-09T01:27",
+   "ts": "2026-12-09T07:25",
    "tool": "git",
-   "title": "Isolate simulated crash recovery from the host systemd start time",
+   "title": "Restore the three owner rooms from the HQ plan using existing read-only projecti",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T06:48",
+   "tool": "git",
+   "title": "Validate typed deposit amounts and receipt IDs as explicit ASCII fields",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T06:32",
+   "tool": "git",
+   "title": "Reconcile the shared dollar wallet before recommending new capital",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T06:15",
+   "tool": "git",
+   "title": "Honor current department cash reconciliation in deposit proposals",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T06:13",
+   "tool": "git",
+   "title": "Prepare owner-only new deposit allocation proposals from published department de",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T05:36",
+   "tool": "git",
+   "title": "Expose the current department agenda through the protected owner inbox",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T05:34",
+   "tool": "git",
+   "title": "Route recurring, evidence-backed department proposals to the owner",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T04:54",
+   "tool": "git",
+   "title": "Show the full observed precision of weekly strategy returns and whole won in cus",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T04:45",
+   "tool": "git",
+   "title": "Authorize read-only client reports with the existing registered office owner ide",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T04:43",
+   "tool": "git",
+   "title": "Run weekly department reviews and deliver private monthly client reports in the ",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T04:33",
+   "tool": "git",
+   "title": "Retain dated post-session department publications for period reports",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T04:26",
+   "tool": "git",
+   "title": "Publish weekly simulated KRW results and schedule the research analyst review",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T03:36",
+   "tool": "git",
+   "title": "Use published account and FX facts in the daily department checks",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-09T02:28",
+   "tool": "git",
+   "title": "Bind W9 deployment to the owner-confirmed audit and destination",
    "project": "ai-securities"
   },
   {
@@ -2169,87 +2247,9 @@
    "tool": "claude",
    "title": "주식 봇 작업 진행 상황",
    "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-09T01:06",
-   "tool": "git",
-   "title": "Report dated cash holds and distinguish order plans from ability to buy",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T00:49",
-   "tool": "git",
-   "title": "Require a completed ○○ evaluation before scoring the session",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T00:34",
-   "tool": "git",
-   "title": "Reconcile zero buy commissions against stored broker settlement details",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T00:26",
-   "tool": "git",
-   "title": "Collect and rescore HQ practice settlements independently of screen parity",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T00:21",
-   "tool": "git",
-   "title": "Preserve tested string and array limits in opt-in structured meeting notes",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T00:12",
-   "tool": "git",
-   "title": "Reconcile replaced orders and validate broker state before booking fills",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-08T23:57",
-   "tool": "claude",
-   "title": "Class-day 페이지 단체 메모",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-08T20:17",
-   "tool": "git",
-   "title": "Reconcile closing fills and recover department assignments and parity checks",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-08T20:09",
-   "tool": "git",
-   "title": "Keep buy brakes active and isolate transfer ledger modes",
-   "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-08T19:03",
-   "tool": "git",
-   "title": "Integrate gated fleet transfers, confirmed pool sales and TENX operations handov",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-08T18:51",
-   "tool": "git",
-   "title": "Gate HQ directives and journal interdepartment budget transfers",
-   "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-08T18:01",
-   "tool": "claude",
-   "title": "AI학원 프린터 전송 확인 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-08T17:50",
-   "tool": "git",
-   "title": "Implement signed HQ directive receiver and cycle acknowledgements",
-   "project": "fleet-data"
   }
  ],
- "data_at": "2026-12-10T17:26",
+ "data_at": "2026-12-10T17:28",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
