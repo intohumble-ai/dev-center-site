@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T16:34",
+     "ts": "2026-12-10T16:45",
      "tool": "claude",
      "title": "PC 및 봇 불안정 원인"
     },
@@ -72,14 +72,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 7,
-   "sessions_claude": 7,
+   "sessions": 8,
+   "sessions_claude": 8,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
    "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-10T16:43",
+     "tool": "claude",
+     "title": "CGV봇 어벤저스·듄 예약 실패 현황"
+    },
     {
      "ts": "2026-12-10T16:31",
      "tool": "claude",
@@ -134,11 +139,6 @@
      "ts": "2026-11-17T16:52",
      "tool": "git",
      "title": "fix(cgv): pay_ui 결제 절대 상한 50000→70000 + 하루한도·결제보류 테스트 격리"
-    },
-    {
-     "ts": "2026-11-12T14:58",
-     "tool": "claude",
-     "title": "MCP 설정 상태 확인"
     }
    ]
   },
@@ -284,77 +284,6 @@
     }
    ]
   },
-  "upbit-auto-bot": {
-   "sessions": 5,
-   "sessions_claude": 5,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-12-10",
-   "active_now": true,
-   "commits": 7,
-   "timeline": [
-    {
-     "ts": "2026-12-10T16:35",
-     "tool": "claude",
-     "title": "AI학원 작업 마무리 여부"
-    },
-    {
-     "ts": "2026-12-10T16:35",
-     "tool": "claude",
-     "title": "CGV봇 어벤저스·듄 예약 실패 현황"
-    },
-    {
-     "ts": "2026-12-10T16:34",
-     "tool": "claude",
-     "title": "개인 생활 관련 작업"
-    },
-    {
-     "ts": "2026-12-03T20:07",
-     "tool": "claude",
-     "title": "텔레그램 토큰 사용량 알람"
-    },
-    {
-     "ts": "2026-11-17T22:40",
-     "tool": "claude",
-     "title": ""
-    },
-    {
-     "ts": "2026-07-28T19:49",
-     "tool": "git",
-     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
-    },
-    {
-     "ts": "2026-04-13T21:40",
-     "tool": "git",
-     "title": "v3_0413: 전략 전면 재설계 — 수익 구조로 전환"
-    },
-    {
-     "ts": "2026-04-10T14:51",
-     "tool": "git",
-     "title": "watchlist 스프레드 실시간 재조회: 변동성 대응"
-    },
-    {
-     "ts": "2026-04-10T13:55",
-     "tool": "git",
-     "title": "watchlist 복원 시 비우기: 재시작마다 CFG 복원되는 문제 수정"
-    },
-    {
-     "ts": "2026-04-10T13:31",
-     "tool": "git",
-     "title": "전수 점검 수정 10건: 텔레그램 격리 완성 + 관심종목 필터 + 메시지 주기"
-    },
-    {
-     "ts": "2026-04-10T13:22",
-     "tool": "git",
-     "title": "shadow 게이트 수정: 최근 48h + 최소 30건 기준"
-    },
-    {
-     "ts": "2026-04-10T13:11",
-     "tool": "git",
-     "title": "종합 패치: 역발상 전환 매수 전략 + 인프라 안정화 7건"
-    }
-   ]
-  },
   "cnc-scoreboard-cf": {
    "sessions": 1,
    "sessions_claude": 1,
@@ -464,6 +393,67 @@
      "ts": "2026-09-15T18:32",
      "tool": "git",
      "title": "chore: fleet-data 컨트롤 플레인 최초 버전관리 — CONTRACT v1.2(§1.4 ext·§1.5 attestation·§1.6"
+    }
+   ]
+  },
+  "upbit-auto-bot": {
+   "sessions": 3,
+   "sessions_claude": 3,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-10",
+   "active_now": true,
+   "commits": 7,
+   "timeline": [
+    {
+     "ts": "2026-12-10T16:44",
+     "tool": "claude",
+     "title": "AI학원 작업 마무리 여부"
+    },
+    {
+     "ts": "2026-12-03T20:07",
+     "tool": "claude",
+     "title": "텔레그램 토큰 사용량 알람"
+    },
+    {
+     "ts": "2026-11-17T22:40",
+     "tool": "claude",
+     "title": ""
+    },
+    {
+     "ts": "2026-07-28T19:49",
+     "tool": "git",
+     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
+    },
+    {
+     "ts": "2026-04-13T21:40",
+     "tool": "git",
+     "title": "v3_0413: 전략 전면 재설계 — 수익 구조로 전환"
+    },
+    {
+     "ts": "2026-04-10T14:51",
+     "tool": "git",
+     "title": "watchlist 스프레드 실시간 재조회: 변동성 대응"
+    },
+    {
+     "ts": "2026-04-10T13:55",
+     "tool": "git",
+     "title": "watchlist 복원 시 비우기: 재시작마다 CFG 복원되는 문제 수정"
+    },
+    {
+     "ts": "2026-04-10T13:31",
+     "tool": "git",
+     "title": "전수 점검 수정 10건: 텔레그램 격리 완성 + 관심종목 필터 + 메시지 주기"
+    },
+    {
+     "ts": "2026-04-10T13:22",
+     "tool": "git",
+     "title": "shadow 게이트 수정: 최근 48h + 최소 30건 기준"
+    },
+    {
+     "ts": "2026-04-10T13:11",
+     "tool": "git",
+     "title": "종합 패치: 역발상 전환 매수 전략 + 인프라 안정화 7건"
     }
    ]
   },
@@ -2048,28 +2038,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T16:35",
+   "ts": "2026-12-10T16:45",
+   "tool": "claude",
+   "title": "PC 및 봇 불안정 원인",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T16:44",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "upbit-auto-bot"
   },
   {
-   "ts": "2026-12-10T16:35",
+   "ts": "2026-12-10T16:43",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
-   "project": "upbit-auto-bot"
-  },
-  {
-   "ts": "2026-12-10T16:34",
-   "tool": "claude",
-   "title": "개인 생활 관련 작업",
-   "project": "upbit-auto-bot"
-  },
-  {
-   "ts": "2026-12-10T16:34",
-   "tool": "claude",
-   "title": "PC 및 봇 불안정 원인",
-   "project": "ai-academy"
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T16:31",
@@ -2270,7 +2254,7 @@
    "project": "fleet-data"
   }
  ],
- "data_at": "2026-12-10T16:35",
+ "data_at": "2026-12-10T16:45",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
