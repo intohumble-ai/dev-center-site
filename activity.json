@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 75,
    "timeline": [
     {
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
@@ -2226,6 +2226,8 @@
  ],
  "data_at": "2026-12-11T01:58",
  "active_projects": [
-  "ai-securities"
+  "ai-academy",
+  "ai-securities",
+  "upbit-auto-bot"
  ]
 }
