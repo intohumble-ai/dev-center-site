@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T21:16",
+     "ts": "2026-12-10T21:28",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T21:04",
+     "ts": "2026-12-10T21:23",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황"
     },
@@ -473,11 +473,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-10T20:17",
+     "ts": "2026-12-10T21:27",
      "tool": "claude",
      "title": "AI토큰봇 텔레그램 사용량 조회"
     },
@@ -2038,13 +2038,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T21:16",
+   "ts": "2026-12-10T21:28",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T21:04",
+   "ts": "2026-12-10T21:27",
+   "tool": "claude",
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
+  },
+  {
+   "ts": "2026-12-10T21:23",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
@@ -2090,12 +2096,6 @@
    "tool": "git",
    "title": "feat(학교 시험 공통 보고서): 안내 글 학부모/아이 · [카톡 바로 보내기](기존 학생별 묶음 meta sg) · 아이 [글+링크 복사]",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T20:17",
-   "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-10T20:17",
@@ -2236,8 +2236,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-10T21:16",
+ "data_at": "2026-12-10T21:28",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot",
+  "upbit-auto-bot"
  ]
 }
