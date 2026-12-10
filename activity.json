@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T14:47",
+     "ts": "2026-12-10T14:58",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -265,14 +265,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 6,
+   "sessions_claude": 6,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-07",
-   "active_now": false,
+   "last_day": "2026-12-10",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-10T14:58",
+     "tool": "claude",
+     "title": "CGV봇 어벤저스·듄 예약 실패"
+    },
     {
      "ts": "2026-12-07T23:25",
      "tool": "claude",
@@ -327,11 +332,6 @@
      "ts": "2026-11-10T21:26",
      "tool": "git",
      "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
-    },
-    {
-     "ts": "2026-11-01T17:40",
-     "tool": "git",
-     "title": "fix(cgv): 앱 직접 환불 표 자동 인식(-999) + GET 토큰 갱신으로 30분 거짓 로그인 경보 제거"
     }
    ]
   },
@@ -519,19 +519,14 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 3,
-   "sessions_claude": 3,
+   "sessions": 2,
+   "sessions_claude": 2,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-10",
-   "active_now": true,
+   "last_day": "2026-12-03",
+   "active_now": false,
    "commits": 7,
    "timeline": [
-    {
-     "ts": "2026-12-10T14:47",
-     "tool": "claude",
-     "title": "CGV봇 어벤저스·듄 예약 실패"
-    },
     {
      "ts": "2026-12-03T20:07",
      "tool": "claude",
@@ -2043,16 +2038,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T14:47",
+   "ts": "2026-12-10T14:58",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-10T14:47",
+   "ts": "2026-12-10T14:58",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패",
-   "project": "upbit-auto-bot"
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T14:42",
@@ -2271,9 +2266,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T14:47",
+ "data_at": "2026-12-10T14:58",
  "active_projects": [
   "ai-academy",
-  "upbit-auto-bot"
+  "cgv-bot"
  ]
 }
