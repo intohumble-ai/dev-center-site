@@ -10,9 +10,14 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T21:39",
+     "ts": "2026-12-10T21:50",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-10T21:50",
+     "tool": "git",
+     "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)"
     },
     {
      "ts": "2026-12-10T20:30",
@@ -63,11 +68,6 @@
      "ts": "2026-12-10T19:49",
      "tool": "git",
      "title": "fix(학교 시험 보고서): 원장 글 의미 단위 줄 나눔 — 12-10 원장 실화면 4차"
-    },
-    {
-     "ts": "2026-12-10T19:16",
-     "tool": "git",
-     "title": "fix(학교 시험 보고서): 문장 끝 낱말이 혼자 다음 줄로 떨어지지 않게 — 12-10 원장 실화면 3차"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -143,14 +143,24 @@
    ]
   },
   "ai-securities": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 3,
+   "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-10T21:49",
+     "tool": "claude",
+     "title": "Tenx 증권사 팔란티어 병합 후속"
+    },
+    {
+     "ts": "2026-12-10T21:45",
+     "tool": "git",
+     "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)"
+    },
     {
      "ts": "2026-12-10T17:02",
      "tool": "git",
@@ -200,16 +210,6 @@
      "ts": "2026-12-09T04:54",
      "tool": "git",
      "title": "Show the full observed precision of weekly strategy returns and whole won in cus"
-    },
-    {
-     "ts": "2026-12-09T04:45",
-     "tool": "git",
-     "title": "Authorize read-only client reports with the existing registered office owner ide"
-    },
-    {
-     "ts": "2026-12-09T04:43",
-     "tool": "git",
-     "title": "Run weekly department reviews and deliver private monthly client reports in the "
     }
    ]
   },
@@ -284,6 +284,77 @@
     }
    ]
   },
+  "toss-marketing-center": {
+   "sessions": 4,
+   "sessions_claude": 2,
+   "sessions_codex": 2,
+   "automated": 1,
+   "last_day": "2026-12-10",
+   "active_now": true,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-12-10T21:48",
+     "tool": "claude",
+     "title": "컴퓨터 드라이브, 램, CPU 상태 점검"
+    },
+    {
+     "ts": "2026-11-30T23:41",
+     "tool": "claude",
+     "title": "PC 이전 후 IP 변경 대상 서비스"
+    },
+    {
+     "ts": "2026-10-15T13:29",
+     "tool": "codex",
+     "title": "새 Local Edge 연결 확인"
+    },
+    {
+     "ts": "2026-10-14T17:40",
+     "tool": "codex",
+     "title": "Edge 탭 목록 읽기"
+    },
+    {
+     "ts": "2026-10-10T15:22",
+     "tool": "git",
+     "title": "deal_page disclosure fail-closed; pin reused threads_verdict link to the product"
+    },
+    {
+     "ts": "2026-10-10T15:08",
+     "tool": "git",
+     "title": "sado-link: cold-audit fixes — product_id 7-day rule, toss host detection, bulk w"
+    },
+    {
+     "ts": "2026-10-10T14:30",
+     "tool": "git",
+     "title": "sado-link: arbiter spacing 30 via config; Threads link reply issues its own tagg"
+    },
+    {
+     "ts": "2026-10-10T14:15",
+     "tool": "git",
+     "title": "sado-link: home 🟢 sharelink auto-issue + 🟢 verdict link reply + user's post form"
+    },
+    {
+     "ts": "2026-10-10T12:23",
+     "tool": "git",
+     "title": "home: gate recent verdict changes too; align peer-evidence fixtures; E2E gate te"
+    },
+    {
+     "ts": "2026-10-10T12:09",
+     "tool": "git",
+     "title": "home picks: apply the verified-comparison allowlist (fail-closed)"
+    },
+    {
+     "ts": "2026-10-10T11:41",
+     "tool": "git",
+     "title": "Thumbnails: tolerate a bad blocklist, follow the newest observation, worker URL "
+    },
+    {
+     "ts": "2026-10-10T11:20",
+     "tool": "git",
+     "title": "Home/verdict payload: optional thumbnail_url (Toss image URL or null)"
+    }
+   ]
+  },
   "cnc-scoreboard-cf": {
    "sessions": 1,
    "sessions_claude": 1,
@@ -341,19 +412,14 @@
    ]
   },
   "fleet-data": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 1,
+   "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-10",
-   "active_now": true,
+   "last_day": "2026-12-09",
+   "active_now": false,
    "commits": 8,
    "timeline": [
-    {
-     "ts": "2026-12-10T21:40",
-     "tool": "claude",
-     "title": "Tenx 증권사 팔란티어 병합 후속"
-    },
     {
      "ts": "2026-12-09T01:22",
      "tool": "claude",
@@ -407,11 +473,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T18:07",
+     "ts": "2026-12-10T21:45",
      "tool": "claude",
      "title": "PC 및 봇 불안정 원인"
     },
@@ -478,7 +544,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -601,77 +667,6 @@
      "ts": "2026-09-24T14:48",
      "tool": "git",
      "title": "feat(maint): SPRINT0 A1 — tp1 선기록 오염 포지션용 봇 소유 유지보수 경로(기본 dry-run)"
-    }
-   ]
-  },
-  "toss-marketing-center": {
-   "sessions": 3,
-   "sessions_claude": 1,
-   "sessions_codex": 2,
-   "automated": 1,
-   "last_day": "2026-11-30",
-   "active_now": false,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-11-30T23:41",
-     "tool": "claude",
-     "title": "PC 이전 후 IP 변경 대상 서비스"
-    },
-    {
-     "ts": "2026-10-15T13:29",
-     "tool": "codex",
-     "title": "새 Local Edge 연결 확인"
-    },
-    {
-     "ts": "2026-10-14T17:40",
-     "tool": "codex",
-     "title": "Edge 탭 목록 읽기"
-    },
-    {
-     "ts": "2026-10-10T15:22",
-     "tool": "git",
-     "title": "deal_page disclosure fail-closed; pin reused threads_verdict link to the product"
-    },
-    {
-     "ts": "2026-10-10T15:08",
-     "tool": "git",
-     "title": "sado-link: cold-audit fixes — product_id 7-day rule, toss host detection, bulk w"
-    },
-    {
-     "ts": "2026-10-10T14:30",
-     "tool": "git",
-     "title": "sado-link: arbiter spacing 30 via config; Threads link reply issues its own tagg"
-    },
-    {
-     "ts": "2026-10-10T14:15",
-     "tool": "git",
-     "title": "sado-link: home 🟢 sharelink auto-issue + 🟢 verdict link reply + user's post form"
-    },
-    {
-     "ts": "2026-10-10T12:23",
-     "tool": "git",
-     "title": "home: gate recent verdict changes too; align peer-evidence fixtures; E2E gate te"
-    },
-    {
-     "ts": "2026-10-10T12:09",
-     "tool": "git",
-     "title": "home picks: apply the verified-comparison allowlist (fail-closed)"
-    },
-    {
-     "ts": "2026-10-10T11:41",
-     "tool": "git",
-     "title": "Thumbnails: tolerate a bad blocklist, follow the newest observation, worker URL "
-    },
-    {
-     "ts": "2026-10-10T11:20",
-     "tool": "git",
-     "title": "Home/verdict payload: optional thumbnail_url (Toss image URL or null)"
-    },
-    {
-     "ts": "2026-10-10T11:02",
-     "tool": "git",
-     "title": "fix(ask): 물티슈 /ask peers from 33669 (human wipes), not 20353 (pet wipes)"
     }
    ]
   },
@@ -2043,16 +2038,40 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T21:40",
-   "tool": "claude",
-   "title": "Tenx 증권사 팔란티어 병합 후속",
-   "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-10T21:39",
+   "ts": "2026-12-10T21:50",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T21:50",
+   "tool": "git",
+   "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T21:49",
+   "tool": "claude",
+   "title": "Tenx 증권사 팔란티어 병합 후속",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-10T21:48",
+   "tool": "claude",
+   "title": "컴퓨터 드라이브, 램, CPU 상태 점검",
+   "project": "toss-marketing-center"
+  },
+  {
+   "ts": "2026-12-10T21:45",
+   "tool": "claude",
+   "title": "PC 및 봇 불안정 원인",
+   "project": "palantir-center"
+  },
+  {
+   "ts": "2026-12-10T21:45",
+   "tool": "git",
+   "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-10T21:27",
@@ -2181,12 +2200,6 @@
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T18:07",
-   "tool": "claude",
-   "title": "PC 및 봇 불안정 원인",
-   "project": "palantir-center"
-  },
-  {
    "ts": "2026-12-10T18:05",
    "tool": "git",
    "title": "chore(hook): 워크트리 커밋 검사가 그 워크트리 코드를 테스트하도록 + 종료코드 판정",
@@ -2233,25 +2246,13 @@
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T16:30",
-   "tool": "claude",
-   "title": "PC 및 봇 불안정 원인",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T15:53",
-   "tool": "git",
-   "title": "fix(cgv): 알림 정직화 — 인기작 편입 알림에 못 사는 범위 명시, 늦게 본 회차를 '회차 오픈!'이라 부르지 않음",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-10T21:40",
+ "data_at": "2026-12-10T21:50",
  "active_projects": [
   "ai-academy",
-  "cgv-bot",
-  "fleet-data",
-  "upbit-auto-bot"
+  "ai-securities",
+  "palantir-center",
+  "toss-marketing-center"
  ]
 }
