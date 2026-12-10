@@ -10,7 +10,7 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T15:16",
+     "ts": "2026-12-10T15:24",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -274,7 +274,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T15:18",
+     "ts": "2026-12-10T15:24",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패"
     },
@@ -2038,16 +2038,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T15:18",
-   "tool": "claude",
-   "title": "CGV봇 어벤저스·듄 예약 실패",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T15:16",
+   "ts": "2026-12-10T15:24",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T15:24",
+   "tool": "claude",
+   "title": "CGV봇 어벤저스·듄 예약 실패",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-10T14:42",
@@ -2258,18 +2258,11 @@
    "tool": "git",
    "title": "Implement W5 strategy decisions, signed practice directives and scoring",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-08T14:42",
-   "tool": "git",
-   "title": "개인 생활 관련 작업",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T15:18",
+ "data_at": "2026-12-10T15:28",
  "active_projects": [
   "ai-academy",
-  "butler-bot",
   "cgv-bot"
  ]
 }
