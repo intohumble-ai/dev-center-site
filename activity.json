@@ -10,9 +10,24 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T20:27",
+     "ts": "2026-12-10T20:32",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-10T20:30",
+     "tool": "git",
+     "title": "chore(카톡 다리): 빌드 경고(동적 경로 추적) 없애기"
+    },
+    {
+     "ts": "2026-12-10T20:25",
+     "tool": "git",
+     "title": "test(카톡 다리): 못 깨우면 기다리지 않고 바로 안 보냄"
+    },
+    {
+     "ts": "2026-12-10T20:24",
+     "tool": "git",
+     "title": "fix(카톡): 도우미를 원장 화면 세션의 예약 작업(다리)으로 실행 — WSL 이 세션 0 에서 다시 켜져도 PC 카톡이 보이게 (12-10)"
     },
     {
      "ts": "2026-12-10T20:08",
@@ -53,21 +68,6 @@
      "ts": "2026-12-10T17:23",
      "tool": "git",
      "title": "fix(학교 시험 보고서): 실화면 확인 반영 — '매우 어려운 / 시험입니다' 갈림 방지(낱말+다음 말 nowrap 묶음), 다음 시험 준비도"
-    },
-    {
-     "ts": "2026-12-10T17:15",
-     "tool": "git",
-     "title": "fix(선생님 한마디): 감사 P2 — 강조(**·==) 안쪽·번호('1. ')에서 문장 안 나눔, 채점 보고서 칸은 학교 시험만 새 줄 나눔("
-    },
-    {
-     "ts": "2026-12-10T17:10",
-     "tool": "git",
-     "title": "feat(학교 시험 보고서): 화면 1인칭(○○ 선생님이·선생님이/과/은 → 제가/저와/저는, '제가 고른 문제') · 난이도 문장 '보면,' "
-    },
-    {
-     "ts": "2026-12-10T16:45",
-     "tool": "claude",
-     "title": "PC 및 봇 불안정 원인"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T20:27",
+     "ts": "2026-12-10T20:36",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황",
      "count": 2
@@ -474,7 +474,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2039,15 +2039,33 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T20:27",
+   "ts": "2026-12-10T20:36",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T20:27",
+   "ts": "2026-12-10T20:32",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:30",
+   "tool": "git",
+   "title": "chore(카톡 다리): 빌드 경고(동적 경로 추적) 없애기",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:25",
+   "tool": "git",
+   "title": "test(카톡 다리): 못 깨우면 기다리지 않고 바로 안 보냄",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:24",
+   "tool": "git",
+   "title": "fix(카톡): 도우미를 원장 화면 세션의 예약 작업(다리)으로 실행 — WSL 이 세션 0 에서 다시 켜져도 PC 카톡이 보이게 (12-10)",
    "project": "ai-academy"
   },
   {
@@ -2114,18 +2132,6 @@
    "ts": "2026-12-10T17:23",
    "tool": "git",
    "title": "fix(학교 시험 보고서): 실화면 확인 반영 — '매우 어려운 / 시험입니다' 갈림 방지(낱말+다음 말 nowrap 묶음), 다음 시험 준비도",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T17:15",
-   "tool": "git",
-   "title": "fix(선생님 한마디): 감사 P2 — 강조(**·==) 안쪽·번호('1. ')에서 문장 안 나눔, 채점 보고서 칸은 학교 시험만 새 줄 나눔(",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T17:10",
-   "tool": "git",
-   "title": "feat(학교 시험 보고서): 화면 1인칭(○○ 선생님이·선생님이/과/은 → 제가/저와/저는, '제가 고른 문제') · 난이도 문장 '보면,' ",
    "project": "ai-academy"
   },
   {
@@ -2229,18 +2235,11 @@
    "tool": "git",
    "title": "Show the full observed precision of weekly strategy returns and whole won in cus",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-09T04:45",
-   "tool": "git",
-   "title": "Authorize read-only client reports with the existing registered office owner ide",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T20:27",
+ "data_at": "2026-12-10T20:36",
  "active_projects": [
   "ai-academy",
-  "cgv-bot",
-  "upbit-auto-bot"
+  "cgv-bot"
  ]
 }
