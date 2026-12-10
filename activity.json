@@ -10,9 +10,14 @@
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T20:07",
+     "ts": "2026-12-10T20:17",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-10T20:08",
+     "tool": "git",
+     "title": "docs(학교 시험): 아이에게 보내는 시험 분석 안내 글 — 원장 실제 발송본(반말·쌤·{아이}야) 견본 학습 (12-10 원장)"
     },
     {
      "ts": "2026-12-10T20:02",
@@ -60,11 +65,6 @@
      "title": "feat(학교 시험 보고서): 화면 1인칭(○○ 선생님이·선생님이/과/은 → 제가/저와/저는, '제가 고른 문제') · 난이도 문장 '보면,' "
     },
     {
-     "ts": "2026-12-10T16:53",
-     "tool": "git",
-     "title": "test(학교 시험 보고서): 재감사 P2 — 막대 테스트를 단계 막대 범위로 좁힘(최대 배점 단계 ▮%·나머지 비율), 학생 보고서 화면의 적"
-    },
-    {
      "ts": "2026-12-10T16:45",
      "tool": "claude",
      "title": "PC 및 봇 불안정 원인"
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-10T20:05",
+     "ts": "2026-12-10T20:17",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황",
      "count": 2
@@ -478,7 +478,7 @@
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-10T20:02",
+     "ts": "2026-12-10T20:17",
      "tool": "claude",
      "title": "AI토큰봇 텔레그램 사용량 조회"
     },
@@ -2039,22 +2039,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T20:07",
+   "ts": "2026-12-10T20:17",
    "tool": "claude",
-   "title": "AI학원 작업 마무리",
-   "project": "ai-academy"
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
   },
   {
-   "ts": "2026-12-10T20:05",
+   "ts": "2026-12-10T20:17",
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T20:02",
+   "ts": "2026-12-10T20:17",
    "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T20:08",
+   "tool": "git",
+   "title": "docs(학교 시험): 아이에게 보내는 시험 분석 안내 글 — 원장 실제 발송본(반말·쌤·{아이}야) 견본 학습 (12-10 원장)",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T20:02",
@@ -2127,12 +2133,6 @@
    "tool": "git",
    "title": "Recover incomplete department settlements and show verified directive receipt an",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T16:53",
-   "tool": "git",
-   "title": "test(학교 시험 보고서): 재감사 P2 — 막대 테스트를 단계 막대 범위로 좁힘(최대 배점 단계 ▮%·나머지 비율), 학생 보고서 화면의 적",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T16:45",
@@ -2237,7 +2237,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-10T20:07",
+ "data_at": "2026-12-10T20:17",
  "active_projects": [
   "ai-academy",
   "cgv-bot",
