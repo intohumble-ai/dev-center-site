@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-10T18:14",
+ "data_at": "2026-12-10T18:19",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -20,7 +20,7 @@
    "last_commit": "2026-07-28",
    "light": "gray",
    "db_tables": 14,
-   "log_age": "5일 전"
+   "log_age": "6일 전"
   },
   "billionaire-portfolio-bot": {
    "id": "billionaire-portfolio-bot",
