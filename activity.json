@@ -6,9 +6,19 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 75,
    "timeline": [
+    {
+     "ts": "2026-12-10T23:31",
+     "tool": "git",
+     "title": "fix(math mate): 재처리 남은 초와 원장 실행 파일 점검 표시"
+    },
+    {
+     "ts": "2026-12-10T23:26",
+     "tool": "git",
+     "title": "fix(math mate): 저장한 사진 재처리 대기를 5초로 단축"
+    },
     {
      "ts": "2026-12-10T23:21",
      "tool": "git",
@@ -58,16 +68,6 @@
      "ts": "2026-12-10T21:47",
      "tool": "git",
      "title": "fix(자동 학습): 감사 P2-1 첫 수업 안내 분류는 시험 신호 뒤·첫 인사 표시 있을 때만, P3-2 추천 수에서 안내 글 제외, P3-3"
-    },
-    {
-     "ts": "2026-12-10T21:37",
-     "tool": "git",
-     "title": "chore(보낸 글 기억): 쓰이지 않는 견본 가림 함수 지움"
-    },
-    {
-     "ts": "2026-12-10T21:28",
-     "tool": "git",
-     "title": "feat(보낸 글 기억): 전체 카톡으로 실제 나간 글 자동 학습 + 첫 인사 분류 + 견본 사용처 넓히기 + 지난 발송분 채우기"
     }
    ]
   },
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2038,6 +2038,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-10T23:31",
+   "tool": "git",
+   "title": "fix(math mate): 재처리 남은 초와 원장 실행 파일 점검 표시",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T23:26",
+   "tool": "git",
+   "title": "fix(math mate): 저장한 사진 재처리 대기를 5초로 단축",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-10T23:21",
    "tool": "git",
    "title": "fix(math mate): 재처리 대기 중 서버 상태를 다시 확인",
@@ -2146,12 +2158,6 @@
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-10T20:30",
-   "tool": "git",
-   "title": "chore(카톡 다리): 빌드 경고(동적 경로 추적) 없애기",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-10T20:17",
    "tool": "git",
    "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)",
@@ -2216,17 +2222,8 @@
    "tool": "git",
    "title": "Recover incomplete department settlements and show verified directive receipt an",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T16:49",
-   "tool": "git",
-   "title": "feat(cgv): 대작 판정 모듈(대작 사전예매 1단계) — 예매율 ▮%·제목 표지 + claude -p 격리 웹 판정",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-10T23:21",
- "active_projects": [
-  "ai-academy",
-  "ai-securities"
- ]
+ "data_at": "2026-12-10T23:31",
+ "active_projects": []
 }
