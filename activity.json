@@ -1,18 +1,23 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 32,
-   "sessions_claude": 32,
+   "sessions": 29,
+   "sessions_claude": 29,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
    "active_now": true,
-   "commits": 73,
+   "commits": 74,
    "timeline": [
     {
-     "ts": "2026-12-10T14:26",
+     "ts": "2026-12-10T14:36",
      "tool": "claude",
      "title": "AI학원 작업 마무리 여부"
+    },
+    {
+     "ts": "2026-12-10T14:29",
+     "tool": "git",
+     "title": "fix(이름 가림): 글자 없는 이름('00' 체험 계정)은 가리지 않음 — 100점이 1○○점 되던 사고(12-09 9건)"
     },
     {
      "ts": "2026-12-09T20:24",
@@ -63,11 +68,6 @@
      "ts": "2026-12-09T15:17",
      "tool": "claude",
      "title": "AI학원 프로그램 TV 링크 및 대시보드 버튼"
-    },
-    {
-     "ts": "2026-12-09T15:10",
-     "tool": "git",
-     "title": "test·docs(커리큘럼 표): TV 벽 Signature 한 색 지킴 시험(뮤테이션 확인) · 문서 열·분모 12 (감사 반영)"
     }
    ]
   },
@@ -444,77 +444,6 @@
      "ts": "2026-09-15T18:32",
      "tool": "git",
      "title": "chore: fleet-data 컨트롤 플레인 최초 버전관리 — CONTRACT v1.2(§1.4 ext·§1.5 attestation·§1.6"
-    }
-   ]
-  },
-  "dev-center": {
-   "sessions": 1,
-   "sessions_claude": 1,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-11-10",
-   "active_now": false,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-11-10T21:25",
-     "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
-    },
-    {
-     "ts": "2026-11-09T17:25",
-     "tool": "claude",
-     "title": "Codex 최근 프로젝트 작업 내역"
-    },
-    {
-     "ts": "2026-11-07T19:43",
-     "tool": "git",
-     "title": "fix(활동 수집): rollout 파일도 DB 와 같은 최상위 필터 + 낡은 빌드 테스트 교정 + 테스트 캐시 격리"
-    },
-    {
-     "ts": "2026-11-07T14:59",
-     "tool": "git",
-     "title": "fix(활동 수집): 새 Codex DB(state_5.sqlite) 대화 집계 — Codex 세션 0건 문제 수리"
-    },
-    {
-     "ts": "2026-10-10T19:04",
-     "tool": "git",
-     "title": "P2 엔진 교체: 샌드박스 엔진(상자 A 구현→fetch 회수→.claude 복원→관문→상자 B 테스트→콜드감사→단일 배포 관문→배포) + 실돈"
-    },
-    {
-     "ts": "2026-10-10T15:33",
-     "tool": "git",
-     "title": "B안 재감사 수리(Important 4·Suggestion 5): I-1 비밀 스캔을 rev-list --objects 전 객체로 · I-2 R"
-    },
-    {
-     "ts": "2026-10-10T15:01",
-     "tool": "git",
-     "title": "사이트 이름: Kyle's 개발 센터"
-    },
-    {
-     "ts": "2026-10-10T13:57",
-     "tool": "git",
-     "title": "I1 해소(B안, 사용자 결정 10/10): 상자 A 에 토큰 0 — ANTHROPIC_BASE_URL 평문 + 호스트 AuthProxy(엔드포"
-    },
-    {
-     "ts": "2026-10-10T12:58",
-     "tool": "git",
-     "title": "P1 콜드감사 FAIL 10건 수리: C1 fetch 전 사본 비밀 스캔+purge_branch · C2 /etc 화이트리스트+remount-r"
-    },
-    {
-     "ts": "2026-10-10T12:16",
-     "tool": "git",
-     "title": "P1: devcenter/sandbox.py — bwrap 상자 A/B 인자 빌더·허용목록 프록시(일 상한)·토큰 환경상속·사본 clone/fe"
-    },
-    {
-     "ts": "2026-10-10T11:53",
-     "tool": "git",
-     "title": "P0: 샌드박스 실현 가능성 실측 — 상자 A에서 claude -p 2회 성공(▮▮), 허용 호스트 api.anthropic.com 단일 확정,"
-    },
-    {
-     "ts": "2026-10-10T11:11",
-     "tool": "git",
-     "title": "설계: 엔진 bwrap 샌드박스 재설계 문서(위협모델·상자 A/B·fetch 회수·diff 위생·실돈 정책·실측 9건)"
     }
    ]
   },
@@ -1297,6 +1226,77 @@
    "commits": 3,
    "timeline": []
   },
+  "dev-center": {
+   "sessions": 0,
+   "sessions_claude": 0,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-11-10",
+   "active_now": false,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-11-10T21:25",
+     "tool": "git",
+     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-11-07T19:43",
+     "tool": "git",
+     "title": "fix(활동 수집): rollout 파일도 DB 와 같은 최상위 필터 + 낡은 빌드 테스트 교정 + 테스트 캐시 격리"
+    },
+    {
+     "ts": "2026-11-07T14:59",
+     "tool": "git",
+     "title": "fix(활동 수집): 새 Codex DB(state_5.sqlite) 대화 집계 — Codex 세션 0건 문제 수리"
+    },
+    {
+     "ts": "2026-10-10T19:04",
+     "tool": "git",
+     "title": "P2 엔진 교체: 샌드박스 엔진(상자 A 구현→fetch 회수→.claude 복원→관문→상자 B 테스트→콜드감사→단일 배포 관문→배포) + 실돈"
+    },
+    {
+     "ts": "2026-10-10T15:33",
+     "tool": "git",
+     "title": "B안 재감사 수리(Important 4·Suggestion 5): I-1 비밀 스캔을 rev-list --objects 전 객체로 · I-2 R"
+    },
+    {
+     "ts": "2026-10-10T15:01",
+     "tool": "git",
+     "title": "사이트 이름: Kyle's 개발 센터"
+    },
+    {
+     "ts": "2026-10-10T13:57",
+     "tool": "git",
+     "title": "I1 해소(B안, 사용자 결정 10/10): 상자 A 에 토큰 0 — ANTHROPIC_BASE_URL 평문 + 호스트 AuthProxy(엔드포"
+    },
+    {
+     "ts": "2026-10-10T12:58",
+     "tool": "git",
+     "title": "P1 콜드감사 FAIL 10건 수리: C1 fetch 전 사본 비밀 스캔+purge_branch · C2 /etc 화이트리스트+remount-r"
+    },
+    {
+     "ts": "2026-10-10T12:16",
+     "tool": "git",
+     "title": "P1: devcenter/sandbox.py — bwrap 상자 A/B 인자 빌더·허용목록 프록시(일 상한)·토큰 환경상속·사본 clone/fe"
+    },
+    {
+     "ts": "2026-10-10T11:53",
+     "tool": "git",
+     "title": "P0: 샌드박스 실현 가능성 실측 — 상자 A에서 claude -p 2회 성공(▮▮), 허용 호스트 api.anthropic.com 단일 확정,"
+    },
+    {
+     "ts": "2026-10-10T11:11",
+     "tool": "git",
+     "title": "설계: 엔진 bwrap 샌드박스 재설계 문서(위협모델·상자 A/B·fetch 회수·diff 위생·실돈 정책·실측 9건)"
+    },
+    {
+     "ts": "2026-10-10T11:11",
+     "tool": "git",
+     "title": "콘텐츠: 자동등록 초안 11개 검토·보강(기능·시행착오·상태, 배지 해제, reviewed 필드) + 엔진 문구 정직화(실가동 1건 성공 후 보"
+    }
+   ]
+  },
   "family-bot": {
    "sessions": 0,
    "sessions_claude": 0,
@@ -2038,9 +2038,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-10T14:26",
+   "ts": "2026-12-10T14:36",
    "tool": "claude",
    "title": "AI학원 작업 마무리 여부",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-10T14:29",
+   "tool": "git",
+   "title": "fix(이름 가림): 글자 없는 이름('00' 체험 계정)은 가리지 않음 — 100점이 1○○점 되던 사고(12-09 9건)",
    "project": "ai-academy"
   },
   {
@@ -2264,15 +2270,9 @@
    "tool": "git",
    "title": "Implement the switchable W4 merged organization and daily department checks",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-08T00:24",
-   "tool": "git",
-   "title": "Balance classroom TV typography and soften completed worksheets",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-10T14:26",
+ "data_at": "2026-12-10T14:37",
  "active_projects": [
   "ai-academy",
   "butler-bot"
