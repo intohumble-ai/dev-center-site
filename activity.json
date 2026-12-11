@@ -5,12 +5,12 @@
    "sessions_claude": 32,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-10",
-   "active_now": false,
+   "last_day": "2026-12-11",
+   "active_now": true,
    "commits": 75,
    "timeline": [
     {
-     "ts": "2026-12-10T23:52",
+     "ts": "2026-12-11T15:31",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -2038,16 +2038,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-11T15:31",
+   "tool": "claude",
+   "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-11T01:58",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T23:52",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-10T23:50",
@@ -2224,6 +2224,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-11T01:58",
- "active_projects": []
+ "data_at": "2026-12-11T15:31",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
