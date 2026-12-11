@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-12T00:30",
+     "ts": "2026-12-12T01:48",
      "tool": "claude",
      "title": "AI학원 모바일·웹 UI/UX"
     },
@@ -147,12 +147,12 @@
    "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-11",
-   "active_now": false,
+   "last_day": "2026-12-12",
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-11T18:49",
+     "ts": "2026-12-12T01:43",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -472,12 +472,12 @@
    "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-10",
-   "active_now": false,
+   "last_day": "2026-12-12",
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
-     "ts": "2026-12-10T23:50",
+     "ts": "2026-12-12T01:40",
      "tool": "claude",
      "title": "AI토큰봇 텔레그램 사용량 조회"
     },
@@ -2038,10 +2038,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-12T00:30",
+   "ts": "2026-12-12T01:48",
    "tool": "claude",
    "title": "AI학원 모바일·웹 UI/UX",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-12T01:43",
+   "tool": "claude",
+   "title": "Tenx 증권사 팔란티어 병합 후속",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-12T01:40",
+   "tool": "claude",
+   "title": "AI토큰봇 텔레그램 사용량 조회",
+   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-11T22:33",
@@ -2126,18 +2138,6 @@
    "tool": "git",
    "title": "fix(부원장 2단계 감사 P2·P3): 수업 중 manual 제안이 자동 질문을 막지 않게 · 실패 알림 · 가림 보강",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-11T18:49",
-   "tool": "claude",
-   "title": "Tenx 증권사 팔란티어 병합 후속",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T23:50",
-   "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
   },
   {
    "ts": "2026-12-10T23:37",
@@ -2242,6 +2242,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-12T00:30",
- "active_projects": []
+ "data_at": "2026-12-12T01:48",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "upbit-auto-bot"
+ ]
 }
