@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-12T01:57",
+     "ts": "2026-12-12T01:59",
      "tool": "claude",
      "title": "AI학원 모바일·웹 UI/UX"
     },
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-12T01:57",
+   "ts": "2026-12-12T01:59",
    "tool": "claude",
    "title": "AI학원 모바일·웹 UI/UX",
    "project": "ai-academy"
@@ -2242,8 +2242,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-12T01:57",
+ "data_at": "2026-12-12T01:59",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities",
+  "upbit-auto-bot"
  ]
 }
