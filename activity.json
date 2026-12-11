@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-12T01:59",
+     "ts": "2026-12-12T02:53",
      "tool": "claude",
      "title": "AI학원 모바일·웹 UI/UX"
     },
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-12T01:59",
+   "ts": "2026-12-12T02:53",
    "tool": "claude",
    "title": "AI학원 모바일·웹 UI/UX",
    "project": "ai-academy"
@@ -2242,6 +2242,8 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-12T01:59",
- "active_projects": []
+ "data_at": "2026-12-12T02:53",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
