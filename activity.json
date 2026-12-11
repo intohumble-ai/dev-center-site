@@ -7,12 +7,32 @@
    "automated": 1,
    "last_day": "2026-12-11",
    "active_now": true,
-   "commits": 75,
+   "commits": 79,
    "timeline": [
     {
-     "ts": "2026-12-11T15:41",
+     "ts": "2026-12-11T15:52",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
+    },
+    {
+     "ts": "2026-12-11T15:44",
+     "tool": "git",
+     "title": "fix(자료 만들기): 재감사 P3 안내 단정 완화"
+    },
+    {
+     "ts": "2026-12-11T15:42",
+     "tool": "git",
+     "title": "fix(자료 만들기): 감사 P2 — 화면 도움말·별의 순간 안내를 엄격 하한에 맞춤, 취약 10적 하한 있으면 후보 여유 늘림, 명세 한 줄"
+    },
+    {
+     "ts": "2026-12-11T15:37",
+     "tool": "git",
+     "title": "chore: 안 쓰는 인자 린트 표시"
+    },
+    {
+     "ts": "2026-12-11T15:36",
+     "tool": "git",
+     "title": "fix(자료 만들기): 문항 정답률 하한 아래 문제로 채우지 않음 — 모자라면 그만큼 적게 넣고 안내(12-11 원장: ▮%인데 ▮% 문제)"
     },
     {
      "ts": "2026-12-10T23:37",
@@ -48,26 +68,6 @@
      "ts": "2026-12-10T21:57",
      "tool": "git",
      "title": "docs(시험 분석 보고서 공통): 원장 글 자동 검사 규칙"
-    },
-    {
-     "ts": "2026-12-10T21:56",
-     "tool": "git",
-     "title": "feat(시험 분석 보고서 공통): 원장 글 자동 검사 8가지(경고만) — 저장 응답·원장 화면 '확인할 것 N개'"
-    },
-    {
-     "ts": "2026-12-10T21:52",
-     "tool": "git",
-     "title": "fix(자동 학습): '신규 학부모' 를 첫 인사 표시에서 제외"
-    },
-    {
-     "ts": "2026-12-10T21:51",
-     "tool": "git",
-     "title": "fix(자동 학습): 재감사 P3 — 첫 인사 표시에서 '잘 부탁드립니다' 제외, 판정 순서 지키는 시험"
-    },
-    {
-     "ts": "2026-12-10T21:50",
-     "tool": "git",
-     "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)"
     }
    ]
   },
@@ -2038,9 +2038,33 @@
  },
  "feed": [
   {
-   "ts": "2026-12-11T15:41",
+   "ts": "2026-12-11T15:52",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-11T15:44",
+   "tool": "git",
+   "title": "fix(자료 만들기): 재감사 P3 안내 단정 완화",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-11T15:42",
+   "tool": "git",
+   "title": "fix(자료 만들기): 감사 P2 — 화면 도움말·별의 순간 안내를 엄격 하한에 맞춤, 취약 10적 하한 있으면 후보 여유 늘림, 명세 한 줄",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-11T15:37",
+   "tool": "git",
+   "title": "chore: 안 쓰는 인자 린트 표시",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-11T15:36",
+   "tool": "git",
+   "title": "fix(자료 만들기): 문항 정답률 하한 아래 문제로 채우지 않음 — 모자라면 그만큼 적게 넣고 안내(12-11 원장: ▮%인데 ▮% 문제)",
    "project": "ai-academy"
   },
   {
@@ -2198,33 +2222,9 @@
    "tool": "git",
    "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T18:05",
-   "tool": "git",
-   "title": "chore(hook): 워크트리 커밋 검사가 그 워크트리 코드를 테스트하도록 + 종료코드 판정",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T18:00",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리 여부",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T17:58",
-   "tool": "claude",
-   "title": "CGV봇 어벤저스·듄 예약 실패 현황",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T17:02",
-   "tool": "git",
-   "title": "Recover incomplete department settlements and show verified directive receipt an",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-11T15:41",
+ "data_at": "2026-12-11T15:52",
  "active_projects": [
   "ai-academy"
  ]
