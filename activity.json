@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-11T18:54",
+     "ts": "2026-12-11T19:07",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-11T18:54",
+   "ts": "2026-12-11T19:07",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
@@ -2242,9 +2242,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-11T18:54",
+ "data_at": "2026-12-11T19:07",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "ai-securities",
+  "upbit-auto-bot"
  ]
 }
