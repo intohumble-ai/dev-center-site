@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-11T18:47",
+     "ts": "2026-12-11T18:54",
      "tool": "claude",
      "title": "AI학원 작업 마무리"
     },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-11",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-11T01:58",
+     "ts": "2026-12-11T18:49",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
     },
@@ -2038,10 +2038,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-11T18:47",
+   "ts": "2026-12-11T18:54",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-11T18:49",
+   "tool": "claude",
+   "title": "Tenx 증권사 팔란티어 병합 후속",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-11T18:15",
@@ -2120,12 +2126,6 @@
    "tool": "git",
    "title": "Merge feat/tier-placement into 통합 (정답률 선택지 + ⑨ 티어 배치고사)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-11T01:58",
-   "tool": "claude",
-   "title": "Tenx 증권사 팔란티어 병합 후속",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-10T23:50",
@@ -2242,8 +2242,9 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-11T18:47",
+ "data_at": "2026-12-11T18:54",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
