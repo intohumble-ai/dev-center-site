@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 32,
-   "sessions_claude": 32,
+   "sessions": 33,
+   "sessions_claude": 33,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-11",
    "active_now": true,
    "commits": 90,
    "timeline": [
+    {
+     "ts": "2026-12-11T22:43",
+     "tool": "claude",
+     "title": "AI학원 모바일·웹 UI/UX"
+    },
     {
      "ts": "2026-12-11T22:33",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-11T21:57",
      "tool": "git",
      "title": "fix(따로 나누기 콜드 감사): 빼기 요청은 옮기지 않음 · 운영 칸은 공통 유지 · 다른 아이 공통 빼기는 문장 단위 강한 겹침만"
-    },
-    {
-     "ts": "2026-12-11T21:56",
-     "tool": "git",
-     "title": "fix(🔒 저장): 내용 없는 맨 🔒/(나만) 한 줄 = 칸을 연 것 → 다음 칸 머리까지 private_json 으로(내용 있는 🔒 줄은 P2"
     }
    ]
   },
@@ -2038,6 +2038,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-11T22:43",
+   "tool": "claude",
+   "title": "AI학원 모바일·웹 UI/UX",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-11T22:33",
    "tool": "claude",
    "title": "AI학원 작업 마무리",
@@ -2234,15 +2240,9 @@
    "tool": "git",
    "title": "fix(cgv): 대작 칸 결정값 맞춤 — 동시 6·(영화,주말)당 2·금액 상한 ▮▮+ live 아닐 때 9일 밖 조회 끔",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T20:17",
-   "tool": "git",
-   "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-11T22:33",
+ "data_at": "2026-12-11T22:43",
  "active_projects": [
   "ai-academy"
  ]
