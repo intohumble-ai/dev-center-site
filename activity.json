@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-11T23:23",
+     "ts": "2026-12-11T23:34",
      "tool": "claude",
      "title": "AI학원 모바일·웹 UI/UX"
     },
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-11T23:23",
+   "ts": "2026-12-11T23:34",
    "tool": "claude",
    "title": "AI학원 모바일·웹 UI/UX",
    "project": "ai-academy"
@@ -2242,7 +2242,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-11T23:23",
+ "data_at": "2026-12-11T23:34",
  "active_projects": [
   "ai-academy"
  ]
