@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 33,
-   "sessions_claude": 33,
+   "sessions": 34,
+   "sessions_claude": 34,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
+    {
+     "ts": "2026-12-12T21:34",
+     "tool": "claude",
+     "title": "claude remote-control"
+    },
     {
      "ts": "2026-12-12T18:14",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-11T23:52",
      "tool": "git",
      "title": "fix(피드백 폰 2차 수리 1~7): 글 칸 상한(폰 55vh·PC 70vh, 오늘 수업 카드 함께) · 카드 머리 [1통 복사]·[2통 복사"
-    },
-    {
-     "ts": "2026-12-11T23:52",
-     "tool": "git",
-     "title": "fix(콜드 감사 P1·P2·P3): 합친 [만들고 보내기]가 원장이 고친 글을 덮던 것 — '아직 안 만듦'만 studentIds 지정으로 만"
     }
    ]
   },
@@ -2038,6 +2038,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-12T21:34",
+   "tool": "claude",
+   "title": "claude remote-control",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-12T18:14",
    "tool": "claude",
    "title": "AI학원 모바일·웹 UI/UX",
@@ -2234,14 +2240,10 @@
    "tool": "claude",
    "title": "CGV봇 어벤저스·듄 예약 실패 현황",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-10T20:36",
-   "tool": "git",
-   "title": "fix(cgv): 대작 칸 결정값 맞춤 — 동시 6·(영화,주말)당 2·금액 상한 ▮▮+ live 아닐 때 9일 밖 조회 끔",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-12T18:14",
- "active_projects": []
+ "data_at": "2026-12-12T21:34",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
