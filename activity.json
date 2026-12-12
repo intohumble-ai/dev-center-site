@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -473,7 +473,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-12",
-   "active_now": false,
+   "active_now": true,
    "commits": 7,
    "timeline": [
     {
@@ -2243,5 +2243,9 @@
   }
  ],
  "data_at": "2026-12-12T13:50",
- "active_projects": []
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "upbit-auto-bot"
+ ]
 }
