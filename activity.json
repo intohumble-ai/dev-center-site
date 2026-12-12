@@ -5,12 +5,12 @@
    "sessions_claude": 33,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-12",
-   "active_now": false,
+   "last_day": "2026-12-13",
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-12T21:40",
+     "ts": "2026-12-13T02:17",
      "tool": "claude",
      "title": "claude remote-control"
     },
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-12T21:40",
+   "ts": "2026-12-13T02:17",
    "tool": "claude",
    "title": "claude remote-control",
    "project": "ai-academy"
@@ -2242,6 +2242,8 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-12T21:40",
- "active_projects": []
+ "data_at": "2026-12-13T02:17",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
