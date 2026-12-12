@@ -1,8 +1,8 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 34,
-   "sessions_claude": 34,
+   "sessions": 33,
+   "sessions_claude": 33,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-12",
