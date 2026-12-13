@@ -468,14 +468,19 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 3,
-   "sessions_claude": 3,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-12",
-   "active_now": false,
+   "last_day": "2026-12-13",
+   "active_now": true,
    "commits": 7,
    "timeline": [
+    {
+     "ts": "2026-12-13T15:26",
+     "tool": "claude",
+     "title": "전자칠판 TV에서 lesson-intake 링크 접속"
+    },
     {
      "ts": "2026-12-12T01:40",
      "tool": "claude",
@@ -2038,6 +2043,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-13T15:26",
+   "tool": "claude",
+   "title": "전자칠판 TV에서 lesson-intake 링크 접속",
+   "project": "upbit-auto-bot"
+  },
+  {
    "ts": "2026-12-13T04:31",
    "tool": "claude",
    "title": "claude remote-control",
@@ -2234,14 +2245,10 @@
    "tool": "git",
    "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-10T21:37",
-   "tool": "git",
-   "title": "chore(보낸 글 기억): 쓰이지 않는 견본 가림 함수 지움",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-13T04:45",
- "active_projects": []
+ "data_at": "2026-12-13T15:26",
+ "active_projects": [
+  "upbit-auto-bot"
+ ]
 }
