@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-13",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-13T16:49",
+     "ts": "2026-12-13T17:13",
      "tool": "claude",
      "title": "전자칠판 TV에서 lesson-intake 링크 접속"
     },
@@ -2038,7 +2038,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-13T16:49",
+   "ts": "2026-12-13T17:13",
    "tool": "claude",
    "title": "전자칠판 TV에서 lesson-intake 링크 접속",
    "project": "ai-academy"
@@ -2242,6 +2242,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-13T16:49",
- "active_projects": []
+ "data_at": "2026-12-13T17:13",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
