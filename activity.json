@@ -10,14 +10,14 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-13T19:00",
-     "tool": "git",
-     "title": "fix(자료 만들기 12-13): 시험형 자료(The day·FRONTIER·티어 배치고사) 한 장에 쌍둥이 문제(원본 표기가 전부 같은 문제)"
+     "ts": "2026-12-13T19:06",
+     "tool": "claude",
+     "title": "전자칠판 TV에서 lesson-intake 링크 접속"
     },
     {
      "ts": "2026-12-13T19:00",
-     "tool": "claude",
-     "title": "전자칠판 TV에서 lesson-intake 링크 접속"
+     "tool": "git",
+     "title": "fix(자료 만들기 12-13): 시험형 자료(The day·FRONTIER·티어 배치고사) 한 장에 쌍둥이 문제(원본 표기가 전부 같은 문제)"
     },
     {
      "ts": "2026-12-13T17:59",
@@ -2038,15 +2038,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-13T19:00",
-   "tool": "git",
-   "title": "fix(자료 만들기 12-13): 시험형 자료(The day·FRONTIER·티어 배치고사) 한 장에 쌍둥이 문제(원본 표기가 전부 같은 문제)",
+   "ts": "2026-12-13T19:06",
+   "tool": "claude",
+   "title": "전자칠판 TV에서 lesson-intake 링크 접속",
    "project": "ai-academy"
   },
   {
    "ts": "2026-12-13T19:00",
-   "tool": "claude",
-   "title": "전자칠판 TV에서 lesson-intake 링크 접속",
+   "tool": "git",
+   "title": "fix(자료 만들기 12-13): 시험형 자료(The day·FRONTIER·티어 배치고사) 한 장에 쌍둥이 문제(원본 표기가 전부 같은 문제)",
    "project": "ai-academy"
   },
   {
@@ -2242,7 +2242,7 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-13T19:00",
+ "data_at": "2026-12-13T19:06",
  "active_projects": [
   "ai-academy"
  ]
