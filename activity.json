@@ -10,7 +10,12 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-13T18:48",
+     "ts": "2026-12-13T19:00",
+     "tool": "git",
+     "title": "fix(자료 만들기 12-13): 시험형 자료(The day·FRONTIER·티어 배치고사) 한 장에 쌍둥이 문제(원본 표기가 전부 같은 문제)"
+    },
+    {
+     "ts": "2026-12-13T19:00",
      "tool": "claude",
      "title": "전자칠판 TV에서 lesson-intake 링크 접속"
     },
@@ -63,11 +68,6 @@
      "ts": "2026-12-12T17:50",
      "tool": "git",
      "title": "fix(숙제 표 3차 감사 FAIL 수리): 보수적 설계 — 엄격한 조각 문법·안 맞으면 그 종류 읽기 전용·결석=마무리 중+표시·자료 이름 두"
-    },
-    {
-     "ts": "2026-12-12T17:33",
-     "tool": "git",
-     "title": "fix(숙제 표 재감사 FAIL 수리): 괄호 균형 쪼개기·이름 뒤 꼬리말 원문 그대로 옮기기·잠금은 머리 이름 한 명만·자료 이름 글 우선"
     }
    ]
   },
@@ -2038,7 +2038,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-13T18:48",
+   "ts": "2026-12-13T19:00",
+   "tool": "git",
+   "title": "fix(자료 만들기 12-13): 시험형 자료(The day·FRONTIER·티어 배치고사) 한 장에 쌍둥이 문제(원본 표기가 전부 같은 문제)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-13T19:00",
    "tool": "claude",
    "title": "전자칠판 TV에서 lesson-intake 링크 접속",
    "project": "ai-academy"
@@ -2234,15 +2240,9 @@
    "tool": "claude",
    "title": "PC 및 봇 불안정 원인",
    "project": "palantir-center"
-  },
-  {
-   "ts": "2026-12-10T21:45",
-   "tool": "git",
-   "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-13T18:48",
+ "data_at": "2026-12-13T19:00",
  "active_projects": [
   "ai-academy"
  ]
