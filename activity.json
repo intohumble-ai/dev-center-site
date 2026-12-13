@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 33,
-   "sessions_claude": 33,
+   "sessions": 34,
+   "sessions_claude": 34,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-13",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
+    {
+     "ts": "2026-12-13T16:16",
+     "tool": "claude",
+     "title": "전자칠판 TV에서 lesson-intake 링크 접속"
+    },
     {
      "ts": "2026-12-13T04:31",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-12T17:00",
      "tool": "git",
      "title": "feat(수업 메모): 아이별 숙제·마무리·결석 표 — 눌러서 원장 다섯 줄 그대로 넣기"
-    },
-    {
-     "ts": "2026-12-12T01:57",
-     "tool": "git",
-     "title": "fix(마지막 감사 P3): AI 꺼짐으로 아무도 못 만들면 그 사실을 고정 줄에 · 건너뜀 안내는 새 흐름·보내기 시작 때 지움"
     }
    ]
   },
@@ -468,19 +468,14 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 3,
+   "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-13",
-   "active_now": true,
+   "last_day": "2026-12-12",
+   "active_now": false,
    "commits": 7,
    "timeline": [
-    {
-     "ts": "2026-12-13T16:15",
-     "tool": "claude",
-     "title": "전자칠판 TV에서 lesson-intake 링크 접속"
-    },
     {
      "ts": "2026-12-12T01:40",
      "tool": "claude",
@@ -2043,10 +2038,10 @@
  },
  "feed": [
   {
-   "ts": "2026-12-13T16:15",
+   "ts": "2026-12-13T16:16",
    "tool": "claude",
    "title": "전자칠판 TV에서 lesson-intake 링크 접속",
-   "project": "upbit-auto-bot"
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-13T04:31",
@@ -2247,8 +2242,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-13T16:15",
+ "data_at": "2026-12-13T16:16",
  "active_projects": [
-  "upbit-auto-bot"
+  "ai-academy"
  ]
 }
