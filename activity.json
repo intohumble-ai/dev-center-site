@@ -1,8 +1,8 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 34,
-   "sessions_claude": 34,
+   "sessions": 32,
+   "sessions_claude": 32,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-13",
@@ -72,8 +72,8 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 9,
-   "sessions_claude": 9,
+   "sessions": 8,
+   "sessions_claude": 8,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
