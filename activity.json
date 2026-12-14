@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-13",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 23,
+   "commits": 24,
    "timeline": [
+    {
+     "ts": "2026-12-15T02:16",
+     "tool": "git",
+     "title": "Trace historical wallet movements and compare USD trading costs with unique loca"
+    },
     {
      "ts": "2026-12-15T02:03",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-10T17:02",
      "tool": "git",
      "title": "Recover incomplete department settlements and show verified directive receipt an"
-    },
-    {
-     "ts": "2026-12-09T15:17",
-     "tool": "claude",
-     "title": "C드라이브 용량 부족 및 WSL 가상디스크 정리"
     }
    ]
   },
@@ -2048,6 +2048,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-15T02:16",
+   "tool": "git",
+   "title": "Trace historical wallet movements and compare USD trading costs with unique loca",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-15T02:03",
    "tool": "git",
    "title": "Share validated timestamp and complete snapshot checks with the development bran",
@@ -2258,6 +2264,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T02:03",
- "active_projects": []
+ "data_at": "2026-12-15T02:16",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
