@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 19,
+   "commits": 20,
    "timeline": [
+    {
+     "ts": "2026-12-15T01:50",
+     "tool": "git",
+     "title": "Reconcile shared cash, settlement dates and actual account trading costs in owne"
+    },
     {
      "ts": "2026-12-15T01:42",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-09T06:32",
      "tool": "git",
      "title": "Reconcile the shared dollar wallet before recommending new capital"
-    },
-    {
-     "ts": "2026-12-09T06:15",
-     "tool": "git",
-     "title": "Honor current department cash reconciliation in deposit proposals"
     }
    ]
   },
@@ -2048,6 +2048,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-15T01:50",
+   "tool": "git",
+   "title": "Reconcile shared cash, settlement dates and actual account trading costs in owne",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-15T01:42",
    "tool": "git",
    "title": "Show engine readiness and guard one-at-a-time practice receiver maintenance",
@@ -2244,14 +2250,8 @@
    "tool": "git",
    "title": "test(자동 검사): 가짜 그림 열쇠를 전화번호 꼴이 아닌 값으로",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:57",
-   "tool": "git",
-   "title": "docs(시험 분석 보고서 공통): 원장 글 자동 검사 규칙",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T01:42",
+ "data_at": "2026-12-15T01:50",
  "active_projects": []
 }
