@@ -347,8 +347,13 @@
    "automated": 0,
    "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 9,
+   "commits": 10,
    "timeline": [
+    {
+     "ts": "2026-12-15T01:16",
+     "tool": "git",
+     "title": "Keep engine practice observers independent of live policy imports"
+    },
     {
      "ts": "2026-12-15T01:04",
      "tool": "git",
@@ -2043,6 +2048,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-15T01:16",
+   "tool": "git",
+   "title": "Keep engine practice observers independent of live policy imports",
+   "project": "fleet-data"
+  },
+  {
    "ts": "2026-12-15T01:14",
    "tool": "git",
    "title": "Link verified private daily reports and display per-position sizing and full sta",
@@ -2239,14 +2250,8 @@
    "tool": "git",
    "title": "fix(자동 학습): '신규 학부모' 를 첫 인사 표시에서 제외",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:51",
-   "tool": "git",
-   "title": "fix(자동 학습): 재감사 P3 — 첫 인사 표시에서 '잘 부탁드립니다' 제외, 판정 순서 지키는 시험",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T01:14",
+ "data_at": "2026-12-15T01:16",
  "active_projects": []
 }
