@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-13",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 17,
+   "commits": 18,
    "timeline": [
+    {
+     "ts": "2026-12-15T01:26",
+     "tool": "git",
+     "title": "Trace signed practice decisions through observed cycles, settlements and measure"
+    },
     {
      "ts": "2026-12-15T01:14",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-09T06:13",
      "tool": "git",
      "title": "Prepare owner-only new deposit allocation proposals from published department de"
-    },
-    {
-     "ts": "2026-12-09T05:36",
-     "tool": "git",
-     "title": "Expose the current department agenda through the protected owner inbox"
     }
    ]
   },
@@ -2048,6 +2048,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-15T01:26",
+   "tool": "git",
+   "title": "Trace signed practice decisions through observed cycles, settlements and measure",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-15T01:16",
    "tool": "git",
    "title": "Keep engine practice observers independent of live policy imports",
@@ -2244,14 +2250,10 @@
    "tool": "git",
    "title": "feat(시험 분석 보고서 공통): 원장 글 자동 검사 8가지(경고만) — 저장 응답·원장 화면 '확인할 것 N개'",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:52",
-   "tool": "git",
-   "title": "fix(자동 학습): '신규 학부모' 를 첫 인사 표시에서 제외",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T01:16",
- "active_projects": []
+ "data_at": "2026-12-15T01:26",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
