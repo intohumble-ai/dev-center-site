@@ -147,10 +147,20 @@
    "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-12",
+   "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 15,
+   "commits": 17,
    "timeline": [
+    {
+     "ts": "2026-12-15T01:14",
+     "tool": "git",
+     "title": "Link verified private daily reports and display per-position sizing and full sta"
+    },
+    {
+     "ts": "2026-12-15T01:11",
+     "tool": "git",
+     "title": "Publish a private, automatically refreshed operating view with independent signe"
+    },
     {
      "ts": "2026-12-12T01:43",
      "tool": "claude",
@@ -200,16 +210,6 @@
      "ts": "2026-12-09T05:36",
      "tool": "git",
      "title": "Expose the current department agenda through the protected owner inbox"
-    },
-    {
-     "ts": "2026-12-09T05:34",
-     "tool": "git",
-     "title": "Route recurring, evidence-backed department proposals to the owner"
-    },
-    {
-     "ts": "2026-12-09T04:54",
-     "tool": "git",
-     "title": "Show the full observed precision of weekly strategy returns and whole won in cus"
     }
    ]
   },
@@ -2043,6 +2043,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-15T01:14",
+   "tool": "git",
+   "title": "Link verified private daily reports and display per-position sizing and full sta",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-15T01:11",
+   "tool": "git",
+   "title": "Publish a private, automatically refreshed operating view with independent signe",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-15T01:04",
    "tool": "git",
    "title": "Observe signed practice directives only on completed engine observations",
@@ -2233,20 +2245,8 @@
    "tool": "git",
    "title": "fix(자동 학습): 재감사 P3 — 첫 인사 표시에서 '잘 부탁드립니다' 제외, 판정 순서 지키는 시험",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:50",
-   "tool": "git",
-   "title": "docs(학교 시험 일반 보고서): 12-10 광명북중 시행착오·원장 지적 원문·승인 최종본·만드는 순서 정리(⑧)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T21:47",
-   "tool": "git",
-   "title": "fix(자동 학습): 감사 P2-1 첫 수업 안내 분류는 시험 신호 뒤·첫 인사 표시 있을 때만, P3-2 추천 수에서 안내 글 제외, P3-3",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T01:04",
+ "data_at": "2026-12-15T01:14",
  "active_projects": []
 }
