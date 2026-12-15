@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-15T14:23",
+     "ts": "2026-12-15T14:29",
      "tool": "claude",
      "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)"
     },
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 25,
+   "commits": 26,
    "timeline": [
+    {
+     "ts": "2026-12-15T14:24",
+     "tool": "git",
+     "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H"
+    },
     {
      "ts": "2026-12-15T14:10",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-12T01:43",
      "tool": "claude",
      "title": "Tenx 증권사 팔란티어 병합 후속"
-    },
-    {
-     "ts": "2026-12-10T21:45",
-     "tool": "git",
-     "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)"
     }
    ]
   },
@@ -2048,10 +2048,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-15T14:23",
+   "ts": "2026-12-15T14:29",
    "tool": "claude",
    "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-15T14:24",
+   "tool": "git",
+   "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-15T14:12",
@@ -2276,7 +2282,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T14:23",
+ "data_at": "2026-12-15T14:29",
  "active_projects": [
   "ai-academy"
  ]
