@@ -45,10 +45,10 @@
   },
   "cgv-bot": {
    "id": "cgv-bot",
-   "service": "failed",
+   "service": "active",
    "log_error": null,
    "last_commit": "2026-12-10",
-   "light": "red",
+   "light": "green",
    "db_tables": 0,
    "log_age": null
   },
@@ -231,9 +231,9 @@
   },
   "ops-scripts": {
    "id": "ops-scripts",
-   "service": "active",
+   "service": "inactive",
    "last_commit": null,
-   "light": "green"
+   "light": "gray"
   },
   "palantir-center": {
    "id": "palantir-center",
