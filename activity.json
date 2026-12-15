@@ -5,12 +5,12 @@
    "sessions_claude": 32,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-13",
-   "active_now": false,
+   "last_day": "2026-12-15",
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-13T20:29",
+     "ts": "2026-12-15T14:12",
      "tool": "claude",
      "title": "전자칠판 TV에서 lesson-intake 링크 접속"
     },
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-15",
    "active_now": false,
-   "commits": 24,
+   "commits": 25,
    "timeline": [
+    {
+     "ts": "2026-12-15T14:10",
+     "tool": "git",
+     "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe"
+    },
     {
      "ts": "2026-12-15T02:16",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-10T21:45",
      "tool": "git",
      "title": "fix(hq): 부서장 사실표 holdings 를 '보유 수량(주)'으로 표기 — 비중 오표기 수리(12-09 감사 P2)"
-    },
-    {
-     "ts": "2026-12-10T17:02",
-     "tool": "git",
-     "title": "Recover incomplete department settlements and show verified directive receipt an"
     }
    ]
   },
@@ -2048,6 +2048,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-15T14:12",
+   "tool": "claude",
+   "title": "전자칠판 TV에서 lesson-intake 링크 접속",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-15T14:10",
+   "tool": "git",
+   "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-15T02:16",
    "tool": "git",
    "title": "Trace historical wallet movements and compare USD trading costs with unique loca",
@@ -2112,12 +2124,6 @@
    "tool": "git",
    "title": "Observe signed practice directives only on completed engine observations",
    "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-13T20:29",
-   "tool": "claude",
-   "title": "전자칠판 TV에서 lesson-intake 링크 접속",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-13T19:31",
@@ -2264,6 +2270,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T02:16",
- "active_projects": []
+ "data_at": "2026-12-15T14:12",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
