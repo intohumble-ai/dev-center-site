@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-15T15:04",
+     "ts": "2026-12-15T15:11",
      "tool": "claude",
      "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)"
     },
@@ -2048,7 +2048,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-15T15:04",
+   "ts": "2026-12-15T15:11",
    "tool": "claude",
    "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)",
    "project": "ai-academy"
@@ -2282,7 +2282,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T15:04",
+ "data_at": "2026-12-15T15:11",
  "active_projects": [
   "ai-academy"
  ]
