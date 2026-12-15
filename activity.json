@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-15",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-15T14:29",
+     "ts": "2026-12-15T14:54",
      "tool": "claude",
      "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)"
     },
@@ -2048,7 +2048,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-15T14:29",
+   "ts": "2026-12-15T14:54",
    "tool": "claude",
    "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)",
    "project": "ai-academy"
@@ -2282,6 +2282,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-15T14:29",
- "active_projects": []
+ "data_at": "2026-12-15T14:54",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
