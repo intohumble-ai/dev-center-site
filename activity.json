@@ -10,7 +10,7 @@
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-16T15:08",
+     "ts": "2026-12-16T15:17",
      "tool": "claude",
      "title": "AI학원 프로그램 시험 분석 보고서"
     },
@@ -2048,7 +2048,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-16T15:08",
+   "ts": "2026-12-16T15:17",
    "tool": "claude",
    "title": "AI학원 프로그램 시험 분석 보고서",
    "project": "ai-academy"
@@ -2282,7 +2282,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-16T15:08",
+ "data_at": "2026-12-16T15:17",
  "active_projects": [
   "ai-academy"
  ]
