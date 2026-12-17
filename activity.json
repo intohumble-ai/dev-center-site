@@ -5,12 +5,12 @@
    "sessions_claude": 33,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-16",
-   "active_now": false,
+   "last_day": "2026-12-17",
+   "active_now": true,
    "commits": 90,
    "timeline": [
     {
-     "ts": "2026-12-16T16:25",
+     "ts": "2026-12-17T13:45",
      "tool": "claude",
      "title": "AI학원 프로그램 시험 분석 보고서"
     },
@@ -2048,7 +2048,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-16T16:25",
+   "ts": "2026-12-17T13:45",
    "tool": "claude",
    "title": "AI학원 프로그램 시험 분석 보고서",
    "project": "ai-academy"
@@ -2282,6 +2282,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-16T16:25",
- "active_projects": []
+ "data_at": "2026-12-17T13:45",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
