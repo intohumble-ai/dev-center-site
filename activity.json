@@ -1,8 +1,8 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 33,
-   "sessions_claude": 33,
+   "sessions": 30,
+   "sessions_claude": 30,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-17",
@@ -72,8 +72,8 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 8,
-   "sessions_claude": 8,
+   "sessions": 7,
+   "sessions_claude": 7,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-10",
@@ -223,7 +223,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-19T02:36",
+     "ts": "2026-12-19T02:39",
      "tool": "claude",
      "title": "AI학원 TV 대시보드 화면 구성"
     },
@@ -478,8 +478,8 @@
    ]
   },
   "upbit-auto-bot": {
-   "sessions": 3,
-   "sessions_claude": 3,
+   "sessions": 2,
+   "sessions_claude": 2,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-12",
@@ -495,11 +495,6 @@
      "ts": "2026-12-03T20:07",
      "tool": "claude",
      "title": "텔레그램 토큰 사용량 알람"
-    },
-    {
-     "ts": "2026-11-17T22:40",
-     "tool": "claude",
-     "title": ""
     },
     {
      "ts": "2026-07-28T19:49",
@@ -2048,7 +2043,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-19T02:36",
+   "ts": "2026-12-19T02:39",
    "tool": "claude",
    "title": "AI학원 TV 대시보드 화면 구성",
    "project": "toss-stock-bot"
@@ -2282,7 +2277,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-19T02:36",
+ "data_at": "2026-12-19T02:39",
  "active_projects": [
   "toss-stock-bot"
  ]
