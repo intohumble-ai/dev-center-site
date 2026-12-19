@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 30,
-   "sessions_claude": 30,
+   "sessions": 31,
+   "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-17",
-   "active_now": false,
+   "last_day": "2026-12-19",
+   "active_now": true,
    "commits": 90,
    "timeline": [
+    {
+     "ts": "2026-12-19T19:54",
+     "tool": "claude",
+     "title": "AI학원 학부모 피드백 메시지 점검"
+    },
     {
      "ts": "2026-12-17T13:45",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-13T03:32",
      "tool": "git",
      "title": "fix(시험대비 보강 12-13 재감사 P2·P3): 보강 후 피드백 링크에 오늘 날짜(지난 임시 보관 날짜로 열림 방지) · TV 구석 소리 "
-    },
-    {
-     "ts": "2026-12-13T03:26",
-     "tool": "git",
-     "title": "fix(시험대비 보강 12-13 콜드 감사 FAIL 수리): 피드백 링크 = 보강용 화면 보강 후 쪽 · 소리 버튼 확인 차임 복구 · 평소·대"
     }
    ]
   },
@@ -219,7 +219,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-19",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2043,6 +2043,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-19T19:54",
+   "tool": "claude",
+   "title": "AI학원 학부모 피드백 메시지 점검",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-19T02:39",
    "tool": "claude",
    "title": "AI학원 TV 대시보드 화면 구성",
@@ -2269,16 +2275,10 @@
    "tool": "git",
    "title": "fix(math mate): 실행 전에 전용 Codex 패키지를 검증하고 자동 복구",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T23:31",
-   "tool": "git",
-   "title": "fix(math mate): 재처리 남은 초와 원장 실행 파일 점검 표시",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-19T02:39",
+ "data_at": "2026-12-19T19:54",
  "active_projects": [
-  "toss-stock-bot"
+  "ai-academy"
  ]
 }
