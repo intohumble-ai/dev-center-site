@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 30,
-   "sessions_claude": 30,
+   "sessions": 31,
+   "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-20",
-   "active_now": false,
+   "active_now": true,
    "commits": 90,
    "timeline": [
+    {
+     "ts": "2026-12-20T10:54",
+     "tool": "claude",
+     "title": "AI학원 작업 현황 확인"
+    },
     {
      "ts": "2026-12-20T02:18",
      "tool": "claude",
@@ -63,23 +68,23 @@
      "ts": "2026-12-13T04:31",
      "tool": "claude",
      "title": "claude remote-control"
-    },
-    {
-     "ts": "2026-12-13T03:32",
-     "tool": "git",
-     "title": "fix(시험대비 보강 12-13 재감사 P2·P3): 보강 후 피드백 링크에 오늘 날짜(지난 임시 보관 날짜로 열림 방지) · TV 구석 소리 "
     }
    ]
   },
   "cgv-bot": {
-   "sessions": 7,
-   "sessions_claude": 7,
+   "sessions": 8,
+   "sessions_claude": 8,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-10",
-   "active_now": false,
+   "last_day": "2026-12-20",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-20T10:54",
+     "tool": "claude",
+     "title": "cgv봇 멈춤 원인"
+    },
     {
      "ts": "2026-12-10T21:23",
      "tool": "claude",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T17:58",
      "tool": "claude",
      "title": "CGV봇 어벤저스·듄 예약 실패 현황"
-    },
-    {
-     "ts": "2026-12-10T16:49",
-     "tool": "git",
-     "title": "feat(cgv): 대작 판정 모듈(대작 사전예매 1단계) — 예매율 ▮%·제목 표지 + claude -p 격리 웹 판정"
     }
    ]
   },
@@ -2043,6 +2043,18 @@
  },
  "feed": [
   {
+   "ts": "2026-12-20T10:54",
+   "tool": "claude",
+   "title": "cgv봇 멈춤 원인",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-20T10:54",
+   "tool": "claude",
+   "title": "AI학원 작업 현황 확인",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-20T02:18",
    "tool": "claude",
    "title": "AI학원 학부모 피드백 메시지 점검",
@@ -2263,20 +2275,11 @@
    "tool": "claude",
    "title": "AI토큰봇 텔레그램 사용량 조회",
    "project": "upbit-auto-bot"
-  },
-  {
-   "ts": "2026-12-11T22:33",
-   "tool": "claude",
-   "title": "AI학원 작업 마무리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-10T23:37",
-   "tool": "git",
-   "title": "fix(math mate): 실행 전에 전용 Codex 패키지를 검증하고 자동 복구",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-20T04:45",
- "active_projects": []
+ "data_at": "2026-12-20T10:54",
+ "active_projects": [
+  "ai-academy",
+  "cgv-bot"
+ ]
 }
