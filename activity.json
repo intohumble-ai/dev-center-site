@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-20T12:12",
+     "ts": "2026-12-20T12:59",
      "tool": "claude",
      "title": "cgv봇 멈춤 원인"
     },
@@ -2043,6 +2043,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-20T12:59",
+   "tool": "claude",
+   "title": "cgv봇 멈춤 원인",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-20T12:49",
    "tool": "claude",
    "title": "AI학원 작업 현황 확인",
@@ -2053,12 +2059,6 @@
    "tool": "git",
    "title": "docs(12-20 원장 확정 북극성): 모든 개선의 최종 기준 '담당자의 일이 하나 더 사라졌는가' — docs/00_북극성.md 신설, CL",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-20T12:12",
-   "tool": "claude",
-   "title": "cgv봇 멈춤 원인",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-20T12:08",
@@ -2277,7 +2277,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-20T12:49",
+ "data_at": "2026-12-20T12:59",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
