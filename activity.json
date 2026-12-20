@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-20T11:55",
+     "ts": "2026-12-20T12:04",
      "tool": "claude",
      "title": "AI학원 작업 현황 확인"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-20T11:42",
+     "ts": "2026-12-20T12:03",
      "tool": "claude",
      "title": "cgv봇 멈춤 원인"
     },
@@ -2043,13 +2043,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-20T11:55",
+   "ts": "2026-12-20T12:04",
    "tool": "claude",
    "title": "AI학원 작업 현황 확인",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-20T11:42",
+   "ts": "2026-12-20T12:03",
    "tool": "claude",
    "title": "cgv봇 멈춤 원인",
    "project": "cgv-bot"
@@ -2277,7 +2277,7 @@
    "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-20T11:55",
+ "data_at": "2026-12-20T12:04",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
