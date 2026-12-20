@@ -10,9 +10,14 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-20T11:35",
+     "ts": "2026-12-20T11:42",
      "tool": "claude",
      "title": "AI학원 작업 현황 확인"
+    },
+    {
+     "ts": "2026-12-20T11:42",
+     "tool": "git",
+     "title": "chore(12-17~19 운영 반영분 정식 기록): 운영에 이미 올라가 돌던 미커밋 변경 전체를 master 에 커밋"
     },
     {
      "ts": "2026-12-20T02:18",
@@ -63,11 +68,6 @@
      "ts": "2026-12-13T16:44",
      "tool": "git",
      "title": "feat(시험대비 보강 12-13 TV 편집): TV에서 아이별 할 일 추가·고치기·빼기·다 함 · 반 전체 '오늘 할 일' 메모판(exam_b"
-    },
-    {
-     "ts": "2026-12-13T04:31",
-     "tool": "claude",
-     "title": "claude remote-control"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-20T11:35",
+     "ts": "2026-12-20T11:42",
      "tool": "claude",
      "title": "cgv봇 멈춤 원인"
     },
@@ -2043,16 +2043,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-20T11:35",
+   "ts": "2026-12-20T11:42",
    "tool": "claude",
    "title": "AI학원 작업 현황 확인",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-20T11:35",
+   "ts": "2026-12-20T11:42",
    "tool": "claude",
    "title": "cgv봇 멈춤 원인",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-20T11:42",
+   "tool": "git",
+   "title": "chore(12-17~19 운영 반영분 정식 기록): 운영에 이미 올라가 돌던 미커밋 변경 전체를 master 에 커밋",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-20T02:18",
@@ -2259,12 +2265,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-12T17:00",
-   "tool": "git",
-   "title": "feat(수업 메모): 아이별 숙제·마무리·결석 표 — 눌러서 원장 다섯 줄 그대로 넣기",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-12T01:43",
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
@@ -2277,7 +2277,7 @@
    "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-20T11:35",
+ "data_at": "2026-12-20T11:42",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
