@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-20T12:04",
+     "ts": "2026-12-20T12:12",
      "tool": "claude",
      "title": "AI학원 작업 현황 확인"
     },
@@ -81,9 +81,14 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-20T12:03",
+     "ts": "2026-12-20T12:12",
      "tool": "claude",
      "title": "cgv봇 멈춤 원인"
+    },
+    {
+     "ts": "2026-12-20T12:08",
+     "tool": "git",
+     "title": "fix(cgv): CGV 월간 예매 한도(월 100매) 팝업을 결제경로 고장으로 오분류하던 문제 — 다음 달 1일까지 보류 후 자동 재개"
     },
     {
      "ts": "2026-12-10T21:23",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T18:05",
      "tool": "git",
      "title": "chore(hook): 워크트리 커밋 검사가 그 워크트리 코드를 테스트하도록 + 종료코드 판정"
-    },
-    {
-     "ts": "2026-12-10T17:58",
-     "tool": "claude",
-     "title": "CGV봇 어벤저스·듄 예약 실패 현황"
     }
    ]
   },
@@ -2043,15 +2043,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-20T12:04",
+   "ts": "2026-12-20T12:12",
+   "tool": "claude",
+   "title": "cgv봇 멈춤 원인",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-20T12:12",
    "tool": "claude",
    "title": "AI학원 작업 현황 확인",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-20T12:03",
-   "tool": "claude",
-   "title": "cgv봇 멈춤 원인",
+   "ts": "2026-12-20T12:08",
+   "tool": "git",
+   "title": "fix(cgv): CGV 월간 예매 한도(월 100매) 팝업을 결제경로 고장으로 오분류하던 문제 — 다음 달 1일까지 보류 후 자동 재개",
    "project": "cgv-bot"
   },
   {
@@ -2269,15 +2275,9 @@
    "tool": "claude",
    "title": "Tenx 증권사 팔란티어 병합 후속",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-12T01:40",
-   "tool": "claude",
-   "title": "AI토큰봇 텔레그램 사용량 조회",
-   "project": "upbit-auto-bot"
   }
  ],
- "data_at": "2026-12-20T12:04",
+ "data_at": "2026-12-20T12:12",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
