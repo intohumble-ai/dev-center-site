@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-20",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -2278,5 +2278,7 @@
   }
  ],
  "data_at": "2026-12-20T20:42",
- "active_projects": []
+ "active_projects": [
+  "ai-academy"
+ ]
 }
