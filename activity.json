@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-20T12:49",
+     "ts": "2026-12-20T13:28",
      "tool": "claude",
      "title": "AI학원 작업 현황 확인"
     },
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-20",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-20T12:59",
+     "ts": "2026-12-20T13:27",
      "tool": "claude",
      "title": "cgv봇 멈춤 원인"
     },
@@ -2043,16 +2043,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-20T12:59",
-   "tool": "claude",
-   "title": "cgv봇 멈춤 원인",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-20T12:49",
+   "ts": "2026-12-20T13:28",
    "tool": "claude",
    "title": "AI학원 작업 현황 확인",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-20T13:27",
+   "tool": "claude",
+   "title": "cgv봇 멈춤 원인",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-20T12:22",
@@ -2277,8 +2277,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-20T12:59",
+ "data_at": "2026-12-20T13:28",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot"
  ]
 }
