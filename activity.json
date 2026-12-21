@@ -2269,14 +2269,8 @@
    "tool": "claude",
    "title": "AI학원 모바일·웹 UI/UX",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-12T01:43",
-   "tool": "claude",
-   "title": "Tenx 증권사 팔란티어 병합 후속",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-21T00:04",
+ "data_at": "2026-12-21T15:39",
  "active_projects": []
 }
