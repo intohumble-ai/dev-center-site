@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-22",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2026-12-22",
    "active_now": false,
-   "commits": 27,
+   "commits": 28,
    "timeline": [
+    {
+     "ts": "2026-12-22T01:00",
+     "tool": "git",
+     "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors"
+    },
     {
      "ts": "2026-12-22T00:27",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T01:14",
      "tool": "git",
      "title": "Link verified private daily reports and display per-position sizing and full sta"
-    },
-    {
-     "ts": "2026-12-15T01:11",
-     "tool": "git",
-     "title": "Publish a private, automatically refreshed operating view with independent signe"
     }
    ]
   },
@@ -2043,6 +2043,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-22T01:00",
+   "tool": "git",
+   "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-22T00:38",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
@@ -2275,16 +2281,8 @@
    "tool": "claude",
    "title": "claude remote-control",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-12T18:14",
-   "tool": "claude",
-   "title": "AI학원 모바일·웹 UI/UX",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-22T00:38",
- "active_projects": [
-  "ai-academy"
- ]
+ "data_at": "2026-12-22T01:00",
+ "active_projects": []
 }
