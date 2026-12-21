@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-21T19:44",
+     "ts": "2026-12-21T19:54",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
     },
@@ -2043,7 +2043,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-21T19:44",
+   "ts": "2026-12-21T19:54",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
    "project": "ai-academy"
@@ -2277,7 +2277,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-21T19:44",
+ "data_at": "2026-12-21T19:54",
  "active_projects": [
   "ai-academy"
  ]
