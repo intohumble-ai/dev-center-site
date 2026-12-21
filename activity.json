@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-21",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-21T17:35",
+     "ts": "2026-12-21T18:11",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
     },
@@ -2043,7 +2043,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-21T17:35",
+   "ts": "2026-12-21T18:11",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
    "project": "ai-academy"
@@ -2277,6 +2277,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-21T17:35",
- "active_projects": []
+ "data_at": "2026-12-21T18:11",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
