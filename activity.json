@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T00:21",
+     "ts": "2026-12-22T00:29",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
     },
@@ -147,10 +147,15 @@
    "sessions_claude": 3,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-15",
+   "last_day": "2026-12-22",
    "active_now": false,
-   "commits": 26,
+   "commits": 27,
    "timeline": [
+    {
+     "ts": "2026-12-22T00:27",
+     "tool": "git",
+     "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa"
+    },
     {
      "ts": "2026-12-15T14:24",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T01:11",
      "tool": "git",
      "title": "Publish a private, automatically refreshed operating view with independent signe"
-    },
-    {
-     "ts": "2026-12-12T01:43",
-     "tool": "claude",
-     "title": "Tenx 증권사 팔란티어 병합 후속"
     }
    ]
   },
@@ -2043,10 +2043,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T00:21",
+   "ts": "2026-12-22T00:29",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-22T00:27",
+   "tool": "git",
+   "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-21T19:56",
@@ -2277,7 +2283,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-22T00:21",
+ "data_at": "2026-12-22T00:29",
  "active_projects": [
   "ai-academy"
  ]
