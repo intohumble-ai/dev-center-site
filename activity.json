@@ -6,13 +6,18 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-22",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T12:59",
+     "ts": "2026-12-22T13:28",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
+    },
+    {
+     "ts": "2026-12-22T13:26",
+     "tool": "git",
+     "title": "revert(캡처): 화면 잠김 건너뛰기 되돌림 — 잠금은 원인이 아니었음(실제 원인: PC 카톡 로그아웃)"
     },
     {
      "ts": "2026-12-22T12:54",
@@ -63,11 +68,6 @@
      "ts": "2026-12-22T12:09",
      "tool": "git",
      "title": "feat(H형 진도표 12-22): 예전 양식 되살림 — 연간 표 단원 칸·신호 색·보완할 단원·고등 필수·응용·티어 칸·지금 단원 제안"
-    },
-    {
-     "ts": "2026-12-22T00:36",
-     "tool": "git",
-     "title": "fix(감사 P2·P3): 1통만 다시 쓰기·이름 숫자면 2통 숫자 다시 쓰기 생략 · 견본보다 담백 규칙 먼저"
     }
    ]
   },
@@ -2114,9 +2114,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T12:59",
+   "ts": "2026-12-22T13:28",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-22T13:26",
+   "tool": "git",
+   "title": "revert(캡처): 화면 잠김 건너뛰기 되돌림 — 잠금은 원인이 아니었음(실제 원인: PC 카톡 로그아웃)",
    "project": "ai-academy"
   },
   {
@@ -2234,12 +2240,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-21T19:48",
-   "tool": "git",
-   "title": "개인 생활 관련 작업",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-21T00:04",
    "tool": "claude",
    "title": "AI학원 작업 현황 확인",
@@ -2354,6 +2354,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-22T12:59",
- "active_projects": []
+ "data_at": "2026-12-22T13:28",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
