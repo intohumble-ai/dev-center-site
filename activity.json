@@ -1,8 +1,8 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 31,
-   "sessions_claude": 31,
+   "sessions": 30,
+   "sessions_claude": 30,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-22",
@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T23:12",
+     "ts": "2026-12-22T23:33",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T23:12",
+   "ts": "2026-12-22T23:33",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
@@ -2361,7 +2361,7 @@
    "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-22T23:12",
+ "data_at": "2026-12-22T23:33",
  "active_projects": [
   "ai-academy",
   "toss-stock-bot"
