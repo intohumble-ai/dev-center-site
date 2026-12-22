@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 30,
-   "sessions_claude": 30,
+   "sessions": 31,
+   "sessions_claude": 31,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-22",
    "active_now": true,
    "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-22T23:12",
+     "tool": "claude",
+     "title": "AI학원 기능·요소별 점수"
+    },
     {
      "ts": "2026-12-22T22:51",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-22T12:43",
      "tool": "git",
      "title": "숙제 마무리 자동화 감사 수리: 보내기 직전 관리표 재확인·지문 시험·텔레그램 실패 시 버튼 막기 외"
-    },
-    {
-     "ts": "2026-12-22T12:43",
-     "tool": "git",
-     "title": "docs(CLAUDE.md 원칙 3): 2026-12-22 원장 승인 확장 — 숙제 마무리 안내"
     }
    ]
   },
@@ -214,8 +214,8 @@
    ]
   },
   "toss-stock-bot": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-22",
@@ -223,12 +223,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-22T23:02",
-     "tool": "claude",
-     "title": "AI학원 기능·요소별 점수"
-    },
-    {
-     "ts": "2026-12-22T23:02",
+     "ts": "2026-12-22T23:11",
      "tool": "claude",
      "title": "ai학원",
      "count": 2
@@ -282,6 +277,11 @@
      "ts": "2026-09-24T16:01",
      "tool": "git",
      "title": "test(managed): STARTED 성적표 ERROR 표기 단언 보강"
+    },
+    {
+     "ts": "2026-09-24T16:01",
+     "tool": "git",
+     "title": "fix(managed): 4차 재감사 — 시작 후 중단된 사이클은 ERROR, 재기동 뒤 일시정지 해제 인식, 문구·늦은실행 보정"
     }
    ]
   },
@@ -540,7 +540,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-22",
-   "active_now": true,
+   "active_now": false,
    "commits": 7,
    "timeline": [
     {
@@ -2120,13 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T23:02",
+   "ts": "2026-12-22T23:12",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
-   "project": "toss-stock-bot"
+   "project": "ai-academy"
   },
   {
-   "ts": "2026-12-22T23:02",
+   "ts": "2026-12-22T23:11",
    "tool": "claude",
    "title": "ai학원",
    "count": 2,
@@ -2361,10 +2361,9 @@
    "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-22T23:02",
+ "data_at": "2026-12-22T23:12",
  "active_projects": [
   "ai-academy",
-  "butler-bot",
   "toss-stock-bot"
  ]
 }
