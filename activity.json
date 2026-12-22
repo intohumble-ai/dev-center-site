@@ -10,9 +10,24 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T13:40",
+     "ts": "2026-12-22T13:50",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
+    },
+    {
+     "ts": "2026-12-22T13:47",
+     "tool": "git",
+     "title": "fix(재감사 P3 12-22): 로그인 판정을 KT 클래스에 합침(학생마다 C# 컴파일 한 번 줄임, 실측 ready) · 감시 잠금 시험 ·"
+    },
+    {
+     "ts": "2026-12-22T13:40",
+     "tool": "git",
+     "title": "fix(감사 반영 12-22): 로그인 화면 판정 네 조건으로 좁힘(실측) · 감시 ping 을 카톡 잠금 안에서 · 연결 시험 3개 · 문서"
+    },
+    {
+     "ts": "2026-12-22T13:32",
+     "tool": "git",
+     "title": "feat(12-22): PC 카톡 로그아웃·꺼짐을 원장 텔레그램으로 바로 알림"
     },
     {
      "ts": "2026-12-22T13:26",
@@ -53,21 +68,6 @@
      "ts": "2026-12-22T12:43",
      "tool": "git",
      "title": "docs(CLAUDE.md 원칙 3): 2026-12-22 원장 승인 확장 — 숙제 마무리 안내"
-    },
-    {
-     "ts": "2026-12-22T12:43",
-     "tool": "git",
-     "title": "숙제 마무리 관리 자동화: 수업 끝 텔레그램 버튼 · 밤사이 단톡방 사진 확인(캡처+AI) · 자동 완료 · 학부모 안내"
-    },
-    {
-     "ts": "2026-12-22T12:19",
-     "tool": "git",
-     "title": "fix(감사 P2·P3): 진도표 제안 — 반 공통 메모 ★ 줄 빼기·🔒/★ 다음 단원 테스트 · 회색 칸 없으면 범례 회색 줄 빼기"
-    },
-    {
-     "ts": "2026-12-22T12:09",
-     "tool": "git",
-     "title": "feat(H형 진도표 12-22): 예전 양식 되살림 — 연간 표 단원 칸·신호 색·보완할 단원·고등 필수·응용·티어 칸·지금 단원 제안"
     }
    ]
   },
@@ -2114,9 +2114,27 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T13:40",
+   "ts": "2026-12-22T13:50",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-22T13:47",
+   "tool": "git",
+   "title": "fix(재감사 P3 12-22): 로그인 판정을 KT 클래스에 합침(학생마다 C# 컴파일 한 번 줄임, 실측 ready) · 감시 잠금 시험 ·",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-22T13:40",
+   "tool": "git",
+   "title": "fix(감사 반영 12-22): 로그인 화면 판정 네 조건으로 좁힘(실측) · 감시 ping 을 카톡 잠금 안에서 · 연결 시험 3개 · 문서",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-22T13:32",
+   "tool": "git",
+   "title": "feat(12-22): PC 카톡 로그아웃·꺼짐을 원장 텔레그램으로 바로 알림",
    "project": "ai-academy"
   },
   {
@@ -2210,12 +2228,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-22T00:28",
-   "tool": "git",
-   "title": "feat(2통): 숫자 거절 시 한 번 더 숫자 없이 · 담백한 말투 · 메모 내용 살리기 · 부정적인 일 쓰는 방식",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-22T00:27",
    "tool": "git",
    "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
@@ -2226,18 +2238,6 @@
    "tool": "git",
    "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-21T19:56",
-   "tool": "git",
-   "title": "fix(감사 P3): 채점까지 안내는 오답 수정 안내는 허용",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-21T19:54",
-   "tool": "git",
-   "title": "fix(감사 P1·P2): 칠판 판정 지시문에 매쓰플랫 미제출 표시 쓰지 않기 · 채점까지인데 미제출 문장 막기 · 숙제표 다른 값이면 완료 반",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-21T00:04",
@@ -2354,7 +2354,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-22T13:40",
+ "data_at": "2026-12-22T13:50",
  "active_projects": [
   "ai-academy"
  ]
