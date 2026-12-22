@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-23T00:44",
+     "ts": "2026-12-23T00:55",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-23",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-23T00:44",
+   "ts": "2026-12-23T00:55",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
@@ -2361,9 +2361,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-23T00:44",
+ "data_at": "2026-12-23T00:55",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot"
+  "ai-academy"
  ]
 }
