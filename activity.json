@@ -5,12 +5,12 @@
    "sessions_claude": 30,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-22",
+   "last_day": "2026-12-23",
    "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T23:53",
+     "ts": "2026-12-23T00:03",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -72,14 +72,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 8,
-   "sessions_claude": 8,
+   "sessions": 9,
+   "sessions_claude": 9,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-20",
-   "active_now": false,
+   "last_day": "2026-12-23",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-23T00:02",
+     "tool": "claude",
+     "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패"
+    },
     {
      "ts": "2026-12-20T16:13",
      "tool": "claude",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T18:20",
      "tool": "git",
      "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외"
-    },
-    {
-     "ts": "2026-12-10T18:05",
-     "tool": "git",
-     "title": "chore(hook): 워크트리 커밋 검사가 그 워크트리 코드를 테스트하도록 + 종료코드 판정"
     }
    ]
   },
@@ -2120,10 +2120,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T23:53",
+   "ts": "2026-12-23T00:03",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-23T00:02",
+   "tool": "claude",
+   "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-22T23:11",
@@ -2353,16 +2359,11 @@
    "tool": "git",
    "title": "Share validated timestamp and complete snapshot checks with the development bran",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-15T02:03",
-   "tool": "git",
-   "title": "Share validated timestamp and complete snapshot checks with the development bran",
-   "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-22T23:53",
+ "data_at": "2026-12-23T00:03",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot"
  ]
 }
