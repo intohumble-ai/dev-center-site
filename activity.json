@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-22",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T00:38",
+     "ts": "2026-12-22T11:32",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
     },
@@ -2114,6 +2114,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-22T11:32",
+   "tool": "claude",
+   "title": "매쓰플랫 maker 숙제 패키지 연동",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-22T02:07",
    "tool": "git",
    "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n",
@@ -2130,12 +2136,6 @@
    "tool": "git",
    "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-22T00:38",
-   "tool": "claude",
-   "title": "매쓰플랫 maker 숙제 패키지 연동",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-22T00:36",
@@ -2354,6 +2354,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-22T02:07",
- "active_projects": []
+ "data_at": "2026-12-22T11:32",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
