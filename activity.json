@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-22T14:45",
+     "ts": "2026-12-22T22:51",
      "tool": "claude",
      "title": "매쓰플랫 maker 숙제 패키지 연동"
     },
@@ -214,14 +214,24 @@
    ]
   },
   "toss-stock-bot": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-19",
-   "active_now": false,
+   "last_day": "2026-12-22",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-22T22:52",
+     "tool": "claude",
+     "title": "ai학원"
+    },
+    {
+     "ts": "2026-12-22T22:51",
+     "tool": "claude",
+     "title": ""
+    },
     {
      "ts": "2026-12-19T02:39",
      "tool": "claude",
@@ -271,16 +281,6 @@
      "ts": "2026-09-24T16:01",
      "tool": "git",
      "title": "test(managed): STARTED 성적표 ERROR 표기 단언 보강"
-    },
-    {
-     "ts": "2026-09-24T16:01",
-     "tool": "git",
-     "title": "fix(managed): 4차 재감사 — 시작 후 중단된 사이클은 ERROR, 재기동 뒤 일시정지 해제 인식, 문구·늦은실행 보정"
-    },
-    {
-     "ts": "2026-09-24T15:52",
-     "tool": "git",
-     "title": "test(managed): 시도한 날 휴식 판정 금지 이중방어 박제"
     }
    ]
   },
@@ -2114,7 +2114,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T14:45",
+   "ts": "2026-12-22T22:52",
+   "tool": "claude",
+   "title": "ai학원",
+   "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-22T22:51",
    "tool": "claude",
    "title": "매쓰플랫 maker 숙제 패키지 연동",
    "project": "ai-academy"
@@ -2346,16 +2352,11 @@
    "tool": "git",
    "title": "Isolate contradictory rejection test from the zero gross safeguard",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-15T02:01",
-   "tool": "git",
-   "title": "Fail closed on stale broker proof and ambiguous fills, exercise stop and show po",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-22T14:45",
+ "data_at": "2026-12-22T22:52",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "toss-stock-bot"
  ]
 }
