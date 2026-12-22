@@ -214,8 +214,8 @@
    ]
   },
   "toss-stock-bot": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-22",
@@ -223,14 +223,15 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-22T22:52",
+     "ts": "2026-12-22T23:02",
      "tool": "claude",
-     "title": "ai학원"
+     "title": "AI학원 기능·요소별 점수"
     },
     {
-     "ts": "2026-12-22T22:51",
+     "ts": "2026-12-22T23:02",
      "tool": "claude",
-     "title": ""
+     "title": "ai학원",
+     "count": 2
     },
     {
      "ts": "2026-12-19T02:39",
@@ -530,6 +531,57 @@
      "ts": "2026-04-10T13:11",
      "tool": "git",
      "title": "종합 패치: 역발상 전환 매수 전략 + 인프라 안정화 7건"
+    }
+   ]
+  },
+  "butler-bot": {
+   "sessions": 1,
+   "sessions_claude": 1,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-22",
+   "active_now": true,
+   "commits": 7,
+   "timeline": [
+    {
+     "ts": "2026-12-22T22:56",
+     "tool": "claude",
+     "title": "개인 생활 관련 작업"
+    },
+    {
+     "ts": "2026-11-10T21:25",
+     "tool": "git",
+     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-09-15T11:11",
+     "tool": "git",
+     "title": "fix(equity): equity_daily 의미 정정 — cum_pnl_usd/realized_pnl_usd 추가(ADD COLUMN, 이력"
+    },
+    {
+     "ts": "2026-08-01T23:42",
+     "tool": "git",
+     "title": "feat(wave2): 발송 영수증 래퍼(B4) — morning_brief 배선, 팔란티어 audit.db 동형 스키마"
+    },
+    {
+     "ts": "2026-07-28T19:49",
+     "tool": "git",
+     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
+    },
+    {
+     "ts": "2026-07-28T10:20",
+     "tool": "git",
+     "title": "test(guard): blank telegram tokens in conftest — suites must never see real toke"
+    },
+    {
+     "ts": "2026-07-21T20:34",
+     "tool": "git",
+     "title": "feat: telegram command layer (/지명·/지명해제·/지명목록, parse+handlers, poller gated OFF "
+    },
+    {
+     "ts": "2026-07-14T02:46",
+     "tool": "git",
+     "title": "feat: butler-bot Phase 1 (관찰 모드) — 위시리스트 타이밍 집사: 진단카드+진입상태머신(3분할)+가상집행·근거카드+보유관리"
     }
    ]
   },
@@ -847,52 +899,6 @@
      "ts": "2026-09-29T09:17",
      "tool": "git",
      "title": "w16/pairbook: re-audit P1 — calendar days with zero bars also wait then get jour"
-    }
-   ]
-  },
-  "butler-bot": {
-   "sessions": 0,
-   "sessions_claude": 0,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-11-10",
-   "active_now": false,
-   "commits": 7,
-   "timeline": [
-    {
-     "ts": "2026-11-10T21:25",
-     "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
-    },
-    {
-     "ts": "2026-09-15T11:11",
-     "tool": "git",
-     "title": "fix(equity): equity_daily 의미 정정 — cum_pnl_usd/realized_pnl_usd 추가(ADD COLUMN, 이력"
-    },
-    {
-     "ts": "2026-08-01T23:42",
-     "tool": "git",
-     "title": "feat(wave2): 발송 영수증 래퍼(B4) — morning_brief 배선, 팔란티어 audit.db 동형 스키마"
-    },
-    {
-     "ts": "2026-07-28T19:49",
-     "tool": "git",
-     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
-    },
-    {
-     "ts": "2026-07-28T10:20",
-     "tool": "git",
-     "title": "test(guard): blank telegram tokens in conftest — suites must never see real toke"
-    },
-    {
-     "ts": "2026-07-21T20:34",
-     "tool": "git",
-     "title": "feat: telegram command layer (/지명·/지명해제·/지명목록, parse+handlers, poller gated OFF "
-    },
-    {
-     "ts": "2026-07-14T02:46",
-     "tool": "git",
-     "title": "feat: butler-bot Phase 1 (관찰 모드) — 위시리스트 타이밍 집사: 진단카드+진입상태머신(3분할)+가상집행·근거카드+보유관리"
     }
    ]
   },
@@ -2114,10 +2120,23 @@
  },
  "feed": [
   {
-   "ts": "2026-12-22T22:52",
+   "ts": "2026-12-22T23:02",
+   "tool": "claude",
+   "title": "AI학원 기능·요소별 점수",
+   "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-22T23:02",
    "tool": "claude",
    "title": "ai학원",
+   "count": 2,
    "project": "toss-stock-bot"
+  },
+  {
+   "ts": "2026-12-22T22:56",
+   "tool": "claude",
+   "title": "개인 생활 관련 작업",
+   "project": "butler-bot"
   },
   {
    "ts": "2026-12-22T22:51",
@@ -2340,23 +2359,12 @@
    "tool": "git",
    "title": "Share validated timestamp and complete snapshot checks with the development bran",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-15T02:02",
-   "tool": "git",
-   "title": "Isolate contradictory rejection test from the zero gross safeguard",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-15T02:02",
-   "tool": "git",
-   "title": "Isolate contradictory rejection test from the zero gross safeguard",
-   "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-22T22:52",
+ "data_at": "2026-12-22T23:02",
  "active_projects": [
   "ai-academy",
+  "butler-bot",
   "toss-stock-bot"
  ]
 }
