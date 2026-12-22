@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-23T04:48",
+ "data_at": "2026-12-23T05:04",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -45,10 +45,10 @@
   },
   "cgv-bot": {
    "id": "cgv-bot",
-   "service": "failed",
+   "service": "active",
    "log_error": null,
    "last_commit": "2026-12-20",
-   "light": "red",
+   "light": "green",
    "db_tables": 0,
    "log_age": null
   },
