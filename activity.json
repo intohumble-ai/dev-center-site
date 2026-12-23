@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-24T00:57",
+     "ts": "2026-12-24T01:07",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -152,7 +152,7 @@
    "commits": 29,
    "timeline": [
     {
-     "ts": "2026-12-24T00:57",
+     "ts": "2026-12-24T01:06",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
     },
@@ -2120,13 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T00:57",
+   "ts": "2026-12-24T01:07",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-24T00:57",
+   "ts": "2026-12-24T01:06",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
@@ -2361,7 +2361,7 @@
    "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-24T00:57",
+ "data_at": "2026-12-24T01:07",
  "active_projects": [
   "ai-academy",
   "ai-securities"
