@@ -5,12 +5,12 @@
    "sessions_claude": 28,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-23",
+   "last_day": "2026-12-24",
    "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-23T23:47",
+     "ts": "2026-12-24T00:06",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -76,12 +76,12 @@
    "sessions_claude": 8,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-23",
-   "active_now": false,
+   "last_day": "2026-12-24",
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-23T17:19",
+     "ts": "2026-12-24T00:06",
      "tool": "claude",
      "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패"
     },
@@ -2120,7 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-23T23:47",
+   "ts": "2026-12-24T00:06",
+   "tool": "claude",
+   "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-24T00:06",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
@@ -2166,12 +2172,6 @@
    "tool": "git",
    "title": "fix(수업 메모): 아이별·수업 후 칸에 글이 있어도 [등원 안내 만들기]가 보이게 (12-23 원장)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-23T17:19",
-   "tool": "claude",
-   "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-23T17:16",
@@ -2361,8 +2361,9 @@
    "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-23T23:47",
+ "data_at": "2026-12-24T00:06",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "cgv-bot"
  ]
 }
