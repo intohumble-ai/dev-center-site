@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-24",
    "active_now": true,
-   "commits": 29,
+   "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-24T03:29",
+     "ts": "2026-12-24T03:40",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
+    },
+    {
+     "ts": "2026-12-24T03:38",
+     "tool": "git",
+     "title": "Harden P2 sell recovery, HQ admin guards and fleet-module pinning for the live r"
     },
     {
      "ts": "2026-12-22T02:07",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T01:50",
      "tool": "git",
      "title": "Reconcile shared cash, settlement dates and actual account trading costs in owne"
-    },
-    {
-     "ts": "2026-12-15T01:42",
-     "tool": "git",
-     "title": "Show engine readiness and guard one-at-a-time practice receiver maintenance"
     }
    ]
   },
@@ -2125,9 +2125,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T03:29",
+   "ts": "2026-12-24T03:40",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-24T03:38",
+   "tool": "git",
+   "title": "Harden P2 sell recovery, HQ admin guards and fleet-module pinning for the live r",
    "project": "ai-securities"
   },
   {
@@ -2358,15 +2364,9 @@
    "tool": "claude",
    "title": "전자칠판 TV에서 lesson-intake 링크 접속",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-15T14:10",
-   "tool": "git",
-   "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-24T03:29",
+ "data_at": "2026-12-24T03:40",
  "active_projects": [
   "ai-securities"
  ]
