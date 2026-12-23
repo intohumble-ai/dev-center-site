@@ -6,18 +6,18 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-24",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-24T02:47",
+     "tool": "claude",
+     "title": "AI학원 기능·요소별 점수"
+    },
     {
      "ts": "2026-12-24T02:13",
      "tool": "claude",
      "title": "Claude Code와 Codex CLI 링크 정리"
-    },
-    {
-     "ts": "2026-12-24T01:58",
-     "tool": "claude",
-     "title": "AI학원 기능·요소별 점수"
     },
     {
      "ts": "2026-12-24T01:40",
@@ -152,7 +152,7 @@
    "commits": 29,
    "timeline": [
     {
-     "ts": "2026-12-24T02:29",
+     "ts": "2026-12-24T02:46",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
     },
@@ -2125,7 +2125,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T02:29",
+   "ts": "2026-12-24T02:47",
+   "tool": "claude",
+   "title": "AI학원 기능·요소별 점수",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-24T02:46",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
@@ -2140,12 +2146,6 @@
    "ts": "2026-12-24T02:13",
    "tool": "claude",
    "title": "Claude Code와 Codex CLI 링크 정리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-24T01:58",
-   "tool": "claude",
-   "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
   },
   {
@@ -2366,8 +2366,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-24T02:29",
+ "data_at": "2026-12-24T02:47",
  "active_projects": [
+  "ai-academy",
   "ai-securities"
  ]
 }
