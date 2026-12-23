@@ -10,9 +10,34 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-23T17:58",
+     "ts": "2026-12-23T18:02",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
+    },
+    {
+     "ts": "2026-12-23T17:57",
+     "tool": "git",
+     "title": "fix(TV 목록 넘기기): 넘칠 게 없으면 끌기로 보지 않음(감사 반영)"
+    },
+    {
+     "ts": "2026-12-23T17:54",
+     "tool": "git",
+     "title": "feat(TV 대시보드): 목록 넘기기 — 큰 위·아래 단추·끌기·목록 밖 휠 (12-23 원장)"
+    },
+    {
+     "ts": "2026-12-23T17:34",
+     "tool": "git",
+     "title": "fix(수업 메모): 아이별·수업 후 칸에 글이 있어도 [등원 안내 만들기]가 보이게 (12-23 원장)"
+    },
+    {
+     "ts": "2026-12-23T17:16",
+     "tool": "git",
+     "title": "fix(카톡 보내기): 윈도우 연결이 잇따라 끊겨도 같은 요청을 최대 4번까지 깨움(한 번만 보냄) · 책상 최근 자료 이름 맞춤"
+    },
+    {
+     "ts": "2026-12-23T17:13",
+     "tool": "git",
+     "title": "fix(TV 숙제 칸): '그 밖 학습지' → 오늘의 찍먹·맛보기·필수 유형 점검 이름으로 (12-23 원장)"
     },
     {
      "ts": "2026-12-23T17:05",
@@ -43,31 +68,6 @@
      "ts": "2026-12-23T09:34",
      "tool": "git",
      "title": "merge(12-23): 새 디자인 1단계 + 글 학습 고리 1차 + 주간 요약 수리"
-    },
-    {
-     "ts": "2026-12-23T09:32",
-     "tool": "git",
-     "title": "feat(12-23): 새 디자인 1단계 — 공통 메뉴와 수업 메모"
-    },
-    {
-     "ts": "2026-12-23T09:20",
-     "tool": "git",
-     "title": "fix(12-23): 주간 요약이 갔는지 모르면 10분 뒤 한 번만 더 보냄"
-    },
-    {
-     "ts": "2026-12-23T09:19",
-     "tool": "git",
-     "title": "feat(12-23): 글 학습 고리 1차 — 늘 지키는 부탁, 수업일 2번 규칙 기준, 쓴 규칙 기록"
-    },
-    {
-     "ts": "2026-12-23T04:47",
-     "tool": "git",
-     "title": "fix(12-23): 자료 학습 초안 안내 — 받은 아이는 빼고, 초안을 결과 위로"
-    },
-    {
-     "ts": "2026-12-23T04:46",
-     "tool": "git",
-     "title": "feat(12-23): 자료 학습 1차 — 지난 수업 묶음 추천·[모두 만들기]·첫 채점 결과 보존 (감사 2회 PASS)"
     }
    ]
   },
@@ -2120,9 +2120,27 @@
  },
  "feed": [
   {
-   "ts": "2026-12-23T17:58",
+   "ts": "2026-12-23T18:02",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-23T17:57",
+   "tool": "git",
+   "title": "fix(TV 목록 넘기기): 넘칠 게 없으면 끌기로 보지 않음(감사 반영)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-23T17:54",
+   "tool": "git",
+   "title": "feat(TV 대시보드): 목록 넘기기 — 큰 위·아래 단추·끌기·목록 밖 휠 (12-23 원장)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-23T17:34",
+   "tool": "git",
+   "title": "fix(수업 메모): 아이별·수업 후 칸에 글이 있어도 [등원 안내 만들기]가 보이게 (12-23 원장)",
    "project": "ai-academy"
   },
   {
@@ -2130,6 +2148,18 @@
    "tool": "claude",
    "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-23T17:16",
+   "tool": "git",
+   "title": "fix(카톡 보내기): 윈도우 연결이 잇따라 끊겨도 같은 요청을 최대 4번까지 깨움(한 번만 보냄) · 책상 최근 자료 이름 맞춤",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-23T17:13",
+   "tool": "git",
+   "title": "fix(TV 숙제 칸): '그 밖 학습지' → 오늘의 찍먹·맛보기·필수 유형 점검 이름으로 (12-23 원장)",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-23T17:05",
@@ -2183,18 +2213,6 @@
    "ts": "2026-12-23T09:19",
    "tool": "git",
    "title": "feat(12-23): 글 학습 고리 1차 — 늘 지키는 부탁, 수업일 2번 규칙 기준, 쓴 규칙 기록",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-23T04:47",
-   "tool": "git",
-   "title": "fix(12-23): 자료 학습 초안 안내 — 받은 아이는 빼고, 초안을 결과 위로",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-23T04:46",
-   "tool": "git",
-   "title": "feat(12-23): 자료 학습 1차 — 지난 수업 묶음 추천·[모두 만들기]·첫 채점 결과 보존 (감사 2회 PASS)",
    "project": "ai-academy"
   },
   {
@@ -2341,27 +2359,9 @@
    "tool": "git",
    "title": "Share validated timestamp and complete snapshot checks with the development bran",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-15T02:02",
-   "tool": "git",
-   "title": "Isolate contradictory rejection test from the zero gross safeguard",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-15T02:02",
-   "tool": "git",
-   "title": "Isolate contradictory rejection test from the zero gross safeguard",
-   "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-15T02:01",
-   "tool": "git",
-   "title": "Fail closed on stale broker proof and ambiguous fills, exercise stop and show po",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-23T17:58",
+ "data_at": "2026-12-23T18:02",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
