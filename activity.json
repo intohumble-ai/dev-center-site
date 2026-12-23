@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-24T00:06",
+     "ts": "2026-12-24T00:16",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-24T00:06",
+     "ts": "2026-12-24T00:07",
      "tool": "claude",
      "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패"
     },
@@ -143,14 +143,19 @@
    ]
   },
   "ai-securities": {
-   "sessions": 3,
-   "sessions_claude": 3,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-22",
-   "active_now": false,
+   "last_day": "2026-12-24",
+   "active_now": true,
    "commits": 28,
    "timeline": [
+    {
+     "ts": "2026-12-24T00:16",
+     "tool": "claude",
+     "title": "tenx 증권사 및 관련 요소"
+    },
     {
      "ts": "2026-12-22T01:00",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T01:26",
      "tool": "git",
      "title": "Trace signed practice decisions through observed cycles, settlements and measure"
-    },
-    {
-     "ts": "2026-12-15T01:14",
-     "tool": "git",
-     "title": "Link verified private daily reports and display per-position sizing and full sta"
     }
    ]
   },
@@ -2120,16 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T00:06",
+   "ts": "2026-12-24T00:16",
    "tool": "claude",
-   "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
-   "project": "cgv-bot"
+   "title": "tenx 증권사 및 관련 요소",
+   "project": "ai-securities"
   },
   {
-   "ts": "2026-12-24T00:06",
+   "ts": "2026-12-24T00:16",
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-24T00:07",
+   "tool": "claude",
+   "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-23T18:48",
@@ -2353,17 +2359,12 @@
    "tool": "git",
    "title": "Share validated timestamp and complete snapshot checks with the development bran",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-15T02:03",
-   "tool": "git",
-   "title": "Share validated timestamp and complete snapshot checks with the development bran",
-   "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-24T00:06",
+ "data_at": "2026-12-24T00:16",
  "active_projects": [
   "ai-academy",
+  "ai-securities",
   "cgv-bot"
  ]
 }
