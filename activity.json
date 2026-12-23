@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-24T00:33",
+     "ts": "2026-12-24T00:44",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -148,13 +148,18 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-24",
-   "active_now": false,
-   "commits": 28,
+   "active_now": true,
+   "commits": 29,
    "timeline": [
     {
-     "ts": "2026-12-24T00:18",
+     "ts": "2026-12-24T00:46",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
+    },
+    {
+     "ts": "2026-12-22T02:07",
+     "tool": "git",
+     "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n"
     },
     {
      "ts": "2026-12-22T01:00",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T01:42",
      "tool": "git",
      "title": "Show engine readiness and guard one-at-a-time practice receiver maintenance"
-    },
-    {
-     "ts": "2026-12-15T01:26",
-     "tool": "git",
-     "title": "Trace signed practice decisions through observed cycles, settlements and measure"
     }
    ]
   },
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T00:33",
-   "tool": "claude",
-   "title": "AI학원 기능·요소별 점수",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-24T00:18",
+   "ts": "2026-12-24T00:46",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-24T00:44",
+   "tool": "claude",
+   "title": "AI학원 기능·요소별 점수",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-24T00:07",
@@ -2244,6 +2244,12 @@
    "ts": "2026-12-22T02:07",
    "tool": "git",
    "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-22T02:07",
+   "tool": "git",
+   "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n",
    "project": "tenx-paper-222"
   },
   {
@@ -2353,16 +2359,11 @@
    "tool": "git",
    "title": "Trace historical wallet movements and compare USD trading costs with unique loca",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-15T02:03",
-   "tool": "git",
-   "title": "Share validated timestamp and complete snapshot checks with the development bran",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-24T00:33",
+ "data_at": "2026-12-24T00:46",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
