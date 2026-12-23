@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-24T02:05",
+     "ts": "2026-12-24T02:13",
      "tool": "claude",
      "title": "Claude Code와 Codex CLI 링크 정리"
     },
@@ -152,7 +152,7 @@
    "commits": 29,
    "timeline": [
     {
-     "ts": "2026-12-24T02:01",
+     "ts": "2026-12-24T02:16",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
     },
@@ -346,10 +346,15 @@
    "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-15",
+   "last_day": "2026-12-24",
    "active_now": false,
-   "commits": 10,
+   "commits": 12,
    "timeline": [
+    {
+     "ts": "2026-12-24T02:16",
+     "tool": "git",
+     "title": "Merge audited HQ promotion and settlement hardening into the live observer line"
+    },
     {
      "ts": "2026-12-15T01:16",
      "tool": "git",
@@ -359,6 +364,11 @@
      "ts": "2026-12-15T01:04",
      "tool": "git",
      "title": "Observe signed practice directives only on completed engine observations"
+    },
+    {
+     "ts": "2026-12-10T23:50",
+     "tool": "git",
+     "title": "Trust only root-owned promotions and settle HQ moves at book rates"
     },
     {
      "ts": "2026-12-09T01:22",
@@ -399,11 +409,6 @@
      "ts": "2026-09-15T21:19",
      "tool": "git",
      "title": "wave E: FREEZE.json evidence-window freeze + readiness ladder V2 (pilot flag, da"
-    },
-    {
-     "ts": "2026-09-15T18:32",
-     "tool": "git",
-     "title": "chore: fleet-data 컨트롤 플레인 최초 버전관리 — CONTRACT v1.2(§1.4 ext·§1.5 attestation·§1.6"
     }
    ]
   },
@@ -2120,16 +2125,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T02:05",
-   "tool": "claude",
-   "title": "Claude Code와 Codex CLI 링크 정리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-24T02:01",
+   "ts": "2026-12-24T02:16",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-24T02:16",
+   "tool": "git",
+   "title": "Merge audited HQ promotion and settlement hardening into the live observer line",
+   "project": "fleet-data"
+  },
+  {
+   "ts": "2026-12-24T02:13",
+   "tool": "claude",
+   "title": "Claude Code와 Codex CLI 링크 정리",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-24T01:58",
@@ -2353,15 +2364,9 @@
    "tool": "git",
    "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-15T14:10",
-   "tool": "git",
-   "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe",
-   "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-24T02:05",
+ "data_at": "2026-12-24T02:16",
  "active_projects": [
   "ai-academy",
   "ai-securities"
