@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 28,
-   "sessions_claude": 28,
+   "sessions": 29,
+   "sessions_claude": 29,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-24",
    "active_now": true,
    "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-24T02:05",
+     "tool": "claude",
+     "title": "Claude Code와 Codex CLI 링크 정리"
+    },
     {
      "ts": "2026-12-24T01:58",
      "tool": "claude",
@@ -63,82 +68,6 @@
      "ts": "2026-12-23T19:30",
      "tool": "git",
      "title": "style(수업 메모): 굴리는 칸도 오른쪽 테두리가 보이게"
-    },
-    {
-     "ts": "2026-12-23T19:29",
-     "tool": "git",
-     "title": "fix(수업 메모): 접힌 줄에 숙제 확인 오류·상담·조기등원 표시, [전체 보기]는 실제로 넘칠 때만, 🔒 칸도 같은 높이, 펼친 안쪽도 15"
-    }
-   ]
-  },
-  "ai-securities": {
-   "sessions": 5,
-   "sessions_claude": 5,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-12-24",
-   "active_now": true,
-   "commits": 29,
-   "timeline": [
-    {
-     "ts": "2026-12-24T01:58",
-     "tool": "claude",
-     "title": "tenx 증권사 및 관련 요소"
-    },
-    {
-     "ts": "2026-12-24T01:58",
-     "tool": "claude",
-     "title": "Claude Code와 Codex CLI 링크 정리"
-    },
-    {
-     "ts": "2026-12-22T02:07",
-     "tool": "git",
-     "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n"
-    },
-    {
-     "ts": "2026-12-22T01:00",
-     "tool": "git",
-     "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors"
-    },
-    {
-     "ts": "2026-12-22T00:27",
-     "tool": "git",
-     "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa"
-    },
-    {
-     "ts": "2026-12-15T14:24",
-     "tool": "git",
-     "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H"
-    },
-    {
-     "ts": "2026-12-15T14:10",
-     "tool": "git",
-     "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe"
-    },
-    {
-     "ts": "2026-12-15T02:16",
-     "tool": "git",
-     "title": "Trace historical wallet movements and compare USD trading costs with unique loca"
-    },
-    {
-     "ts": "2026-12-15T02:03",
-     "tool": "git",
-     "title": "Share validated timestamp and complete snapshot checks with the development bran"
-    },
-    {
-     "ts": "2026-12-15T02:02",
-     "tool": "git",
-     "title": "Isolate contradictory rejection test from the zero gross safeguard"
-    },
-    {
-     "ts": "2026-12-15T02:01",
-     "tool": "git",
-     "title": "Fail closed on stale broker proof and ambiguous fills, exercise stop and show po"
-    },
-    {
-     "ts": "2026-12-15T01:50",
-     "tool": "git",
-     "title": "Reconcile shared cash, settlement dates and actual account trading costs in owne"
     }
    ]
   },
@@ -210,6 +139,77 @@
      "ts": "2026-12-10T18:20",
      "tool": "git",
      "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외"
+    }
+   ]
+  },
+  "ai-securities": {
+   "sessions": 4,
+   "sessions_claude": 4,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-24",
+   "active_now": true,
+   "commits": 29,
+   "timeline": [
+    {
+     "ts": "2026-12-24T02:01",
+     "tool": "claude",
+     "title": "tenx 증권사 및 관련 요소"
+    },
+    {
+     "ts": "2026-12-22T02:07",
+     "tool": "git",
+     "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n"
+    },
+    {
+     "ts": "2026-12-22T01:00",
+     "tool": "git",
+     "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors"
+    },
+    {
+     "ts": "2026-12-22T00:27",
+     "tool": "git",
+     "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa"
+    },
+    {
+     "ts": "2026-12-15T14:24",
+     "tool": "git",
+     "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H"
+    },
+    {
+     "ts": "2026-12-15T14:10",
+     "tool": "git",
+     "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe"
+    },
+    {
+     "ts": "2026-12-15T02:16",
+     "tool": "git",
+     "title": "Trace historical wallet movements and compare USD trading costs with unique loca"
+    },
+    {
+     "ts": "2026-12-15T02:03",
+     "tool": "git",
+     "title": "Share validated timestamp and complete snapshot checks with the development bran"
+    },
+    {
+     "ts": "2026-12-15T02:02",
+     "tool": "git",
+     "title": "Isolate contradictory rejection test from the zero gross safeguard"
+    },
+    {
+     "ts": "2026-12-15T02:01",
+     "tool": "git",
+     "title": "Fail closed on stale broker proof and ambiguous fills, exercise stop and show po"
+    },
+    {
+     "ts": "2026-12-15T01:50",
+     "tool": "git",
+     "title": "Reconcile shared cash, settlement dates and actual account trading costs in owne"
+    },
+    {
+     "ts": "2026-12-15T01:42",
+     "tool": "git",
+     "title": "Show engine readiness and guard one-at-a-time practice receiver maintenance"
     }
    ]
   },
@@ -2120,7 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T01:58",
+   "ts": "2026-12-24T02:05",
+   "tool": "claude",
+   "title": "Claude Code와 Codex CLI 링크 정리",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-24T02:01",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
@@ -2130,12 +2136,6 @@
    "tool": "claude",
    "title": "AI학원 기능·요소별 점수",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-24T01:58",
-   "tool": "claude",
-   "title": "Claude Code와 Codex CLI 링크 정리",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-24T01:40",
@@ -2361,7 +2361,7 @@
    "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-24T01:58",
+ "data_at": "2026-12-24T02:05",
  "active_projects": [
   "ai-academy",
   "ai-securities"
