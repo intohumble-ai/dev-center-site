@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-24",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-24",
    "active_now": true,
-   "commits": 30,
+   "commits": 31,
    "timeline": [
     {
-     "ts": "2026-12-24T06:00",
+     "ts": "2026-12-24T06:24",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
+    },
+    {
+     "ts": "2026-12-24T06:24",
+     "tool": "git",
+     "title": "Prepare the first small managed-pool sell: CEO switch card, one-time G6 exceptio"
     },
     {
      "ts": "2026-12-24T03:38",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T02:01",
      "tool": "git",
      "title": "Fail closed on stale broker proof and ambiguous fills, exercise stop and show po"
-    },
-    {
-     "ts": "2026-12-15T01:50",
-     "tool": "git",
-     "title": "Reconcile shared cash, settlement dates and actual account trading costs in owne"
     }
    ]
   },
@@ -2125,9 +2125,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T06:00",
+   "ts": "2026-12-24T06:24",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-24T06:24",
+   "tool": "git",
+   "title": "Prepare the first small managed-pool sell: CEO switch card, one-time G6 exceptio",
    "project": "ai-securities"
   },
   {
@@ -2358,17 +2364,10 @@
    "tool": "git",
    "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-15T14:12",
-   "tool": "claude",
-   "title": "전자칠판 TV에서 lesson-intake 링크 접속",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-24T06:00",
+ "data_at": "2026-12-24T06:24",
  "active_projects": [
-  "ai-academy",
   "ai-securities"
  ]
 }
