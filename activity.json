@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-23T17:18",
+     "ts": "2026-12-23T17:35",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-23",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-23T17:35",
+   "tool": "claude",
+   "title": "AI학원 기능·요소별 점수",
+   "project": "ai-academy"
+  },
+  {
    "ts": "2026-12-23T17:19",
    "tool": "claude",
    "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-23T17:18",
-   "tool": "claude",
-   "title": "AI학원 기능·요소별 점수",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-23T17:05",
@@ -2361,9 +2361,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-23T17:19",
+ "data_at": "2026-12-23T17:35",
  "active_projects": [
-  "ai-academy",
-  "cgv-bot"
+  "ai-academy"
  ]
 }
