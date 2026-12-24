@@ -5,12 +5,12 @@
    "sessions_claude": 29,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-24",
+   "last_day": "2026-12-25",
    "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-24T02:47",
+     "ts": "2026-12-25T00:14",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
     },
@@ -147,12 +147,12 @@
    "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-24",
-   "active_now": false,
+   "last_day": "2026-12-25",
+   "active_now": true,
    "commits": 33,
    "timeline": [
     {
-     "ts": "2026-12-24T09:20",
+     "ts": "2026-12-25T00:16",
      "tool": "claude",
      "title": "tenx 증권사 및 관련 요소"
     },
@@ -2125,10 +2125,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-24T09:20",
+   "ts": "2026-12-25T00:16",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-25T00:14",
+   "tool": "claude",
+   "title": "AI학원 기능·요소별 점수",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-24T06:30",
@@ -2153,12 +2159,6 @@
    "tool": "git",
    "title": "Harden P2 sell recovery, HQ admin guards and fleet-module pinning for the live r",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-24T02:47",
-   "tool": "claude",
-   "title": "AI학원 기능·요소별 점수",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-24T02:16",
@@ -2366,8 +2366,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-24T09:20",
+ "data_at": "2026-12-25T00:16",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
