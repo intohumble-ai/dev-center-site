@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 28,
-   "sessions_claude": 28,
+   "sessions": 29,
+   "sessions_claude": 29,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-25",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-25T21:15",
+     "tool": "claude",
+     "title": "CGV 봇 듄 취소 금지 설정"
+    },
     {
      "ts": "2026-12-25T00:14",
      "tool": "claude",
@@ -63,28 +68,18 @@
      "ts": "2026-12-23T19:36",
      "tool": "git",
      "title": "fix(수업 메모): 🔒 를 넣거나 지워도 커서가 그 자리에 남아 이어 쓸 수 있게"
-    },
-    {
-     "ts": "2026-12-23T19:30",
-     "tool": "git",
-     "title": "style(수업 메모): 굴리는 칸도 오른쪽 테두리가 보이게"
     }
    ]
   },
   "cgv-bot": {
-   "sessions": 9,
-   "sessions_claude": 9,
+   "sessions": 8,
+   "sessions_claude": 8,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-25",
-   "active_now": true,
+   "last_day": "2026-12-24",
+   "active_now": false,
    "commits": 15,
    "timeline": [
-    {
-     "ts": "2026-12-25T12:58",
-     "tool": "claude",
-     "title": "CGV 봇 듄 취소 금지 설정"
-    },
     {
      "ts": "2026-12-24T00:07",
      "tool": "claude",
@@ -139,6 +134,11 @@
      "ts": "2026-12-10T18:35",
      "tool": "git",
      "title": "개인 생활 관련 작업"
+    },
+    {
+     "ts": "2026-12-10T18:20",
+     "tool": "git",
+     "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외"
     }
    ]
   },
@@ -2125,10 +2125,10 @@
  },
  "feed": [
   {
-   "ts": "2026-12-25T12:58",
+   "ts": "2026-12-25T21:15",
    "tool": "claude",
    "title": "CGV 봇 듄 취소 금지 설정",
-   "project": "cgv-bot"
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-25T00:16",
@@ -2366,8 +2366,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-25T12:58",
+ "data_at": "2026-12-25T21:15",
  "active_projects": [
-  "cgv-bot"
+  "ai-academy"
  ]
 }
