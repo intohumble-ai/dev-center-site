@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-25T21:15",
+     "ts": "2026-12-25T21:18",
      "tool": "claude",
      "title": "CGV 봇 듄 취소 금지 설정"
     },
@@ -2125,7 +2125,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-25T21:15",
+   "ts": "2026-12-25T21:18",
    "tool": "claude",
    "title": "CGV 봇 듄 취소 금지 설정",
    "project": "ai-academy"
@@ -2366,7 +2366,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-25T21:15",
+ "data_at": "2026-12-25T21:18",
  "active_projects": [
   "ai-academy"
  ]
