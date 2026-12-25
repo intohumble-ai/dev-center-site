@@ -72,14 +72,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 8,
-   "sessions_claude": 8,
+   "sessions": 9,
+   "sessions_claude": 9,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-24",
-   "active_now": false,
+   "last_day": "2026-12-25",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-25T12:58",
+     "tool": "claude",
+     "title": "CGV 봇 듄 취소 금지 설정"
+    },
     {
      "ts": "2026-12-24T00:07",
      "tool": "claude",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T18:35",
      "tool": "git",
      "title": "개인 생활 관련 작업"
-    },
-    {
-     "ts": "2026-12-10T18:20",
-     "tool": "git",
-     "title": "fix(cgv): 하루 발권 한도 셈에서 취소·환불 확정 표 제외"
     }
    ]
   },
@@ -2125,6 +2125,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-25T12:58",
+   "tool": "claude",
+   "title": "CGV 봇 듄 취소 금지 설정",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-25T00:16",
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
@@ -2358,14 +2364,10 @@
    "tool": "claude",
    "title": "AI학원 프로그램 시험 분석 보고서",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-16T15:05",
-   "tool": "claude",
-   "title": "오늘 시험 분석 보고서 (고척중·금옥중·천왕중)",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-25T00:16",
- "active_projects": []
+ "data_at": "2026-12-25T12:58",
+ "active_projects": [
+  "cgv-bot"
+ ]
 }
