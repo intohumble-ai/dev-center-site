@@ -214,14 +214,19 @@
    ]
   },
   "toss-stock-bot": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-22",
-   "active_now": false,
+   "last_day": "2026-12-27",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-27T18:20",
+     "tool": "claude",
+     "title": "코엑스 돌비관 CGV봇 예매"
+    },
     {
      "ts": "2026-12-22T23:11",
      "tool": "claude",
@@ -277,11 +282,6 @@
      "ts": "2026-09-24T16:01",
      "tool": "git",
      "title": "test(managed): STARTED 성적표 ERROR 표기 단언 보강"
-    },
-    {
-     "ts": "2026-09-24T16:01",
-     "tool": "git",
-     "title": "fix(managed): 4차 재감사 — 시작 후 중단된 사이클은 ERROR, 재기동 뒤 일시정지 해제 인식, 문구·늦은실행 보정"
     }
    ]
   },
@@ -2125,6 +2125,12 @@
  },
  "feed": [
   {
+   "ts": "2026-12-27T18:20",
+   "tool": "claude",
+   "title": "코엑스 돌비관 CGV봇 예매",
+   "project": "toss-stock-bot"
+  },
+  {
    "ts": "2026-12-25T21:18",
    "tool": "claude",
    "title": "CGV 봇 듄 취소 금지 설정",
@@ -2358,14 +2364,10 @@
    "tool": "claude",
    "title": "AI학원 TV 대시보드 화면 구성",
    "project": "toss-stock-bot"
-  },
-  {
-   "ts": "2026-12-17T13:45",
-   "tool": "claude",
-   "title": "AI학원 프로그램 시험 분석 보고서",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-27T04:45",
- "active_projects": []
+ "data_at": "2026-12-27T18:20",
+ "active_projects": [
+  "toss-stock-bot"
+ ]
 }
