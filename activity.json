@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T03:13",
+     "ts": "2026-12-28T03:19",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 38,
    "timeline": [
     {
-     "ts": "2026-12-28T02:19",
+     "ts": "2026-12-28T03:19",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,7 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T03:13",
+   "ts": "2026-12-28T03:19",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T03:19",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2136,12 +2142,6 @@
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-28T02:19",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-28T01:49",
@@ -2361,8 +2361,10 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-28T03:13",
+ "data_at": "2026-12-28T03:19",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
  ]
 }
