@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T00:21",
+     "ts": "2026-12-28T00:30",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T00:21",
+   "ts": "2026-12-28T00:30",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
@@ -2361,7 +2361,7 @@
    "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-28T00:21",
+ "data_at": "2026-12-28T00:30",
  "active_projects": [
   "ai-academy",
   "ai-securities",
