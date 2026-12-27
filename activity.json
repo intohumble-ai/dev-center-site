@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-27",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T20:12",
+     "ts": "2026-12-27T20:34",
      "tool": "claude",
      "title": "CGV봇 예매 한도 제한 여부"
     },
@@ -152,7 +152,7 @@
    "commits": 33,
    "timeline": [
     {
-     "ts": "2026-12-27T20:02",
+     "ts": "2026-12-27T20:35",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -164,12 +164,12 @@
     {
      "ts": "2026-12-24T06:30",
      "tool": "git",
-     "title": "Give meetings ledger-confirmed order facts, separate CEO and VP decisions, and a"
+     "title": "Merge ledger facts and decision attribution into the live candidate"
     },
     {
      "ts": "2026-12-24T06:30",
      "tool": "git",
-     "title": "Merge ledger facts and decision attribution into the live candidate"
+     "title": "Give meetings ledger-confirmed order facts, separate CEO and VP decisions, and a"
     },
     {
      "ts": "2026-12-24T06:24",
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-27T20:12",
-   "tool": "claude",
-   "title": "CGV봇 예매 한도 제한 여부",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-27T20:02",
+   "ts": "2026-12-27T20:35",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-27T20:34",
+   "tool": "claude",
+   "title": "CGV봇 예매 한도 제한 여부",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-27T20:02",
@@ -2188,13 +2188,13 @@
   {
    "ts": "2026-12-24T06:30",
    "tool": "git",
-   "title": "Give meetings ledger-confirmed order facts, separate CEO and VP decisions, and a",
+   "title": "Merge ledger facts and decision attribution into the live candidate",
    "project": "ai-securities"
   },
   {
    "ts": "2026-12-24T06:30",
    "tool": "git",
-   "title": "Merge ledger facts and decision attribution into the live candidate",
+   "title": "Give meetings ledger-confirmed order facts, separate CEO and VP decisions, and a",
    "project": "ai-securities"
   },
   {
@@ -2361,9 +2361,8 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-27T20:12",
+ "data_at": "2026-12-27T20:35",
  "active_projects": [
-  "ai-academy",
   "ai-securities",
   "cgv-bot"
  ]
