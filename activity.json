@@ -1,8 +1,8 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 27,
-   "sessions_claude": 27,
+   "sessions": 26,
+   "sessions_claude": 26,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-25",
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-27",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T18:47",
+     "ts": "2026-12-27T19:14",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-27T18:47",
+   "ts": "2026-12-27T19:14",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
@@ -2361,6 +2361,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-27T18:47",
- "active_projects": []
+ "data_at": "2026-12-27T19:14",
+ "active_projects": [
+  "cgv-bot"
+ ]
 }
