@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T02:23",
+     "ts": "2026-12-28T02:32",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T02:23",
+   "ts": "2026-12-28T02:32",
    "tool": "claude",
-   "title": "코엑스 돌비관 CGV봇 예매",
-   "project": "cgv-bot"
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-28T02:23",
    "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
+   "title": "코엑스 돌비관 CGV봇 예매",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-28T02:19",
@@ -2361,7 +2361,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-28T02:23",
+ "data_at": "2026-12-28T02:32",
  "active_projects": [
   "ai-academy",
   "ai-securities",
