@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T01:42",
+     "ts": "2026-12-28T01:52",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T01:35",
+     "ts": "2026-12-28T01:44",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-28",
    "active_now": true,
-   "commits": 36,
+   "commits": 38,
    "timeline": [
     {
-     "ts": "2026-12-28T01:40",
+     "ts": "2026-12-28T01:49",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-28T01:49",
+     "tool": "git",
+     "title": "docs: 긴급 정지 60초 운영 확인 기록"
+    },
+    {
+     "ts": "2026-12-28T01:45",
+     "tool": "git",
+     "title": "docs: 첫 실매도 준비 기록(H3·H4 시험·전체 시험·감사 요약)"
     },
     {
      "ts": "2026-12-28T01:36",
@@ -200,16 +210,6 @@
      "ts": "2026-12-22T02:07",
      "tool": "git",
      "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n"
-    },
-    {
-     "ts": "2026-12-22T01:00",
-     "tool": "git",
-     "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors"
-    },
-    {
-     "ts": "2026-12-22T00:27",
-     "tool": "git",
-     "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa"
     }
    ]
   },
@@ -2120,28 +2120,40 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T01:42",
+   "ts": "2026-12-28T01:52",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-28T01:40",
+   "ts": "2026-12-28T01:49",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T01:49",
+   "tool": "git",
+   "title": "docs: 긴급 정지 60초 운영 확인 기록",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T01:45",
+   "tool": "git",
+   "title": "docs: 첫 실매도 준비 기록(H3·H4 시험·전체 시험·감사 요약)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T01:44",
+   "tool": "claude",
+   "title": "코엑스 돌비관 CGV봇 예매",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-28T01:36",
    "tool": "git",
    "title": "feat(pool): 대표가 고른 첫 실매도 1주 + 주문 유닛 네트워크 분리",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-28T01:35",
-   "tool": "claude",
-   "title": "코엑스 돌비관 CGV봇 예매",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-27T23:52",
@@ -2347,21 +2359,9 @@
    "tool": "git",
    "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-22T01:00",
-   "tool": "git",
-   "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors",
-   "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-22T00:27",
-   "tool": "git",
-   "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-28T01:42",
+ "data_at": "2026-12-28T01:52",
  "active_projects": [
   "ai-academy",
   "ai-securities",
