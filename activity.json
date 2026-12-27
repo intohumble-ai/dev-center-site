@@ -1,14 +1,19 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 26,
-   "sessions_claude": 26,
+   "sessions": 27,
+   "sessions_claude": 27,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-25",
-   "active_now": false,
+   "last_day": "2026-12-27",
+   "active_now": true,
    "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-27T19:25",
+     "tool": "claude",
+     "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
+    },
     {
      "ts": "2026-12-25T21:18",
      "tool": "claude",
@@ -63,11 +68,6 @@
      "ts": "2026-12-23T19:43",
      "tool": "git",
      "title": "fix(수업 메모): 🔒 를 넣거나 지워도 글칸을 새로 만들지 않음 — 커서·한글 조합·되돌리기·보던 자리 유지"
-    },
-    {
-     "ts": "2026-12-23T19:36",
-     "tool": "git",
-     "title": "fix(수업 메모): 🔒 를 넣거나 지워도 커서가 그 자리에 남아 이어 쓸 수 있게"
     }
    ]
   },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T19:14",
+     "ts": "2026-12-27T19:25",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -143,14 +143,19 @@
    ]
   },
   "ai-securities": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-25",
-   "active_now": false,
+   "last_day": "2026-12-27",
+   "active_now": true,
    "commits": 33,
    "timeline": [
+    {
+     "ts": "2026-12-27T19:23",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
+    },
     {
      "ts": "2026-12-25T00:16",
      "tool": "claude",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T02:16",
      "tool": "git",
      "title": "Trace historical wallet movements and compare USD trading costs with unique loca"
-    },
-    {
-     "ts": "2026-12-15T02:03",
-     "tool": "git",
-     "title": "Share validated timestamp and complete snapshot checks with the development bran"
     }
    ]
   },
@@ -2120,10 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-27T19:14",
+   "ts": "2026-12-27T19:25",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-27T19:25",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-27T19:23",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-27T18:47",
@@ -2347,22 +2359,12 @@
    "tool": "claude",
    "title": "cgv봇 멈춤 원인",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-20T12:08",
-   "tool": "git",
-   "title": "fix(cgv): CGV 월간 예매 한도(월 100매) 팝업을 결제경로 고장으로 오분류하던 문제 — 다음 달 1일까지 보류 후 자동 재개",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-20T02:18",
-   "tool": "claude",
-   "title": "AI학원 학부모 피드백 메시지 점검",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-27T19:14",
+ "data_at": "2026-12-27T19:25",
  "active_projects": [
+  "ai-academy",
+  "ai-securities",
   "cgv-bot"
  ]
 }
