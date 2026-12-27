@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-27",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -76,12 +76,12 @@
    "sessions_claude": 10,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-27",
+   "last_day": "2026-12-28",
    "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T23:51",
+     "ts": "2026-12-28T00:00",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-27",
    "active_now": true,
-   "commits": 34,
+   "commits": 35,
    "timeline": [
     {
-     "ts": "2026-12-27T23:51",
+     "ts": "2026-12-27T23:58",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-27T23:52",
+     "tool": "git",
+     "title": "Make the managed-pool live gates reachable for one first sell"
     },
     {
      "ts": "2026-12-27T23:06",
@@ -205,11 +210,6 @@
      "ts": "2026-12-15T14:24",
      "tool": "git",
      "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H"
-    },
-    {
-     "ts": "2026-12-15T14:10",
-     "tool": "git",
-     "title": "Run an independent liquidity strategy paper desk with confirmed prices and NY Fe"
     }
    ]
   },
@@ -2120,16 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-27T23:51",
+   "ts": "2026-12-28T00:00",
+   "tool": "claude",
+   "title": "코엑스 돌비관 CGV봇 예매",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-27T23:58",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-27T23:51",
-   "tool": "claude",
-   "title": "코엑스 돌비관 CGV봇 예매",
-   "project": "cgv-bot"
+   "ts": "2026-12-27T23:52",
+   "tool": "git",
+   "title": "Make the managed-pool live gates reachable for one first sell",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-27T23:46",
@@ -2353,17 +2359,10 @@
    "tool": "git",
    "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-21T00:04",
-   "tool": "claude",
-   "title": "AI학원 작업 현황 확인",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-27T23:51",
+ "data_at": "2026-12-28T00:00",
  "active_projects": [
-  "ai-academy",
   "ai-securities",
   "cgv-bot"
  ]
