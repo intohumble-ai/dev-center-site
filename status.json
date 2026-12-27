@@ -1,9 +1,9 @@
 {
- "data_at": "2026-12-28T03:03",
+ "data_at": "2026-12-28T03:13",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
-   "last_commit": "2026-12-27",
+   "last_commit": "2026-12-28",
    "light": "gray"
   },
   "ai-securities": {
@@ -231,9 +231,9 @@
   },
   "ops-scripts": {
    "id": "ops-scripts",
-   "service": "active",
+   "service": "inactive",
    "last_commit": null,
-   "light": "green"
+   "light": "gray"
   },
   "palantir-center": {
    "id": "palantir-center",
