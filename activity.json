@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T01:31",
+     "ts": "2026-12-28T01:42",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T01:32",
+     "ts": "2026-12-28T01:35",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-28",
    "active_now": true,
-   "commits": 35,
+   "commits": 36,
    "timeline": [
     {
-     "ts": "2026-12-28T01:32",
+     "ts": "2026-12-28T01:40",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-28T01:36",
+     "tool": "git",
+     "title": "feat(pool): 대표가 고른 첫 실매도 1주 + 주문 유닛 네트워크 분리"
     },
     {
      "ts": "2026-12-27T23:52",
@@ -205,11 +210,6 @@
      "ts": "2026-12-22T00:27",
      "tool": "git",
      "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa"
-    },
-    {
-     "ts": "2026-12-15T14:24",
-     "tool": "git",
-     "title": "Add a paper recovery basket with credit stress, fundamental screens and capped H"
     }
    ]
   },
@@ -2120,22 +2120,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T01:32",
+   "ts": "2026-12-28T01:42",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T01:40",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-28T01:32",
+   "ts": "2026-12-28T01:36",
+   "tool": "git",
+   "title": "feat(pool): 대표가 고른 첫 실매도 1주 + 주문 유닛 네트워크 분리",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T01:35",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-28T01:31",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-27T23:52",
@@ -2353,15 +2359,9 @@
    "tool": "git",
    "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-22T00:27",
-   "tool": "git",
-   "title": "Hold invalid trims and incompatible HQ transfers, keep news cursors on SQLite fa",
-   "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-28T01:32",
+ "data_at": "2026-12-28T01:42",
  "active_projects": [
   "ai-academy",
   "ai-securities",
