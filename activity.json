@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-27",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-27",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T20:37",
+     "ts": "2026-12-27T21:28",
      "tool": "claude",
      "title": "CGV봇 예매 한도 제한 여부"
     },
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-27",
-   "active_now": false,
+   "active_now": true,
    "commits": 33,
    "timeline": [
     {
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-27T21:28",
+   "tool": "claude",
+   "title": "CGV봇 예매 한도 제한 여부",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2026-12-27T20:43",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T20:37",
-   "tool": "claude",
-   "title": "CGV봇 예매 한도 제한 여부",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-27T20:35",
@@ -2361,6 +2361,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-27T20:43",
- "active_projects": []
+ "data_at": "2026-12-27T21:28",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
+ ]
 }
