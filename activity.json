@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T20:02",
+     "ts": "2026-12-27T20:12",
      "tool": "claude",
      "title": "CGV봇 예매 한도 제한 여부"
     },
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-27T20:02",
+   "ts": "2026-12-27T20:12",
    "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
+   "title": "CGV봇 예매 한도 제한 여부",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-27T20:02",
    "tool": "claude",
-   "title": "CGV봇 예매 한도 제한 여부",
-   "project": "cgv-bot"
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-27T20:02",
@@ -2361,7 +2361,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-27T20:02",
+ "data_at": "2026-12-27T20:12",
  "active_projects": [
   "ai-securities",
   "cgv-bot"
