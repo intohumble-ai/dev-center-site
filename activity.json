@@ -72,18 +72,23 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 9,
-   "sessions_claude": 9,
+   "sessions": 10,
+   "sessions_claude": 10,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-27",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-27T18:26",
+     "ts": "2026-12-27T18:47",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
+    },
+    {
+     "ts": "2026-12-27T18:47",
+     "tool": "claude",
+     "title": "CGV봇 예매 한도 제한 여부"
     },
     {
      "ts": "2026-12-24T00:07",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T18:51",
      "tool": "git",
      "title": "fix(cgv): 성공 알림·로그·저널·등급을 실제 잡은 좌석 기준으로 + 데몬 자동 짝 수락"
-    },
-    {
-     "ts": "2026-12-10T18:35",
-     "tool": "git",
-     "title": "개인 생활 관련 작업"
     }
    ]
   },
@@ -2120,9 +2120,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-27T18:26",
+   "ts": "2026-12-27T18:47",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-27T18:47",
+   "tool": "claude",
+   "title": "CGV봇 예매 한도 제한 여부",
    "project": "cgv-bot"
   },
   {
@@ -2353,14 +2359,10 @@
    "tool": "claude",
    "title": "AI학원 학부모 피드백 메시지 점검",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-19T02:39",
-   "tool": "claude",
-   "title": "AI학원 TV 대시보드 화면 구성",
-   "project": "toss-stock-bot"
   }
  ],
- "data_at": "2026-12-27T18:26",
- "active_projects": []
+ "data_at": "2026-12-27T18:47",
+ "active_projects": [
+  "cgv-bot"
+ ]
 }
