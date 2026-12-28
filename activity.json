@@ -10,9 +10,34 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T17:59",
+     "ts": "2026-12-28T18:12",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
+    },
+    {
+     "ts": "2026-12-28T18:12",
+     "tool": "git",
+     "title": "fix(communications): 연락 양식 화면도 날짜로 요일 검사 · 준비물·휴무 누락 알림 다듬기"
+    },
+    {
+     "ts": "2026-12-28T17:53",
+     "tool": "git",
+     "title": "fix: 감사 지적 — 일정·준비물 빠짐 막기, TV 저절로 내려갈 자리, 새해 날짜 요일 검사"
+    },
+    {
+     "ts": "2026-12-28T17:36",
+     "tool": "git",
+     "title": "merge: 등원 안내 새 양식 + TV 스크롤"
+    },
+    {
+     "ts": "2026-12-28T17:35",
+     "tool": "git",
+     "title": "feat(tv): 오늘 수업 화면을 쪽 대신 스크롤 목록으로"
+    },
+    {
+     "ts": "2026-12-28T17:27",
+     "tool": "git",
+     "title": "feat(attendance): 등원 안내를 원장이 고른 안내 글 양식으로 바꾼다"
     },
     {
      "ts": "2026-12-28T16:47",
@@ -43,31 +68,6 @@
      "ts": "2026-12-28T16:22",
      "tool": "git",
      "title": "feat(lesson-intake): 수업 메모 칸을 공통·고등·중등으로 나눠 쓰기"
-    },
-    {
-     "ts": "2026-12-28T16:19",
-     "tool": "git",
-     "title": "feat(maker): 숙제 패키지 순서·정답해설 조정, 원장이 정한 FRONTIER 칸을 기록으로 사용"
-    },
-    {
-     "ts": "2026-12-28T11:34",
-     "tool": "git",
-     "title": "감사 반영: 수업 중 받은 버튼이 수업 뒤 질문을 막지 않게 · 시험대비 공휴일은 학교마다 따로 판단"
-    },
-    {
-     "ts": "2026-12-28T11:24",
-     "tool": "git",
-     "title": "feat(원장 결정 12-28): 부원장 버튼 그날 23:20까지 · 잔류=스파실 · 안 쓰는 메뉴 3곳 뺌 · 시험대비 공휴일은 수업일"
-    },
-    {
-     "ts": "2026-12-28T03:13",
-     "tool": "git",
-     "title": "feat(AI학원 전체): 일이 일을 만들던 곳 정리 — 루틴 한 번에, 자료 양 자동, 숙제 3구분, 저절로 정리"
-    },
-    {
-     "ts": "2026-12-27T23:45",
-     "tool": "git",
-     "title": "문서: 다른 아이 이름 칸·만점 빈 점수 규칙"
     }
    ]
   },
@@ -2120,9 +2120,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T17:59",
+   "ts": "2026-12-28T18:12",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T18:12",
+   "tool": "git",
+   "title": "fix(communications): 연락 양식 화면도 날짜로 요일 검사 · 준비물·휴무 누락 알림 다듬기",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T17:53",
+   "tool": "git",
+   "title": "fix: 감사 지적 — 일정·준비물 빠짐 막기, TV 저절로 내려갈 자리, 새해 날짜 요일 검사",
    "project": "ai-academy"
   },
   {
@@ -2130,6 +2142,24 @@
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T17:36",
+   "tool": "git",
+   "title": "merge: 등원 안내 새 양식 + TV 스크롤",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T17:35",
+   "tool": "git",
+   "title": "feat(tv): 오늘 수업 화면을 쪽 대신 스크롤 목록으로",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T17:27",
+   "tool": "git",
+   "title": "feat(attendance): 등원 안내를 원장이 고른 안내 글 양식으로 바꾼다",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-28T17:20",
@@ -2240,40 +2270,10 @@
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-27T23:45",
-   "tool": "git",
-   "title": "문서: 다른 아이 이름 칸·만점 빈 점수 규칙",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T23:33",
-   "tool": "git",
-   "title": "재감사 반영: 함께한 말일 때만 '친구'로, 숫자가 모두 개수일 때만 점수 비움",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T23:22",
-   "tool": "git",
-   "title": "감사 반영: 다른 아이 결과가 섞인 칸은 계속 막음, 맞는 점수는 지우지 않음, 미리보기=저장, 비운 점수 안내",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-27T23:06",
    "tool": "git",
    "title": "Deliver fault alerts despite a same-day notice, and stop silently cutting the CE",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-27T23:05",
-   "tool": "git",
-   "title": "서버가 적는 한국어 시각을 브라우저와 같게(오전/오후) — 학부모 연락 화면 다시 그려짐 수정",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T23:03",
-   "tool": "git",
-   "title": "숫자·단위 노란 경고의 헛경고 줄임(25제=25문제, 문제 수↔시간·등급, 12문제 중 9문제=9/12점)",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-27T22:33",
@@ -2330,7 +2330,7 @@
    "project": "fleet-data"
   }
  ],
- "data_at": "2026-12-28T17:59",
+ "data_at": "2026-12-28T18:12",
  "active_projects": [
   "ai-academy"
  ]
