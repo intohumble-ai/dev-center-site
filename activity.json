@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T12:41",
+     "ts": "2026-12-28T13:11",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T13:06",
+     "ts": "2026-12-28T13:18",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -152,7 +152,7 @@
    "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T13:04",
+     "ts": "2026-12-28T13:15",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,19 +2120,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T13:06",
+   "ts": "2026-12-28T13:18",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-28T13:04",
+   "ts": "2026-12-28T13:15",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-28T12:41",
+   "ts": "2026-12-28T13:11",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2334,17 +2334,11 @@
    "tool": "claude",
    "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-22T23:11",
-   "tool": "claude",
-   "title": "ai학원",
-   "count": 2,
-   "project": "toss-stock-bot"
   }
  ],
- "data_at": "2026-12-28T13:08",
+ "data_at": "2026-12-28T13:18",
  "active_projects": [
+  "ai-academy",
   "ai-securities",
   "cgv-bot"
  ]
