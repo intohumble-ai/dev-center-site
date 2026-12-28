@@ -10,9 +10,44 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T17:03",
+     "ts": "2026-12-28T17:13",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
+    },
+    {
+     "ts": "2026-12-28T16:47",
+     "tool": "git",
+     "title": "fix(attendance): 아이 몫으로 줄 이름이 빠져도 칸 경계를 지킨다"
+    },
+    {
+     "ts": "2026-12-28T16:43",
+     "tool": "git",
+     "title": "fix: 재감사 지적 — 숙제 칸 🔒, 전원 적용 칸 이어 받기, 빈 머리글"
+    },
+    {
+     "ts": "2026-12-28T16:38",
+     "tool": "git",
+     "title": "docs: 숙제 패키지·원장이 정한 칸·메모 칸 나누기"
+    },
+    {
+     "ts": "2026-12-28T16:34",
+     "tool": "git",
+     "title": "fix(lesson-intake): 주석에 묻힌 줄 복구"
+    },
+    {
+     "ts": "2026-12-28T16:33",
+     "tool": "git",
+     "title": "fix: 감사 지적 — 막대 순서·추천 정답해설·칸 첫 문단의 아이 몫 등"
+    },
+    {
+     "ts": "2026-12-28T16:22",
+     "tool": "git",
+     "title": "feat(lesson-intake): 수업 메모 칸을 공통·고등·중등으로 나눠 쓰기"
+    },
+    {
+     "ts": "2026-12-28T16:19",
+     "tool": "git",
+     "title": "feat(maker): 숙제 패키지 순서·정답해설 조정, 원장이 정한 FRONTIER 칸을 기록으로 사용"
     },
     {
      "ts": "2026-12-28T11:34",
@@ -33,41 +68,6 @@
      "ts": "2026-12-27T23:45",
      "tool": "git",
      "title": "문서: 다른 아이 이름 칸·만점 빈 점수 규칙"
-    },
-    {
-     "ts": "2026-12-27T23:33",
-     "tool": "git",
-     "title": "재감사 반영: 함께한 말일 때만 '친구'로, 숫자가 모두 개수일 때만 점수 비움"
-    },
-    {
-     "ts": "2026-12-27T23:22",
-     "tool": "git",
-     "title": "감사 반영: 다른 아이 결과가 섞인 칸은 계속 막음, 맞는 점수는 지우지 않음, 미리보기=저장, 비운 점수 안내"
-    },
-    {
-     "ts": "2026-12-27T23:05",
-     "tool": "git",
-     "title": "서버가 적는 한국어 시각을 브라우저와 같게(오전/오후) — 학부모 연락 화면 다시 그려짐 수정"
-    },
-    {
-     "ts": "2026-12-27T23:03",
-     "tool": "git",
-     "title": "숫자·단위 노란 경고의 헛경고 줄임(25제=25문제, 문제 수↔시간·등급, 12문제 중 9문제=9/12점)"
-    },
-    {
-     "ts": "2026-12-27T23:01",
-     "tool": "git",
-     "title": "만점이 빈 점수: 같은 시험 만점 우선, 개수로만 적힌 점수는 100점으로 짐작하지 않음"
-    },
-    {
-     "ts": "2026-12-27T22:56",
-     "tool": "git",
-     "title": "아이 칸에 다른 아이 이름이 있어도 막다른 길이 없게('친구'로)"
-    },
-    {
-     "ts": "2026-12-27T22:50",
-     "tool": "git",
-     "title": "PC 카톡 로그아웃·꺼짐 텔레그램 알림 제거(원장 요청)"
     }
    ]
   },
@@ -77,13 +77,18 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T16:34",
+     "ts": "2026-12-28T17:09",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
+    },
+    {
+     "ts": "2026-12-28T16:14",
+     "tool": "git",
+     "title": "feat(cgv): 자동 매입은 대작만 + CGV 하루 한도 10회→5회 반영"
     },
     {
      "ts": "2026-12-28T02:06",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T19:30",
      "tool": "git",
      "title": "fix(cgv): 하루 한도 셈에서 '사람이 취소한 표'만 제외 — 봇 자동취소는 계속 셈"
-    },
-    {
-     "ts": "2026-12-10T19:12",
-     "tool": "git",
-     "title": "개인 생활 관련 작업"
     }
    ]
   },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T16:18",
+     "ts": "2026-12-28T17:12",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,22 +2120,70 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T17:03",
+   "ts": "2026-12-28T17:13",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-28T16:34",
+   "ts": "2026-12-28T17:12",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T17:09",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-28T16:18",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
+   "ts": "2026-12-28T16:47",
+   "tool": "git",
+   "title": "fix(attendance): 아이 몫으로 줄 이름이 빠져도 칸 경계를 지킨다",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:43",
+   "tool": "git",
+   "title": "fix: 재감사 지적 — 숙제 칸 🔒, 전원 적용 칸 이어 받기, 빈 머리글",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:38",
+   "tool": "git",
+   "title": "docs: 숙제 패키지·원장이 정한 칸·메모 칸 나누기",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:34",
+   "tool": "git",
+   "title": "fix(lesson-intake): 주석에 묻힌 줄 복구",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:33",
+   "tool": "git",
+   "title": "fix: 감사 지적 — 막대 순서·추천 정답해설·칸 첫 문단의 아이 몫 등",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:22",
+   "tool": "git",
+   "title": "feat(lesson-intake): 수업 메모 칸을 공통·고등·중등으로 나눠 쓰기",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:19",
+   "tool": "git",
+   "title": "feat(maker): 숙제 패키지 순서·정답해설 조정, 원장이 정한 FRONTIER 칸을 기록으로 사용",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T16:14",
+   "tool": "git",
+   "title": "feat(cgv): 자동 매입은 대작만 + CGV 하루 한도 10회→5회 반영",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-28T11:59",
@@ -2228,52 +2276,10 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-27T23:01",
-   "tool": "git",
-   "title": "만점이 빈 점수: 같은 시험 만점 우선, 개수로만 적힌 점수는 100점으로 짐작하지 않음",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T22:56",
-   "tool": "git",
-   "title": "아이 칸에 다른 아이 이름이 있어도 막다른 길이 없게('친구'로)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T22:50",
-   "tool": "git",
-   "title": "PC 카톡 로그아웃·꺼짐 텔레그램 알림 제거(원장 요청)",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-27T22:33",
    "tool": "claude",
    "title": "CGV봇 예매 한도 제한 여부",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-27T22:18",
-   "tool": "git",
-   "title": "관찰 부탁 질문은 한 문장일 때만 허용",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T22:15",
-   "tool": "git",
-   "title": "재감사 권고 반영: 말하지 말라고 쓴 장면은 원장 전용·결석이면 짝 문장 없음·관찰 부탁 질문이 붙어도 연결 유지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T22:08",
-   "tool": "git",
-   "title": "오늘 본 좋은 모습은 글 재료로·짝 문장은 반이 실제로 다룬 것까지·인용 바로잡기는 띄어쓰기와 이름 뒤 이만",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-27T22:01",
-   "tool": "git",
-   "title": "아이 칸을 옮기다 몇 글자 틀린 인용은 원문 칸으로 바로잡아 연결 유지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-25T21:18",
@@ -2328,16 +2334,12 @@
    "tool": "claude",
    "title": "Claude Code와 Codex CLI 링크 정리",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-24T00:07",
-   "tool": "claude",
-   "title": "CGV 예약봇 심박 끊김과 CDP 재부착 실패",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-28T17:03",
+ "data_at": "2026-12-28T17:13",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
  ]
 }
