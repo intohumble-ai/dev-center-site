@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T23:01",
+     "ts": "2026-12-28T23:11",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T22:44",
+     "ts": "2026-12-28T23:02",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,10 +2120,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T23:01",
+   "ts": "2026-12-28T23:11",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-28T23:02",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-28T22:59",
@@ -2136,12 +2142,6 @@
    "tool": "git",
    "title": "fix(h-report): 주말 칸이 비어 와도 보고서를 버리지 않기",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-28T22:44",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-28T22:44",
@@ -2330,8 +2330,9 @@
    "project": "fleet-data"
   }
  ],
- "data_at": "2026-12-28T23:01",
+ "data_at": "2026-12-28T23:11",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
