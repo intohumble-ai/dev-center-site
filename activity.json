@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T12:17",
+     "ts": "2026-12-28T12:27",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -143,8 +143,8 @@
    ]
   },
   "ai-securities": {
-   "sessions": 6,
-   "sessions_claude": 6,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
@@ -152,12 +152,7 @@
    "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T12:18",
-     "tool": "claude",
-     "title": "개발·운용 PC 분리 방안"
-    },
-    {
-     "ts": "2026-12-28T12:15",
+     "ts": "2026-12-28T12:20",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -210,6 +205,11 @@
      "ts": "2026-12-24T06:24",
      "tool": "git",
      "title": "Prepare the first small managed-pool sell: CEO switch card, one-time G6 exceptio"
+    },
+    {
+     "ts": "2026-12-24T03:38",
+     "tool": "git",
+     "title": "Harden P2 sell recovery, HQ admin guards and fleet-module pinning for the live r"
     }
    ]
   },
@@ -2120,19 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T12:18",
-   "tool": "claude",
-   "title": "개발·운용 PC 분리 방안",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-28T12:17",
+   "ts": "2026-12-28T12:27",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-28T12:15",
+   "ts": "2026-12-28T12:20",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2361,8 +2355,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-28T12:18",
+ "data_at": "2026-12-28T12:28",
  "active_projects": [
+  "ai-academy",
   "ai-securities",
   "cgv-bot"
  ]
