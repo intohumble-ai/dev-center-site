@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T17:43",
+     "ts": "2026-12-28T17:54",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T17:43",
+   "ts": "2026-12-28T17:54",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2328,15 +2328,9 @@
    "tool": "git",
    "title": "Merge audited HQ promotion and settlement hardening into the live observer line",
    "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-24T02:13",
-   "tool": "claude",
-   "title": "Claude Code와 Codex CLI 링크 정리",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-28T17:43",
+ "data_at": "2026-12-28T17:54",
  "active_projects": [
   "ai-academy",
   "ai-securities"
