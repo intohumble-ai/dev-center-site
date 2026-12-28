@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 39,
    "timeline": [
     {
@@ -2332,6 +2332,8 @@
  ],
  "data_at": "2026-12-28T19:58",
  "active_projects": [
+  "ai-academy",
+  "ai-securities",
   "cgv-bot"
  ]
 }
