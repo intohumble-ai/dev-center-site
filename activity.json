@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T01:39",
+     "ts": "2026-12-29T01:53",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": true,
-   "commits": 40,
+   "commits": 42,
    "timeline": [
     {
-     "ts": "2026-12-29T01:41",
+     "ts": "2026-12-29T01:54",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-29T01:53",
+     "tool": "git",
+     "title": "docs(evidence): 첫 실매도 결과(H6)·경보 실증(H5)·콜드 감사(H7) 기록"
+    },
+    {
+     "ts": "2026-12-29T01:53",
+     "tool": "git",
+     "title": "feat(alert): 실계좌 불일치 경보·기록 수정 알림을 쉬운 글로 — 정지 때 손절도 안 나감을 사실대로"
     },
     {
      "ts": "2026-12-29T01:23",
@@ -200,16 +210,6 @@
      "ts": "2026-12-24T06:30",
      "tool": "git",
      "title": "Merge ledger facts and decision attribution into the live candidate"
-    },
-    {
-     "ts": "2026-12-24T06:30",
-     "tool": "git",
-     "title": "Give meetings ledger-confirmed order facts, separate CEO and VP decisions, and a"
-    },
-    {
-     "ts": "2026-12-24T06:24",
-     "tool": "git",
-     "title": "Prepare the first small managed-pool sell: CEO switch card, one-time G6 exceptio"
     }
    ]
   },
@@ -2120,16 +2120,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T01:41",
+   "ts": "2026-12-29T01:54",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-29T01:39",
+   "ts": "2026-12-29T01:53",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-29T01:53",
+   "tool": "git",
+   "title": "docs(evidence): 첫 실매도 결과(H6)·경보 실증(H5)·콜드 감사(H7) 기록",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T01:53",
+   "tool": "git",
+   "title": "feat(alert): 실계좌 불일치 경보·기록 수정 알림을 쉬운 글로 — 정지 때 손절도 안 나감을 사실대로",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-29T01:23",
@@ -2310,21 +2322,9 @@
    "tool": "git",
    "title": "Merge ledger facts and decision attribution into the live candidate",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-24T06:30",
-   "tool": "git",
-   "title": "Give meetings ledger-confirmed order facts, separate CEO and VP decisions, and a",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-24T06:24",
-   "tool": "git",
-   "title": "Prepare the first small managed-pool sell: CEO switch card, one-time G6 exceptio",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T01:41",
+ "data_at": "2026-12-29T01:54",
  "active_projects": [
   "ai-academy",
   "ai-securities"

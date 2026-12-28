@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-29T01:41",
+ "data_at": "2026-12-29T01:54",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -8,9 +8,9 @@
   },
   "ai-securities": {
    "id": "ai-securities",
-   "service": "active",
+   "service": "inactive",
    "last_commit": "2026-12-10",
-   "light": "green",
+   "light": "gray",
    "db_tables": 156
   },
   "allweather-bot": {
