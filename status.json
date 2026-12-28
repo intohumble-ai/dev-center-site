@@ -170,7 +170,7 @@
    "log_error": null,
    "last_commit": "2026-12-27",
    "light": "unknown",
-   "log_age": "1일 전"
+   "log_age": "2일 전"
   },
   "fusion-v9-coinbot": {
    "id": "fusion-v9-coinbot",
@@ -231,9 +231,9 @@
   },
   "ops-scripts": {
    "id": "ops-scripts",
-   "service": "active",
+   "service": "inactive",
    "last_commit": null,
-   "light": "green"
+   "light": "gray"
   },
   "palantir-center": {
    "id": "palantir-center",
