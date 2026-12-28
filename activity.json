@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T01:22",
+     "ts": "2026-12-29T01:33",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 40,
    "timeline": [
     {
-     "ts": "2026-12-29T01:23",
+     "ts": "2026-12-29T01:33",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -1313,10 +1313,45 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-11-24",
+   "last_day": "2026-12-11",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-11T01:42",
+     "tool": "git",
+     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
+    },
+    {
+     "ts": "2026-12-11T01:06",
+     "tool": "git",
+     "title": "Discard a kill-switch release request filed while the switch is off"
+    },
+    {
+     "ts": "2026-12-10T23:50",
+     "tool": "git",
+     "title": "Record HQ brake as HQ_BRAKE instead of a cash shortfall"
+    },
+    {
+     "ts": "2026-12-09T00:01",
+     "tool": "git",
+     "title": "Include the shared HQ policy module in the observation-only release"
+    },
+    {
+     "ts": "2026-12-08T20:09",
+     "tool": "git",
+     "title": "Defer assignment queue writes when the shared lock is unavailable"
+    },
+    {
+     "ts": "2026-12-08T18:51",
+     "tool": "git",
+     "title": "Apply authorized HQ buy brakes to the managed cycle"
+    },
+    {
+     "ts": "2026-12-08T17:50",
+     "tool": "git",
+     "title": "Observe one signed HQ directive per engine cycle"
+    },
     {
      "ts": "2026-11-24T02:39",
      "tool": "git",
@@ -1341,41 +1376,6 @@
      "ts": "2026-09-25T13:03",
      "tool": "git",
      "title": "feat(RV-02B 사용자 결정 D-1×수수료): 예약액이 장부 현금보다 수수료 한도 이내로만 크면 주문"
-    },
-    {
-     "ts": "2026-09-25T12:33",
-     "tool": "git",
-     "title": "fix(RV-02B family 재감사 P2-N1·P3-N2): 수동 '미체결' 해소가 3회째 REJECTED_NEEDS_DECISION 을 닫"
-    },
-    {
-     "ts": "2026-09-25T12:29",
-     "tool": "git",
-     "title": "fix(RV-02B family 콜드감사 P2-1·P3-1·P3-2): 3회째 확정 무체결은 '멈췄어요·결정 필요' 알림 1회(사건 alerte"
-    },
-    {
-     "ts": "2026-09-25T12:16",
-     "tool": "git",
-     "title": "docs(RV-02B family): 설계 이탈 F1~F8·알려진 동작 변화(D-1×수수료 마지막 트랜치 보류)·배포 절차(백업·이행 대사·롤백"
-    },
-    {
-     "ts": "2026-09-25T12:15",
-     "tool": "git",
-     "title": "fix(RV-02B family): 같은 세션 재개도 D-6 동결 존중 — 같은 종목에 다른 미확정 주문이 있으면 전송 전 중단분을 재개하지 않"
-    },
-    {
-     "ts": "2026-09-25T12:14",
-     "tool": "git",
-     "title": "test(RV-02B family): 트랜치 복귀 함수 단위 보증 — 해제·복귀 단독 호출도 한 tx, 영수증 있으면 복귀 금지, 정산된 예약은"
-    },
-    {
-     "ts": "2026-09-25T12:10",
-     "tool": "git",
-     "title": "fix(RV-02B family): 표시용 equity(render.felt_pnl)에 열린 예약금 가산 — 미확정 주문 중 가짜 손실 표시 방"
-    },
-    {
-     "ts": "2026-09-25T12:07",
-     "tool": "git",
-     "title": "feat(RV-02B family 8/8): 이행 대사 스크립트(mode=ro) — 4표+family 별표 존재·trades/positions/"
     }
    ]
   },
@@ -1659,10 +1659,55 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-04",
+   "last_day": "2026-12-11",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-11T01:42",
+     "tool": "git",
+     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
+    },
+    {
+     "ts": "2026-12-11T01:06",
+     "tool": "git",
+     "title": "Discard a kill-switch release request filed while the switch is off"
+    },
+    {
+     "ts": "2026-12-10T23:50",
+     "tool": "git",
+     "title": "Isolate HQ failures from ordinary cycle work and keep brake out of kill"
+    },
+    {
+     "ts": "2026-12-09T03:20",
+     "tool": "git",
+     "title": "Carry the reviewed W6 reporting fix forward into the promotion candidate"
+    },
+    {
+     "ts": "2026-12-09T03:17",
+     "tool": "git",
+     "title": "Bound quarterly dividend reporting to the date of the weekly brief"
+    },
+    {
+     "ts": "2026-12-09T00:01",
+     "tool": "git",
+     "title": "Include the shared HQ policy module in the observation-only release"
+    },
+    {
+     "ts": "2026-12-08T20:09",
+     "tool": "git",
+     "title": "Defer assignment queue writes when the shared lock is unavailable"
+    },
+    {
+     "ts": "2026-12-08T18:51",
+     "tool": "git",
+     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
+    },
+    {
+     "ts": "2026-12-08T17:50",
+     "tool": "git",
+     "title": "Observe one signed HQ directive per engine cycle"
+    },
     {
      "ts": "2026-12-04T20:27",
      "tool": "git",
@@ -1677,51 +1722,6 @@
      "ts": "2026-12-04T19:44",
      "tool": "git",
      "title": "docs(1204 churn 재감사): 검증 증거 3차"
-    },
-    {
-     "ts": "2026-12-04T19:36",
-     "tool": "git",
-     "title": "test(1204 churn 재감사): 우선권 게이트 회귀 테스트를 롤백(OFF) 경로로 고정 + buy-only 상한 변형 추가"
-    },
-    {
-     "ts": "2026-12-04T19:27",
-     "tool": "git",
-     "title": "fix(1204 churn 재감사): buy-only 밴드 매수 ▮% 목표현금 상한·실배선 테스트 3종·덜어내기 문구·적용 틸트 표기"
-    },
-    {
-     "ts": "2026-12-04T19:10",
-     "tool": "git",
-     "title": "docs(1204 churn): 감사 수리 검증 증거(뮤테이션 2차·전체 스위트)"
-    },
-    {
-     "ts": "2026-12-04T18:52",
-     "tool": "git",
-     "title": "fix(1204 churn 감사 P2/P3): 순위 완충을 완료봉 날짜로 셈·_compute_signals 배선 테스트·상태카드 SPY v2·섀"
-    },
-    {
-     "ts": "2026-12-04T18:41",
-     "tool": "git",
-     "title": "test(1204 churn): 매도대금 신규자금 우선권 배선 테스트(M5 뮤테이션 킬) + 검증 증거"
-    },
-    {
-     "ts": "2026-12-04T18:38",
-     "tool": "git",
-     "title": "fix(1204 churn): buy-only 리밸런싱·순위 완충·매도대금 같은 사이클 배치·매도 문구·SPY v2 비교·대사 체결분 가감·시드"
-    },
-    {
-     "ts": "2026-11-24T02:39",
-     "tool": "git",
-     "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
-    },
-    {
-     "ts": "2026-11-24T01:51",
-     "tool": "git",
-     "title": "fix(1124 감사 T2 팀B): 수량 청산·D-3 422 두 코드 미접수·주문 직후 재조회·자동 하향 폐지+질문 래치·상한 재알림"
-    },
-    {
-     "ts": "2026-09-25T13:39",
-     "tool": "git",
-     "title": "fix(RV-02B 콜드감사 P3-B·C·D): 읽기전용 회귀 테스트 + 롤백 순서(정지 후 관문) + 백업명 셸 안내"
     }
    ]
   },
@@ -1944,10 +1944,55 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-11-24",
+   "last_day": "2026-12-11",
    "active_now": false,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-11T01:42",
+     "tool": "git",
+     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
+    },
+    {
+     "ts": "2026-12-11T01:06",
+     "tool": "git",
+     "title": "Discard a kill-switch release request filed while the switch is off"
+    },
+    {
+     "ts": "2026-12-10T23:50",
+     "tool": "git",
+     "title": "Isolate HQ failures from ordinary cycle work and keep brake out of kill"
+    },
+    {
+     "ts": "2026-12-09T03:20",
+     "tool": "git",
+     "title": "Carry the reviewed W6 reporting fix forward into the promotion candidate"
+    },
+    {
+     "ts": "2026-12-09T03:17",
+     "tool": "git",
+     "title": "Bound quarterly dividend reporting to the date of the weekly brief"
+    },
+    {
+     "ts": "2026-12-09T00:01",
+     "tool": "git",
+     "title": "Include the shared HQ policy module in the observation-only release"
+    },
+    {
+     "ts": "2026-12-08T20:09",
+     "tool": "git",
+     "title": "Defer assignment queue writes when the shared lock is unavailable"
+    },
+    {
+     "ts": "2026-12-08T18:51",
+     "tool": "git",
+     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
+    },
+    {
+     "ts": "2026-12-08T17:50",
+     "tool": "git",
+     "title": "Observe one signed HQ directive per engine cycle"
+    },
     {
      "ts": "2026-11-24T02:39",
      "tool": "git",
@@ -1962,51 +2007,6 @@
      "ts": "2026-09-25T13:39",
      "tool": "git",
      "title": "fix(RV-02B 콜드감사 P3-B·C·D): 읽기전용 회귀 테스트 + 롤백 순서(정지 후 관문) + 백업명 셸 안내"
-    },
-    {
-     "ts": "2026-09-25T13:30",
-     "tool": "git",
-     "title": "fix(RV-02B 최종감사 D2·D3·P3): 검사 도구 롤백 관문 + 절차서 통일 + 주문 사이클 무체결 해제 알림"
-    },
-    {
-     "ts": "2026-09-25T13:03",
-     "tool": "git",
-     "title": "feat(RV-02B 사용자 결정 D-1×수수료): 예약액이 장부 현금보다 수수료 한도 이내로만 크면 주문"
-    },
-    {
-     "ts": "2026-09-25T11:35",
-     "tool": "git",
-     "title": "fix(RV-02B 4차 감사 P3-1~3): 수동 해소는 열린 사건·비자동 대상만, 전송 중 닫힌 intent 재개방 금지, 요약에 대조용 원"
-    },
-    {
-     "ts": "2026-09-25T11:31",
-     "tool": "git",
-     "title": "fix(RV-02B 3차 감사 P2-A~D): 수동 해소 대상 한정·오귀속 차단·확인 단계 원자화"
-    },
-    {
-     "ts": "2026-09-25T11:25",
-     "tool": "git",
-     "title": "feat(RV-02B 사용자 결정): 미확정 주문 수동 해소 /해소→/해소확인 2단계(기본 OFF) + 설계 이탈 7건·배포 절차 갱신"
-    },
-    {
-     "ts": "2026-09-25T11:25",
-     "tool": "git",
-     "title": "fix(RV-02B 총괄감사 후속): equity 에 열린 예약 가산·tx 커밋 실패 rollback·대사 정산분 부족비교·동결 판정 실패 시 "
-    },
-    {
-     "ts": "2026-09-25T10:54",
-     "tool": "git",
-     "title": "test(RV-02B 재감사 P3-a): 동결 제외는 같은 세션 재개 대상만 — 지난 세션 전송 전 cid 는 동결 유지"
-    },
-    {
-     "ts": "2026-09-25T10:51",
-     "tool": "git",
-     "title": "fix(RV-02B 콜드감사 P2×3·P3): 계약 없는 클라이언트 재개·해제 금지, 대사 실패에도 placed 종목 동결, 재개 분기 직접 검"
-    },
-    {
-     "ts": "2026-09-25T10:33",
-     "tool": "git",
-     "title": "fix(RV-02B): _live_orders — cursor 무시(같은 페이지 반복) 감지·주문번호 중복 제거"
     }
    ]
   },
@@ -2120,22 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T01:23",
+   "ts": "2026-12-29T01:33",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T01:33",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-29T01:23",
    "tool": "git",
    "title": "feat(card): 쉬운 결재 카드(스위치)·비서 opus, 관리 풀 성적 기준 G6 ▮%, 순찰 알림은 대표가 정할 것만",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-29T01:22",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-29T01:15",
@@ -2324,10 +2324,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T01:23",
+ "data_at": "2026-12-29T01:33",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
