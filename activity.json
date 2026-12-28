@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T11:56",
+     "ts": "2026-12-28T11:59",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T11:43",
+     "ts": "2026-12-28T12:01",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-28",
    "active_now": true,
-   "commits": 38,
+   "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T11:55",
+     "ts": "2026-12-28T12:03",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-28T11:59",
+     "tool": "git",
+     "title": "feat(live): 경보 실증(H5)을 첫 실매도 1건에서만 예외로"
     },
     {
      "ts": "2026-12-28T01:49",
@@ -205,11 +210,6 @@
      "ts": "2026-12-24T03:38",
      "tool": "git",
      "title": "Harden P2 sell recovery, HQ admin guards and fleet-module pinning for the live r"
-    },
-    {
-     "ts": "2026-12-22T02:07",
-     "tool": "git",
-     "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n"
     }
    ]
   },
@@ -2120,22 +2120,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T11:56",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-28T11:55",
+   "ts": "2026-12-28T12:03",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-28T11:43",
+   "ts": "2026-12-28T12:01",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-28T11:59",
+   "tool": "git",
+   "title": "feat(live): 경보 실증(H5)을 첫 실매도 1건에서만 예외로",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-28T11:59",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-28T11:34",
@@ -2353,15 +2359,9 @@
    "tool": "git",
    "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-22T02:07",
-   "tool": "git",
-   "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n",
-   "project": "tenx-paper-222"
   }
  ],
- "data_at": "2026-12-28T11:56",
+ "data_at": "2026-12-28T12:03",
  "active_projects": [
   "ai-academy",
   "ai-securities",
