@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T11:17",
+     "ts": "2026-12-28T11:25",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,13 +77,18 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T02:23",
+     "ts": "2026-12-28T11:20",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
+    },
+    {
+     "ts": "2026-12-28T02:06",
+     "tool": "git",
+     "title": "feat(cgv): 돌비봇 텔레그램 버튼·\"요청\" 전달 — 같은 봇 토큰이라 CGV봇이 받아 파일로 넘김"
     },
     {
      "ts": "2026-12-27T22:33",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T19:12",
      "tool": "git",
      "title": "개인 생활 관련 작업"
-    },
-    {
-     "ts": "2026-12-10T18:51",
-     "tool": "git",
-     "title": "fix(cgv): 성공 알림·로그·저널·등급을 실제 잡은 좌석 기준으로 + 데몬 자동 짝 수락"
     }
    ]
   },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 38,
    "timeline": [
     {
-     "ts": "2026-12-28T09:19",
+     "ts": "2026-12-28T11:17",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,13 +2120,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T11:17",
+   "ts": "2026-12-28T11:25",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-28T09:19",
+   "ts": "2026-12-28T11:20",
+   "tool": "claude",
+   "title": "코엑스 돌비관 CGV봇 예매",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-28T11:17",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2138,9 +2144,9 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-28T02:23",
-   "tool": "claude",
-   "title": "코엑스 돌비관 CGV봇 예매",
+   "ts": "2026-12-28T02:06",
+   "tool": "git",
+   "title": "feat(cgv): 돌비봇 텔레그램 버튼·\"요청\" 전달 — 같은 봇 토큰이라 CGV봇이 받아 파일로 넘김",
    "project": "cgv-bot"
   },
   {
@@ -2353,16 +2359,12 @@
    "tool": "git",
    "title": "Check mirror prices on matching share basis and queue nonterminal partial-fill n",
    "project": "tenx-paper-222"
-  },
-  {
-   "ts": "2026-12-22T01:00",
-   "tool": "git",
-   "title": "Reject legacy zero-share reissues and protect news checkpoints against DB errors",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-28T11:17",
+ "data_at": "2026-12-28T11:25",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
  ]
 }
