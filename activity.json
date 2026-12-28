@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-28T22:20",
+     "ts": "2026-12-28T22:23",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 39,
    "timeline": [
     {
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T22:20",
+   "ts": "2026-12-28T22:23",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2330,9 +2330,10 @@
    "project": "fleet-data"
   }
  ],
- "data_at": "2026-12-28T22:20",
+ "data_at": "2026-12-28T22:23",
  "active_projects": [
   "ai-academy",
+  "ai-securities",
   "cgv-bot"
  ]
 }
