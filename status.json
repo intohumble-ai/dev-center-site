@@ -1,16 +1,16 @@
 {
- "data_at": "2026-12-29T01:13",
+ "data_at": "2026-12-29T01:23",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
-   "last_commit": "2026-12-28",
+   "last_commit": "2026-12-29",
    "light": "gray"
   },
   "ai-securities": {
    "id": "ai-securities",
-   "service": "active",
+   "service": "inactive",
    "last_commit": "2026-12-10",
-   "light": "green",
+   "light": "gray",
    "db_tables": 156
   },
   "allweather-bot": {
