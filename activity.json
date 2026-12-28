@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-28T13:18",
+     "ts": "2026-12-28T13:28",
      "tool": "claude",
      "title": "코엑스 돌비관 CGV봇 예매"
     },
@@ -152,7 +152,7 @@
    "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T13:15",
+     "ts": "2026-12-28T13:27",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,13 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T13:18",
+   "ts": "2026-12-28T13:28",
    "tool": "claude",
    "title": "코엑스 돌비관 CGV봇 예매",
    "project": "cgv-bot"
   },
   {
-   "ts": "2026-12-28T13:15",
+   "ts": "2026-12-28T13:27",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2336,7 +2336,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-28T13:18",
+ "data_at": "2026-12-28T13:28",
  "active_projects": [
   "ai-academy",
   "ai-securities",
