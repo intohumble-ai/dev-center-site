@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 39,
    "timeline": [
     {
-     "ts": "2026-12-28T14:13",
+     "ts": "2026-12-28T15:07",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-28T14:13",
+   "ts": "2026-12-28T15:07",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2336,6 +2336,8 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-28T14:19",
- "active_projects": []
+ "data_at": "2026-12-28T15:07",
+ "active_projects": [
+  "ai-securities"
+ ]
 }
