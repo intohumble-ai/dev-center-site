@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": true,
-   "commits": 42,
+   "commits": 44,
    "timeline": [
     {
-     "ts": "2026-12-29T03:04",
+     "ts": "2026-12-29T03:12",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-29T03:05",
+     "tool": "git",
+     "title": "docs(evidence): 본사 지시 1단계 감사·켜기 기록, H7 재기록"
+    },
+    {
+     "ts": "2026-12-29T03:05",
+     "tool": "git",
+     "title": "feat(hq): 1단계(새 매수 중단) 실전 적용 전 수리 — 확인된 이상이 있을 때만 보류, 글=값, 실전 화면·대표 알림"
     },
     {
      "ts": "2026-12-29T01:53",
@@ -200,16 +210,6 @@
      "ts": "2026-12-27T23:06",
      "tool": "git",
      "title": "Deliver fault alerts despite a same-day notice, and stop silently cutting the CE"
-    },
-    {
-     "ts": "2026-12-25T00:16",
-     "tool": "claude",
-     "title": "tenx 증권사 및 관련 요소"
-    },
-    {
-     "ts": "2026-12-24T06:30",
-     "tool": "git",
-     "title": "Merge ledger facts and decision attribution into the live candidate"
     }
    ]
   },
@@ -2120,9 +2120,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T03:04",
+   "ts": "2026-12-29T03:12",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T03:05",
+   "tool": "git",
+   "title": "docs(evidence): 본사 지시 1단계 감사·켜기 기록, H7 재기록",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T03:05",
+   "tool": "git",
+   "title": "feat(hq): 1단계(새 매수 중단) 실전 적용 전 수리 — 확인된 이상이 있을 때만 보류, 글=값, 실전 화면·대표 알림",
    "project": "ai-securities"
   },
   {
@@ -2310,21 +2322,9 @@
    "tool": "claude",
    "title": "tenx 증권사 및 관련 요소",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-25T00:14",
-   "tool": "claude",
-   "title": "AI학원 기능·요소별 점수",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-24T06:30",
-   "tool": "git",
-   "title": "Merge ledger facts and decision attribution into the live candidate",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T03:04",
+ "data_at": "2026-12-29T03:12",
  "active_projects": [
   "ai-securities"
  ]
