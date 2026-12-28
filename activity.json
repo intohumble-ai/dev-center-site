@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": true,
-   "commits": 44,
+   "commits": 46,
    "timeline": [
     {
-     "ts": "2026-12-29T03:54",
+     "ts": "2026-12-29T04:05",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-29T04:03",
+     "tool": "git",
+     "title": "docs(evidence): 쉬운 텔레그램 글 감사 기록, H7 재기록"
+    },
+    {
+     "ts": "2026-12-29T04:03",
+     "tool": "git",
+     "title": "feat(msg): 텔레그램 글 전체를 쉬운 글로(AISEC_MSG_PLAIN) + 실제 매도 알림은 한도·보류 없이 도착할 때까지"
     },
     {
      "ts": "2026-12-29T03:05",
@@ -200,16 +210,6 @@
      "ts": "2026-12-28T01:36",
      "tool": "git",
      "title": "feat(pool): 대표가 고른 첫 실매도 1주 + 주문 유닛 네트워크 분리"
-    },
-    {
-     "ts": "2026-12-27T23:52",
-     "tool": "git",
-     "title": "Make the managed-pool live gates reachable for one first sell"
-    },
-    {
-     "ts": "2026-12-27T23:06",
-     "tool": "git",
-     "title": "Deliver fault alerts despite a same-day notice, and stop silently cutting the CE"
     }
    ]
   },
@@ -2120,9 +2120,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T03:54",
+   "ts": "2026-12-29T04:05",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T04:03",
+   "tool": "git",
+   "title": "docs(evidence): 쉬운 텔레그램 글 감사 기록, H7 재기록",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T04:03",
+   "tool": "git",
+   "title": "feat(msg): 텔레그램 글 전체를 쉬운 글로(AISEC_MSG_PLAIN) + 실제 매도 알림은 한도·보류 없이 도착할 때까지",
    "project": "ai-securities"
   },
   {
@@ -2310,21 +2322,9 @@
    "tool": "claude",
    "title": "CGV봇 예매 한도 제한 여부",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-25T21:18",
-   "tool": "claude",
-   "title": "CGV 봇 듄 취소 금지 설정",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-25T00:16",
-   "tool": "claude",
-   "title": "tenx 증권사 및 관련 요소",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T03:54",
+ "data_at": "2026-12-29T04:05",
  "active_projects": [
   "ai-securities"
  ]
