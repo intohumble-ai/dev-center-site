@@ -10,9 +10,19 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T01:53",
+     "ts": "2026-12-29T02:03",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
+    },
+    {
+     "ts": "2026-12-29T01:56",
+     "tool": "git",
+     "title": "test: 고등 선행 오르내림 판정과 AI 문장 연결 지키기"
+    },
+    {
+     "ts": "2026-12-29T01:35",
+     "tool": "git",
+     "title": "feat: 성취도 오르내림은 푼 문항 수로 정한 흔들림 폭보다 클 때만 말하기 — 나머지는 비슷하게 유지"
     },
     {
      "ts": "2026-12-29T01:15",
@@ -58,16 +68,6 @@
      "ts": "2026-12-28T22:53",
      "tool": "git",
      "title": "fix(h-report): 주말 칸이 비어 와도 보고서를 버리지 않기"
-    },
-    {
-     "ts": "2026-12-28T19:04",
-     "tool": "git",
-     "title": "fix(feedback): 숙제 빼 달라는 말·난이도 '중' 표기 마저 다듬기"
-    },
-    {
-     "ts": "2026-12-28T18:53",
-     "tool": "git",
-     "title": "fix(feedback): 재감사 지적 — 숙제는 이름·문제 수를 그대로 견주고 늘 목록으로, 빼 달라는 말·반복 검사 좁히기"
     }
    ]
   },
@@ -152,7 +152,7 @@
    "commits": 42,
    "timeline": [
     {
-     "ts": "2026-12-29T01:54",
+     "ts": "2026-12-29T02:03",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,15 +2120,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T01:54",
+   "ts": "2026-12-29T02:03",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-29T01:53",
+   "ts": "2026-12-29T02:03",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-29T01:56",
+   "tool": "git",
+   "title": "test: 고등 선행 오르내림 판정과 AI 문장 연결 지키기",
    "project": "ai-academy"
   },
   {
@@ -2142,6 +2148,12 @@
    "tool": "git",
    "title": "feat(alert): 실계좌 불일치 경보·기록 수정 알림을 쉬운 글로 — 정지 때 손절도 안 나감을 사실대로",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T01:35",
+   "tool": "git",
+   "title": "feat: 성취도 오르내림은 푼 문항 수로 정한 흔들림 폭보다 클 때만 말하기 — 나머지는 비슷하게 유지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-29T01:23",
@@ -2234,18 +2246,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-28T18:22",
-   "tool": "git",
-   "title": "안 쓰는 불러오기 정리",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-28T18:12",
-   "tool": "git",
-   "title": "fix(communications): 연락 양식 화면도 날짜로 요일 검사 · 준비물·휴무 누락 알림 다듬기",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-28T16:14",
    "tool": "git",
    "title": "feat(cgv): 자동 매입은 대작만 + CGV 하루 한도 10회→5회 반영",
@@ -2324,7 +2324,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T01:54",
+ "data_at": "2026-12-29T02:03",
  "active_projects": [
   "ai-academy",
   "ai-securities"
