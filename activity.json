@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-29",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-29",
-   "active_now": false,
+   "active_now": true,
    "commits": 49,
    "timeline": [
     {
-     "ts": "2026-12-29T18:27",
+     "ts": "2026-12-29T19:18",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,16 +2120,16 @@
  },
  "feed": [
   {
+   "ts": "2026-12-29T19:18",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-29T18:51",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-29T18:27",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-29T17:52",
@@ -2312,6 +2312,10 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-29T18:51",
- "active_projects": []
+ "data_at": "2026-12-29T19:18",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
+ ]
 }
