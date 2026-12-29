@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T03:09",
+     "ts": "2026-12-30T03:19",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 51,
+   "commits": 52,
    "timeline": [
     {
-     "ts": "2026-12-30T03:09",
+     "ts": "2026-12-30T03:19",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-30T03:15",
+     "tool": "git",
+     "title": "feat(org,run): 회의 확정 사실표(자료 빈칸으로 매수 미루기 방지)·실제 돈 알림 전용 줄 — 콜드 감사 PASS"
     },
     {
      "ts": "2026-12-30T01:52",
@@ -205,11 +210,6 @@
      "ts": "2026-12-29T01:53",
      "tool": "git",
      "title": "docs(evidence): 첫 실매도 결과(H6)·경보 실증(H5)·콜드 감사(H7) 기록"
-    },
-    {
-     "ts": "2026-12-29T01:53",
-     "tool": "git",
-     "title": "feat(alert): 실계좌 불일치 경보·기록 수정 알림을 쉬운 글로 — 정지 때 손절도 안 나감을 사실대로"
     }
    ]
   },
@@ -2120,15 +2120,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T03:09",
+   "ts": "2026-12-30T03:19",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-30T03:09",
+   "ts": "2026-12-30T03:19",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T03:15",
+   "tool": "git",
+   "title": "feat(org,run): 회의 확정 사실표(자료 빈칸으로 매수 미루기 방지)·실제 돈 알림 전용 줄 — 콜드 감사 PASS",
    "project": "ai-securities"
   },
   {
@@ -2310,17 +2316,12 @@
    "tool": "git",
    "title": "feat(card): 쉬운 결재 카드(스위치)·비서 opus, 관리 풀 성적 기준 G6 ▮%, 순찰 알림은 대표가 정할 것만",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-28T22:44",
-   "tool": "claude",
-   "title": "코엑스 돌비관 CGV봇 예매",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-30T03:09",
+ "data_at": "2026-12-30T03:19",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "ai-securities",
+  "cgv-bot"
  ]
 }
