@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T14:58",
+     "ts": "2026-12-29T15:09",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": true,
-   "commits": 46,
+   "commits": 47,
    "timeline": [
     {
-     "ts": "2026-12-29T14:58",
+     "ts": "2026-12-29T15:09",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-29T15:07",
+     "tool": "git",
+     "title": "feat(hq): 조직표에 적립 운용부·나스닥 추세 운용부·국내주식 운용부, 알림의 '봇' 표현을 부서 이름으로"
     },
     {
      "ts": "2026-12-29T04:03",
@@ -205,11 +210,6 @@
      "ts": "2026-12-28T01:45",
      "tool": "git",
      "title": "docs: 첫 실매도 준비 기록(H3·H4 시험·전체 시험·감사 요약)"
-    },
-    {
-     "ts": "2026-12-28T01:36",
-     "tool": "git",
-     "title": "feat(pool): 대표가 고른 첫 실매도 1주 + 주문 유닛 네트워크 분리"
     }
    ]
   },
@@ -1143,8 +1143,13 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": false,
-   "commits": 20,
+   "commits": 21,
    "timeline": [
+    {
+     "ts": "2026-12-29T15:02",
+     "tool": "git",
+     "title": "feat(ow): 알림 이름을 TENX 부서명 '적립 운용부'로 — 대표 요청, ○○·○○ 문구 불변"
+    },
     {
      "ts": "2026-12-29T14:50",
      "tool": "git",
@@ -1199,11 +1204,6 @@
      "ts": "2026-09-24T16:10",
      "tool": "git",
      "title": "test(콜드감사 사소-4): 자기거부 검증이 실 ~/fleet-data/arbiter 를 읽지 않도록 '실 경로' 상수를 tmp 로 — all"
-    },
-    {
-     "ts": "2026-09-24T16:00",
-     "tool": "git",
-     "title": "test(§2 격리): dir_fd 기준 상대이름 오탐 제외(형제 동일)"
     }
    ]
   },
@@ -2120,16 +2120,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T14:58",
+   "ts": "2026-12-29T15:09",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-29T14:58",
+   "ts": "2026-12-29T15:09",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-29T15:07",
+   "tool": "git",
+   "title": "feat(hq): 조직표에 적립 운용부·나스닥 추세 운용부·국내주식 운용부, 알림의 '봇' 표현을 부서 이름으로",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T15:02",
+   "tool": "git",
+   "title": "feat(ow): 알림 이름을 TENX 부서명 '적립 운용부'로 — 대표 요청, ○○·○○ 문구 불변",
+   "project": "couple-dca-bot"
   },
   {
    "ts": "2026-12-29T14:50",
@@ -2292,21 +2304,9 @@
    "tool": "git",
    "title": "feat(cgv): 돌비봇 텔레그램 버튼·\"요청\" 전달 — 같은 봇 토큰이라 CGV봇이 받아 파일로 넘김",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-28T01:49",
-   "tool": "git",
-   "title": "docs: 긴급 정지 60초 운영 확인 기록",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-28T01:45",
-   "tool": "git",
-   "title": "docs: 첫 실매도 준비 기록(H3·H4 시험·전체 시험·감사 요약)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T14:58",
+ "data_at": "2026-12-29T15:09",
  "active_projects": [
   "ai-academy",
   "ai-securities"
