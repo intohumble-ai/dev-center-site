@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T16:40",
+     "ts": "2026-12-29T16:49",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -152,7 +152,7 @@
    "commits": 48,
    "timeline": [
     {
-     "ts": "2026-12-29T16:40",
+     "ts": "2026-12-29T16:50",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,22 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T16:40",
+   "ts": "2026-12-29T16:50",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T16:49",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-29T16:40",
    "tool": "git",
    "title": "fix(owner-dept): 주말·미국 휴일 거짓 경보, ANT 달러 환산, 공용 달러 계좌 명단 (재감사 전)",
    "project": "palantir-center"
-  },
-  {
-   "ts": "2026-12-29T16:40",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-29T15:46",
@@ -2312,7 +2312,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-29T16:40",
+ "data_at": "2026-12-29T16:50",
  "active_projects": [
   "ai-academy",
   "ai-securities"
