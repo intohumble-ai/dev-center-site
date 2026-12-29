@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T16:27",
+     "ts": "2026-12-29T16:40",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 48,
    "timeline": [
     {
-     "ts": "2026-12-29T16:29",
+     "ts": "2026-12-29T16:40",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -291,8 +291,13 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": false,
-   "commits": 16,
+   "commits": 17,
    "timeline": [
+    {
+     "ts": "2026-12-29T16:40",
+     "tool": "git",
+     "title": "fix(owner-dept): 주말·미국 휴일 거짓 경보, ANT 달러 환산, 공용 달러 계좌 명단 (재감사 전)"
+    },
     {
      "ts": "2026-12-29T15:30",
      "tool": "git",
@@ -347,11 +352,6 @@
      "ts": "2026-11-10T21:25",
      "tool": "git",
      "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
-    },
-    {
-     "ts": "2026-10-02T13:53",
-     "tool": "git",
-     "title": "feat(cgv): 판매중(호가) 배지·판매완료/되돌리기 버튼(/cgv/sold, /cgv/unsold)"
     }
    ]
   },
@@ -2120,13 +2120,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T16:29",
+   "ts": "2026-12-29T16:40",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-29T16:27",
+   "ts": "2026-12-29T16:40",
+   "tool": "git",
+   "title": "fix(owner-dept): 주말·미국 휴일 거짓 경보, ANT 달러 환산, 공용 달러 계좌 명단 (재감사 전)",
+   "project": "palantir-center"
+  },
+  {
+   "ts": "2026-12-29T16:40",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2306,10 +2312,9 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-29T16:29",
+ "data_at": "2026-12-29T16:40",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
