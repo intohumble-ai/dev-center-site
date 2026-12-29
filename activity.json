@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T07:01",
+     "ts": "2026-12-30T07:55",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -152,7 +152,7 @@
    "commits": 57,
    "timeline": [
     {
-     "ts": "2026-12-30T07:24",
+     "ts": "2026-12-30T07:52",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,7 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T07:24",
+   "ts": "2026-12-30T07:55",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-30T07:52",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2130,12 +2136,6 @@
    "tool": "git",
    "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T07:01",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-30T06:18",
@@ -2318,8 +2318,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-30T07:24",
+ "data_at": "2026-12-30T07:55",
  "active_projects": [
+  "ai-academy",
   "ai-securities"
  ]
 }
