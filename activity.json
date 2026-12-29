@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T05:42",
+     "ts": "2026-12-30T05:44",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 54,
+   "commits": 55,
    "timeline": [
     {
-     "ts": "2026-12-30T05:37",
+     "ts": "2026-12-30T05:52",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-30T05:51",
+     "tool": "git",
+     "title": "wip: 합의 회의(감사 중) 위에서 작업"
     },
     {
      "ts": "2026-12-30T03:41",
@@ -205,11 +210,6 @@
      "ts": "2026-12-29T04:03",
      "tool": "git",
      "title": "feat(msg): 텔레그램 글 전체를 쉬운 글로(AISEC_MSG_PLAIN) + 실제 매도 알림은 한도·보류 없이 도착할 때까지"
-    },
-    {
-     "ts": "2026-12-29T03:05",
-     "tool": "git",
-     "title": "docs(evidence): 본사 지시 1단계 감사·켜기 기록, H7 재기록"
     }
    ]
   },
@@ -2120,16 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T05:42",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T05:37",
+   "ts": "2026-12-30T05:52",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T05:51",
+   "tool": "git",
+   "title": "wip: 합의 회의(감사 중) 위에서 작업",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T05:44",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-30T03:41",
@@ -2310,15 +2316,9 @@
    "tool": "git",
    "title": "feat(hq): 1단계(새 매수 중단) 실전 적용 전 수리 — 확인된 이상이 있을 때만 보류, 글=값, 실전 화면·대표 알림",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-29T01:53",
-   "tool": "git",
-   "title": "docs(evidence): 첫 실매도 결과(H6)·경보 실증(H5)·콜드 감사(H7) 기록",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-30T05:42",
+ "data_at": "2026-12-30T05:52",
  "active_projects": [
   "ai-academy",
   "ai-securities"
