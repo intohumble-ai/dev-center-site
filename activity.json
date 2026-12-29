@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T14:07",
+     "ts": "2026-12-29T14:16",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -152,7 +152,7 @@
    "commits": 46,
    "timeline": [
     {
-     "ts": "2026-12-29T14:07",
+     "ts": "2026-12-29T14:16",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,13 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T14:07",
+   "ts": "2026-12-29T14:16",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-29T14:07",
+   "ts": "2026-12-29T14:16",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2304,21 +2304,9 @@
    "tool": "git",
    "title": "feat(pool): 대표가 고른 첫 실매도 1주 + 주문 유닛 네트워크 분리",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-27T23:52",
-   "tool": "git",
-   "title": "Make the managed-pool live gates reachable for one first sell",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-27T23:06",
-   "tool": "git",
-   "title": "Deliver fault alerts despite a same-day notice, and stop silently cutting the CE",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T14:07",
+ "data_at": "2026-12-29T14:16",
  "active_projects": [
   "ai-academy",
   "ai-securities"
