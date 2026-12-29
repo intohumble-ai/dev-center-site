@@ -1,19 +1,30 @@
 {
  "projects": {
-  "ai-academy": {
-   "sessions": 27,
-   "sessions_claude": 27,
+  "claude-env-tuning": {
+   "sessions": 1,
+   "sessions_claude": 1,
    "sessions_codex": 0,
-   "automated": 1,
+   "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 30,
+   "commits": 0,
    "timeline": [
     {
-     "ts": "2026-12-30T01:58",
+     "ts": "2026-12-30T02:06",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
-    },
+    }
+   ]
+  },
+  "ai-academy": {
+   "sessions": 26,
+   "sessions_claude": 26,
+   "sessions_codex": 0,
+   "automated": 1,
+   "last_day": "2026-12-29",
+   "active_now": false,
+   "commits": 30,
+   "timeline": [
     {
      "ts": "2026-12-29T17:52",
      "tool": "git",
@@ -68,6 +79,11 @@
      "ts": "2026-12-29T14:07",
      "tool": "git",
      "title": "콜드 감사 반영: 손으로 쓴 글은 버튼이 안 건드림 · 점수·숙제 미흡·다른 아이 이름은 안 올라옴 · 추가 숙제 중복·반 자료 누락 막기"
+    },
+    {
+     "ts": "2026-12-29T14:02",
+     "tool": "git",
+     "title": "test: '조금 더 지켜보겠습니다' 조건(문항 수·올라감·내려감·경계) 하나씩 지키기"
     }
    ]
   },
@@ -152,7 +168,7 @@
    "commits": 51,
    "timeline": [
     {
-     "ts": "2026-12-30T01:57",
+     "ts": "2026-12-30T02:09",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,16 +2136,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T01:58",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T01:57",
+   "ts": "2026-12-30T02:09",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T02:06",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "claude-env-tuning"
   },
   {
    "ts": "2026-12-30T01:52",
@@ -2318,9 +2334,9 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-30T01:58",
+ "data_at": "2026-12-30T02:09",
  "active_projects": [
-  "ai-academy",
-  "ai-securities"
+  "ai-securities",
+  "claude-env-tuning"
  ]
 }
