@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T15:20",
+     "ts": "2026-12-29T15:37",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 47,
    "timeline": [
     {
-     "ts": "2026-12-29T15:27",
+     "ts": "2026-12-29T15:39",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -289,10 +289,15 @@
    "sessions_claude": 2,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-10",
+   "last_day": "2026-12-29",
    "active_now": false,
-   "commits": 15,
+   "commits": 16,
    "timeline": [
+    {
+     "ts": "2026-12-29T15:30",
+     "tool": "git",
+     "title": "feat: TENX 적립 운용부(owner-dca-bot) 등록 — 실적·공용 지갑·감시"
+    },
     {
      "ts": "2026-12-10T21:45",
      "tool": "claude",
@@ -347,11 +352,6 @@
      "ts": "2026-10-02T13:53",
      "tool": "git",
      "title": "feat(cgv): 판매중(호가) 배지·판매완료/되돌리기 버튼(/cgv/sold, /cgv/unsold)"
-    },
-    {
-     "ts": "2026-10-02T13:46",
-     "tool": "git",
-     "title": "watchdog: 오경보 표시는 공백 1세션일 때만(진짜 장애 뒤 보류는 중립 RESOLVED)·held_long 문구 사실만·알려진 한계 주석"
     }
    ]
   },
@@ -2120,16 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T15:27",
+   "ts": "2026-12-29T15:39",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-29T15:20",
+   "ts": "2026-12-29T15:37",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-29T15:30",
+   "tool": "git",
+   "title": "feat: TENX 적립 운용부(owner-dca-bot) 등록 — 실적·공용 지갑·감시",
+   "project": "palantir-center"
   },
   {
    "ts": "2026-12-29T15:07",
@@ -2298,18 +2304,11 @@
    "tool": "git",
    "title": "feat(live): 경보 실증(H5)을 첫 실매도 1건에서만 예외로",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-28T02:06",
-   "tool": "git",
-   "title": "feat(cgv): 돌비봇 텔레그램 버튼·\"요청\" 전달 — 같은 봇 토큰이라 CGV봇이 받아 파일로 넘김",
-   "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-29T15:27",
+ "data_at": "2026-12-29T15:39",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
