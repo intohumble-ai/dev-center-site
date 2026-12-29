@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-29T22:56",
+ "data_at": "2026-12-29T23:05",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -168,9 +168,9 @@
   "fleet-vault": {
    "id": "fleet-vault",
    "log_error": null,
-   "last_commit": "2026-12-27",
+   "last_commit": "2026-12-29",
    "light": "unknown",
-   "log_age": "2일 전"
+   "log_age": "1시간 이내"
   },
   "fusion-v9-coinbot": {
    "id": "fusion-v9-coinbot",
