@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 57,
+   "commits": 58,
    "timeline": [
     {
-     "ts": "2026-12-30T08:15",
+     "ts": "2026-12-30T08:23",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-30T08:23",
+     "tool": "git",
+     "title": "feat(hq): 적립·나스닥 추세 운용부에 정지 지시 발행(AISEC_HQ_BRAKE_ONLY, 기본 꺼짐) + 대표 글 집계·이유 코드·멈춤"
     },
     {
      "ts": "2026-12-30T07:10",
@@ -205,11 +210,6 @@
      "ts": "2026-12-29T15:46",
      "tool": "git",
      "title": "fix(hq): 새 부서 보유 게시 시각은 한국 시간 — 감사 I3"
-    },
-    {
-     "ts": "2026-12-29T15:07",
-     "tool": "git",
-     "title": "feat(hq): 조직표에 적립 운용부·나스닥 추세 운용부·국내주식 운용부, 알림의 '봇' 표현을 부서 이름으로"
     }
    ]
   },
@@ -2120,9 +2120,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T08:15",
+   "ts": "2026-12-30T08:23",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T08:23",
+   "tool": "git",
+   "title": "feat(hq): 적립·나스닥 추세 운용부에 정지 지시 발행(AISEC_HQ_BRAKE_ONLY, 기본 꺼짐) + 대표 글 집계·이유 코드·멈춤",
    "project": "ai-securities"
   },
   {
@@ -2310,16 +2316,12 @@
    "tool": "git",
    "title": "docs(evidence): 쉬운 텔레그램 글 감사 기록, H7 재기록",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-29T04:03",
-   "tool": "git",
-   "title": "feat(msg): 텔레그램 글 전체를 쉬운 글로(AISEC_MSG_PLAIN) + 실제 매도 알림은 한도·보류 없이 도착할 때까지",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-30T08:15",
+ "data_at": "2026-12-30T08:23",
  "active_projects": [
-  "ai-securities"
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
  ]
 }
