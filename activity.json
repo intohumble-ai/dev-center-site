@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 56,
+   "commits": 57,
    "timeline": [
     {
-     "ts": "2026-12-30T07:02",
+     "ts": "2026-12-30T07:10",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-30T07:10",
+     "tool": "git",
+     "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인"
     },
     {
      "ts": "2026-12-30T06:18",
@@ -205,11 +210,6 @@
      "ts": "2026-12-29T15:07",
      "tool": "git",
      "title": "feat(hq): 조직표에 적립 운용부·나스닥 추세 운용부·국내주식 운용부, 알림의 '봇' 표현을 부서 이름으로"
-    },
-    {
-     "ts": "2026-12-29T04:03",
-     "tool": "git",
-     "title": "docs(evidence): 쉬운 텔레그램 글 감사 기록, H7 재기록"
     }
    ]
   },
@@ -2120,9 +2120,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T07:02",
+   "ts": "2026-12-30T07:10",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T07:10",
+   "tool": "git",
+   "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인",
    "project": "ai-securities"
   },
   {
@@ -2310,15 +2316,9 @@
    "tool": "git",
    "title": "feat(msg): 텔레그램 글 전체를 쉬운 글로(AISEC_MSG_PLAIN) + 실제 매도 알림은 한도·보류 없이 도착할 때까지",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-29T03:05",
-   "tool": "git",
-   "title": "docs(evidence): 본사 지시 1단계 감사·켜기 기록, H7 재기록",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-30T07:02",
+ "data_at": "2026-12-30T07:10",
  "active_projects": [
   "ai-academy",
   "ai-securities"
