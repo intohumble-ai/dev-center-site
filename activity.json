@@ -152,7 +152,7 @@
    "commits": 49,
    "timeline": [
     {
-     "ts": "2026-12-29T18:21",
+     "ts": "2026-12-29T18:27",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T18:21",
+   "ts": "2026-12-29T18:27",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2312,7 +2312,7 @@
    "project": "cgv-bot"
   }
  ],
- "data_at": "2026-12-29T18:21",
+ "data_at": "2026-12-29T18:27",
  "active_projects": [
   "ai-academy",
   "ai-securities",
