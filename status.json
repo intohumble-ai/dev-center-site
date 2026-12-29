@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-29T15:19",
+ "data_at": "2026-12-29T15:27",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -309,10 +309,10 @@
   },
   "toss-stock-bot": {
    "id": "toss-stock-bot",
-   "service": "inactive",
+   "service": "active",
    "log_error": false,
    "last_commit": "2026-11-24",
-   "light": "gray",
+   "light": "green",
    "db_tables": 0,
    "log_age": "1시간 이내"
   },
