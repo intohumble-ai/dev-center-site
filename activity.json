@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-29T15:37",
+     "ts": "2026-12-29T15:44",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-29",
    "active_now": true,
-   "commits": 47,
+   "commits": 48,
    "timeline": [
     {
-     "ts": "2026-12-29T15:39",
+     "ts": "2026-12-29T15:49",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-29T15:46",
+     "tool": "git",
+     "title": "fix(hq): 새 부서 보유 게시 시각은 한국 시간 — 감사 I3"
     },
     {
      "ts": "2026-12-29T15:07",
@@ -205,11 +210,6 @@
      "ts": "2026-12-28T01:49",
      "tool": "git",
      "title": "docs: 긴급 정지 60초 운영 확인 기록"
-    },
-    {
-     "ts": "2026-12-28T01:45",
-     "tool": "git",
-     "title": "docs: 첫 실매도 준비 기록(H3·H4 시험·전체 시험·감사 요약)"
     }
    ]
   },
@@ -2120,13 +2120,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-29T15:39",
+   "ts": "2026-12-29T15:49",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-29T15:37",
+   "ts": "2026-12-29T15:46",
+   "tool": "git",
+   "title": "fix(hq): 새 부서 보유 게시 시각은 한국 시간 — 감사 I3",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-29T15:44",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2298,15 +2304,9 @@
    "tool": "git",
    "title": "feat(cgv): 자동 매입은 대작만 + CGV 하루 한도 10회→5회 반영",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2026-12-28T11:59",
-   "tool": "git",
-   "title": "feat(live): 경보 실증(H5)을 첫 실매도 1건에서만 예외로",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-29T15:39",
+ "data_at": "2026-12-29T15:49",
  "active_projects": [
   "ai-academy",
   "ai-securities"
