@@ -152,7 +152,7 @@
    "commits": 58,
    "timeline": [
     {
-     "ts": "2026-12-30T08:23",
+     "ts": "2026-12-30T08:39",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -1141,10 +1141,15 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-29",
+   "last_day": "2026-12-30",
    "active_now": false,
-   "commits": 15,
+   "commits": 16,
    "timeline": [
+    {
+     "ts": "2026-12-30T05:30",
+     "tool": "git",
+     "title": "fix(○○,ow): 부분 체결은 끝난 주문만 확정·장부 기록을 한 번에 저장, 본사 정지 읽기(기본 꺼짐) — 콜드 감사 PASS"
+    },
     {
      "ts": "2026-12-29T15:02",
      "tool": "git",
@@ -1199,11 +1204,6 @@
      "ts": "2026-09-24T16:10",
      "tool": "git",
      "title": "fix(J-5 콜드감사 사소-5): UPDATE 알림에 최신 오류 본문, 'other' 오류는 예외이름+메시지 요약으로 서명(다른 버그가 한 사"
-    },
-    {
-     "ts": "2026-09-24T16:10",
-     "tool": "git",
-     "title": "test(콜드감사 사소-4): 자기거부 검증이 실 ~/fleet-data/arbiter 를 읽지 않도록 '실 경로' 상수를 tmp 로 — all"
     }
    ]
   },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T08:23",
+   "ts": "2026-12-30T08:39",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2154,6 +2154,12 @@
    "tool": "git",
    "title": "wip: 합의 회의(감사 중) 위에서 작업",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T05:30",
+   "tool": "git",
+   "title": "fix(○○,ow): 부분 체결은 끝난 주문만 확정·장부 기록을 한 번에 저장, 본사 정지 읽기(기본 꺼짐) — 콜드 감사 PASS",
+   "project": "couple-dca-bot"
   },
   {
    "ts": "2026-12-30T03:41",
@@ -2310,15 +2316,9 @@
    "tool": "git",
    "title": "눌러서 쓰기 모양 다듬기",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-29T04:03",
-   "tool": "git",
-   "title": "docs(evidence): 쉬운 텔레그램 글 감사 기록, H7 재기록",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-30T08:23",
+ "data_at": "2026-12-30T08:39",
  "active_projects": [
   "ai-securities"
  ]

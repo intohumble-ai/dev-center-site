@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-30T08:23",
+ "data_at": "2026-12-30T08:39",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -119,7 +119,7 @@
    "id": "couple-dca-bot",
    "service": "active",
    "log_error": false,
-   "last_commit": "2026-12-29",
+   "last_commit": "2026-12-30",
    "light": "green",
    "db_tables": 19,
    "log_age": "1시간 이내"
