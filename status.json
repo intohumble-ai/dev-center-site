@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-29T14:16",
+ "data_at": "2026-12-29T14:27",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -231,9 +231,9 @@
   },
   "ops-scripts": {
    "id": "ops-scripts",
-   "service": "inactive",
+   "service": "failed",
    "last_commit": null,
-   "light": "gray"
+   "light": "red"
   },
   "palantir-center": {
    "id": "palantir-center",
