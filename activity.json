@@ -1,70 +1,24 @@
 {
  "projects": {
-  "butler-bot": {
-   "sessions": 2,
-   "sessions_claude": 2,
+  "ai-academy": {
+   "sessions": 25,
+   "sessions_claude": 25,
    "sessions_codex": 0,
-   "automated": 0,
+   "automated": 1,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 7,
+   "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T15:55",
+     "ts": "2026-12-30T16:05",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
     {
-     "ts": "2026-12-22T22:56",
-     "tool": "claude",
-     "title": "개인 생활 관련 작업"
-    },
-    {
-     "ts": "2026-11-10T21:25",
+     "ts": "2026-12-30T16:04",
      "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+     "title": "fix(maker): 지난 수업에 준 티어 시험지는 다시 뽑지 않고 새 회차 — 숙제로 풀어 오는 아이가 많다(원장 12-30)"
     },
-    {
-     "ts": "2026-09-15T11:11",
-     "tool": "git",
-     "title": "fix(equity): equity_daily 의미 정정 — cum_pnl_usd/realized_pnl_usd 추가(ADD COLUMN, 이력"
-    },
-    {
-     "ts": "2026-08-01T23:42",
-     "tool": "git",
-     "title": "feat(wave2): 발송 영수증 래퍼(B4) — morning_brief 배선, 팔란티어 audit.db 동형 스키마"
-    },
-    {
-     "ts": "2026-07-28T19:49",
-     "tool": "git",
-     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
-    },
-    {
-     "ts": "2026-07-28T10:20",
-     "tool": "git",
-     "title": "test(guard): blank telegram tokens in conftest — suites must never see real toke"
-    },
-    {
-     "ts": "2026-07-21T20:34",
-     "tool": "git",
-     "title": "feat: telegram command layer (/지명·/지명해제·/지명목록, parse+handlers, poller gated OFF "
-    },
-    {
-     "ts": "2026-07-14T02:46",
-     "tool": "git",
-     "title": "feat: butler-bot Phase 1 (관찰 모드) — 위시리스트 타이밍 집사: 진단카드+진입상태머신(3분할)+가상집행·근거카드+보유관리"
-    }
-   ]
-  },
-  "ai-academy": {
-   "sessions": 24,
-   "sessions_claude": 24,
-   "sessions_codex": 0,
-   "automated": 1,
-   "last_day": "2026-12-30",
-   "active_now": false,
-   "commits": 30,
-   "timeline": [
     {
      "ts": "2026-12-30T06:42",
      "tool": "git",
@@ -106,11 +60,6 @@
      "title": "fix(학부모 카톡 읽기): 못 읽은 방·못 읽은 글을 말없이 넘기지 않기 · 맨 아래 확인 · 이모티콘에 안 흔들리게(4차 감사)"
     },
     {
-     "ts": "2026-12-30T03:43",
-     "tool": "git",
-     "title": "test(부원장): 시간 제한 2분 · 겹치는 밤이 어긋나면 그때 기록을 찍음"
-    },
-    {
      "ts": "2026-12-25T21:18",
      "tool": "claude",
      "title": "CGV 봇 듄 취소 금지 설정"
@@ -119,11 +68,6 @@
      "ts": "2026-12-25T00:14",
      "tool": "claude",
      "title": "AI학원 기능·요소별 점수"
-    },
-    {
-     "ts": "2026-12-24T02:13",
-     "tool": "claude",
-     "title": "Claude Code와 Codex CLI 링크 정리"
     }
    ]
   },
@@ -208,7 +152,7 @@
    "commits": 59,
    "timeline": [
     {
-     "ts": "2026-12-30T15:55",
+     "ts": "2026-12-30T15:56",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -536,6 +480,57 @@
      "ts": "2026-04-10T13:11",
      "tool": "git",
      "title": "종합 패치: 역발상 전환 매수 전략 + 인프라 안정화 7건"
+    }
+   ]
+  },
+  "butler-bot": {
+   "sessions": 1,
+   "sessions_claude": 1,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-22",
+   "active_now": false,
+   "commits": 7,
+   "timeline": [
+    {
+     "ts": "2026-12-22T22:56",
+     "tool": "claude",
+     "title": "개인 생활 관련 작업"
+    },
+    {
+     "ts": "2026-11-10T21:25",
+     "tool": "git",
+     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-09-15T11:11",
+     "tool": "git",
+     "title": "fix(equity): equity_daily 의미 정정 — cum_pnl_usd/realized_pnl_usd 추가(ADD COLUMN, 이력"
+    },
+    {
+     "ts": "2026-08-01T23:42",
+     "tool": "git",
+     "title": "feat(wave2): 발송 영수증 래퍼(B4) — morning_brief 배선, 팔란티어 audit.db 동형 스키마"
+    },
+    {
+     "ts": "2026-07-28T19:49",
+     "tool": "git",
+     "title": "chore: 백업 준비 — .gitignore 보강(.env/db/logs 차단)"
+    },
+    {
+     "ts": "2026-07-28T10:20",
+     "tool": "git",
+     "title": "test(guard): blank telegram tokens in conftest — suites must never see real toke"
+    },
+    {
+     "ts": "2026-07-21T20:34",
+     "tool": "git",
+     "title": "feat: telegram command layer (/지명·/지명해제·/지명목록, parse+handlers, poller gated OFF "
+    },
+    {
+     "ts": "2026-07-14T02:46",
+     "tool": "git",
+     "title": "feat: butler-bot Phase 1 (관찰 모드) — 위시리스트 타이밍 집사: 진단카드+진입상태머신(3분할)+가상집행·근거카드+보유관리"
     }
    ]
   },
@@ -2125,16 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T15:55",
+   "ts": "2026-12-30T16:05",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-30T16:04",
+   "tool": "git",
+   "title": "fix(maker): 지난 수업에 준 티어 시험지는 다시 뽑지 않고 새 회차 — 숙제로 풀어 오는 아이가 많다(원장 12-30)",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-30T15:56",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T15:55",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "butler-bot"
   },
   {
    "ts": "2026-12-30T15:52",
@@ -2227,12 +2228,6 @@
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-30T03:43",
-   "tool": "git",
-   "title": "test(부원장): 시간 제한 2분 · 겹치는 밤이 어긋나면 그때 기록을 찍음",
-   "project": "ai-academy"
-  },
-  {
    "ts": "2026-12-30T03:41",
    "tool": "git",
    "title": "test(coin): 자유문 판정 허용 목록에 감사 근거 판정 줄 추가 — 전체 시험의 유일한 실패 수리",
@@ -2297,17 +2292,11 @@
    "tool": "git",
    "title": "feat(ow): 알림 이름을 TENX 부서명 '적립 운용부'로 — 대표 요청, ○○·○○ 문구 불변",
    "project": "couple-dca-bot"
-  },
-  {
-   "ts": "2026-12-29T14:50",
-   "tool": "git",
-   "title": "feat(ow): 대표 적립봇 ownertranche — ANT 를 ○○이봇 시점 규칙으로 1번 ▮▮월 5번",
-   "project": "couple-dca-bot"
   }
  ],
- "data_at": "2026-12-30T15:55",
+ "data_at": "2026-12-30T16:05",
  "active_projects": [
-  "ai-securities",
-  "butler-bot"
+  "ai-academy",
+  "ai-securities"
  ]
 }
