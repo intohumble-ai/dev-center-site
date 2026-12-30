@@ -165,12 +165,17 @@
    "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 59,
+   "commits": 60,
    "timeline": [
     {
-     "ts": "2026-12-30T17:45",
+     "ts": "2026-12-30T17:58",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-30T17:57",
+     "tool": "git",
+     "title": "fix(ceo): 답해도 바뀌지 않는 한도 초과 결재를 올리지 않고 남은 것은 닫음, 재촉은 버튼 달린 카드를 다시 보냄 — 콜드 감사 PASS"
     },
     {
      "ts": "2026-12-30T15:52",
@@ -221,11 +226,6 @@
      "ts": "2026-12-30T00:36",
      "tool": "git",
      "title": "feat(orders): 개인 매도 글을 보기 좋게(이모티콘·묶음), 남은 수량·하지 말 것 안내 시험 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-29T17:16",
-     "tool": "git",
-     "title": "feat(orders): 대표 개인 주식 매도(요청+확인 코드), 본사 직접 매수(건당 ▮▮·하루 ▮▮) — 기본 꺼짐, 콜드 감사 PASS"
     }
    ]
   },
@@ -2136,16 +2136,22 @@
  },
  "feed": [
   {
+   "ts": "2026-12-30T17:58",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T17:57",
+   "tool": "git",
+   "title": "fix(ceo): 답해도 바뀌지 않는 한도 초과 결재를 올리지 않고 남은 것은 닫음, 재촉은 버튼 달린 카드를 다시 보냄 — 콜드 감사 PASS",
+   "project": "ai-securities"
+  },
+  {
    "ts": "2026-12-30T17:48",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "claude-env-tuning"
-  },
-  {
-   "ts": "2026-12-30T17:45",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-30T17:24",
@@ -2302,15 +2308,9 @@
    "tool": "git",
    "title": "fix(hq): 새 부서 보유 게시 시각은 한국 시간 — 감사 I3",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-29T15:30",
-   "tool": "git",
-   "title": "feat: TENX 적립 운용부(owner-dca-bot) 등록 — 실적·공용 지갑·감시",
-   "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T17:48",
+ "data_at": "2026-12-30T17:58",
  "active_projects": [
   "ai-securities",
   "claude-env-tuning"
