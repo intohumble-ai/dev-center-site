@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T00:43",
+     "ts": "2026-12-31T00:51",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,17 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 63,
+   "commits": 64,
    "timeline": [
     {
-     "ts": "2026-12-31T00:43",
+     "ts": "2026-12-31T00:54",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
     {
-     "ts": "2026-12-31T00:34",
+     "ts": "2026-12-31T00:53",
      "tool": "git",
      "title": "전 직원 오답 복기 제도(AISEC_WRONGNOTE, 기본 꺼짐)"
+    },
+    {
+     "ts": "2026-12-31T00:52",
+     "tool": "git",
+     "title": "fix(hq): 본사 매수 여유 계산에서 적립 운용부 몫을 두 번 빼던 것 수리 — 콜드 감사 PASS"
     },
     {
      "ts": "2026-12-31T00:17",
@@ -205,11 +210,6 @@
      "ts": "2026-12-30T03:41",
      "tool": "git",
      "title": "test(coin): 자유문 판정 허용 목록에 감사 근거 판정 줄 추가 — 전체 시험의 유일한 실패 수리"
-    },
-    {
-     "ts": "2026-12-30T03:39",
-     "tool": "git",
-     "title": "feat(coin): 코인 소액 실전 주문 유닛(바이낸스 선물, 건당 110·총 ▮▮, 1배·격리·롱) — 기본 꺼짐, 콜드 감사 PASS"
     }
    ]
   },
@@ -2064,22 +2064,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T00:43",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T00:43",
+   "ts": "2026-12-31T00:54",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-31T00:34",
+   "ts": "2026-12-31T00:53",
    "tool": "git",
    "title": "전 직원 오답 복기 제도(AISEC_WRONGNOTE, 기본 꺼짐)",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T00:52",
+   "tool": "git",
+   "title": "fix(hq): 본사 매수 여유 계산에서 적립 운용부 몫을 두 번 빼던 것 수리 — 콜드 감사 PASS",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T00:51",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T00:17",
@@ -2248,15 +2254,9 @@
    "tool": "git",
    "title": "feat(orders): 개인 매도 글을 보기 좋게(이모티콘·묶음), 남은 수량·하지 말 것 안내 시험 — 콜드 감사 PASS",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-29T17:16",
-   "tool": "git",
-   "title": "feat(orders): 대표 개인 주식 매도(요청+확인 코드), 본사 직접 매수(건당 ▮▮·하루 ▮▮) — 기본 꺼짐, 콜드 감사 PASS",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T00:43",
+ "data_at": "2026-12-31T00:54",
  "active_projects": [
   "ai-academy",
   "ai-securities",
