@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T22:34",
+     "ts": "2026-12-30T22:53",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -152,7 +152,7 @@
    "commits": 61,
    "timeline": [
     {
-     "ts": "2026-12-30T22:35",
+     "ts": "2026-12-30T22:52",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,22 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T22:36",
+   "ts": "2026-12-30T22:53",
    "tool": "claude",
-   "title": "PC 주치의 정기 점검 결과",
-   "project": "cgv-bot"
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
-   "ts": "2026-12-30T22:35",
+   "ts": "2026-12-30T22:52",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-30T22:34",
+   "ts": "2026-12-30T22:36",
    "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
+   "title": "PC 주치의 정기 점검 결과",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-30T22:16",
@@ -2306,7 +2306,7 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T22:42",
+ "data_at": "2026-12-30T22:53",
  "active_projects": [
   "ai-academy",
   "ai-securities",
