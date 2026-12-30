@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-30",
-   "active_now": true,
+   "active_now": false,
    "commits": 0,
    "timeline": [
     {
@@ -165,12 +165,17 @@
    "automated": 0,
    "last_day": "2026-12-30",
    "active_now": true,
-   "commits": 60,
+   "commits": 61,
    "timeline": [
     {
-     "ts": "2026-12-30T18:28",
+     "ts": "2026-12-30T18:38",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-30T18:36",
+     "tool": "git",
+     "title": "fix(hq): 부서장 질문문에 담당 부서 이름, 현금·매수 주체 이름표를 오해 없게, 다시 보낸 옛 카드 문구 정리 — 콜드 감사 PASS"
     },
     {
      "ts": "2026-12-30T17:57",
@@ -221,11 +226,6 @@
      "ts": "2026-12-30T01:52",
      "tool": "git",
      "title": "feat(orders): 본사 직접 매수가 부서와 겹치는 종목(SPY)도 사게 하고 멈춤 풀기 명령 추가 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-30T00:36",
-     "tool": "git",
-     "title": "feat(orders): 개인 매도 글을 보기 좋게(이모티콘·묶음), 남은 수량·하지 말 것 안내 시험 — 콜드 감사 PASS"
     }
    ]
   },
@@ -2136,9 +2136,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T18:28",
+   "ts": "2026-12-30T18:38",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T18:36",
+   "tool": "git",
+   "title": "fix(hq): 부서장 질문문에 담당 부서 이름, 현금·매수 주체 이름표를 오해 없게, 다시 보낸 옛 카드 문구 정리 — 콜드 감사 PASS",
    "project": "ai-securities"
   },
   {
@@ -2302,17 +2308,10 @@
    "tool": "git",
    "title": "fix(owner-dept): 주말·미국 휴일 거짓 경보, ANT 달러 환산, 공용 달러 계좌 명단 (재감사 전)",
    "project": "palantir-center"
-  },
-  {
-   "ts": "2026-12-29T15:46",
-   "tool": "git",
-   "title": "fix(hq): 새 부서 보유 게시 시각은 한국 시간 — 감사 I3",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-30T18:28",
+ "data_at": "2026-12-30T18:38",
  "active_projects": [
-  "ai-securities",
-  "claude-env-tuning"
+  "ai-securities"
  ]
 }
