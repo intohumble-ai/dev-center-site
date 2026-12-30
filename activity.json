@@ -5,12 +5,12 @@
    "sessions_claude": 25,
    "sessions_codex": 0,
    "automated": 1,
-   "last_day": "2026-12-30",
-   "active_now": false,
+   "last_day": "2026-12-31",
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T23:33",
+     "ts": "2026-12-31T00:03",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-30",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -147,12 +147,12 @@
    "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-30",
+   "last_day": "2026-12-31",
    "active_now": true,
    "commits": 61,
    "timeline": [
     {
-     "ts": "2026-12-30T23:51",
+     "ts": "2026-12-31T00:02",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -1725,62 +1725,6 @@
     }
    ]
   },
-  "projecttianxia": {
-   "sessions": 0,
-   "sessions_claude": 0,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-09-29",
-   "active_now": false,
-   "commits": 9,
-   "timeline": [
-    {
-     "ts": "2026-09-29T01:36",
-     "tool": "git",
-     "title": "Build M1 living Three Kingdoms sandbox slice"
-    },
-    {
-     "ts": "2026-09-28T23:11",
-     "tool": "git",
-     "title": "Add M0-3 Unity campaign integration validation"
-    },
-    {
-     "ts": "2026-09-28T23:07",
-     "tool": "git",
-     "title": "Build M0-3 campaign loop on authoritative simulation"
-    },
-    {
-     "ts": "2026-09-28T21:28",
-     "tool": "git",
-     "title": "Unify Unity with Tianxia.Sim and add minimum field combat"
-    },
-    {
-     "ts": "2026-09-28T18:48",
-     "tool": "git",
-     "title": "Audit Tianxia M0-1 readiness and next milestone"
-    },
-    {
-     "ts": "2026-09-28T18:08",
-     "tool": "git",
-     "title": "Present Tianxia as a live strategy command map"
-    },
-    {
-     "ts": "2026-09-28T17:42",
-     "tool": "git",
-     "title": "Verify M0-1 controls and simulation core"
-    },
-    {
-     "ts": "2026-09-28T17:27",
-     "tool": "git",
-     "title": "Document fresh-clone Windows build step"
-    },
-    {
-     "ts": "2026-09-28T17:26",
-     "tool": "git",
-     "title": "M0-1 playable Unity strategy prototype"
-    }
-   ]
-  },
   "sadodwae-legal": {
    "sessions": 0,
    "sessions_claude": 0,
@@ -2120,16 +2064,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T23:51",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T23:33",
+   "ts": "2026-12-31T00:03",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T00:02",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-30T23:30",
@@ -2306,9 +2250,9 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T23:51",
+ "data_at": "2026-12-31T00:03",
  "active_projects": [
-  "ai-securities",
-  "cgv-bot"
+  "ai-academy",
+  "ai-securities"
  ]
 }
