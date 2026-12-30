@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T00:13",
+     "ts": "2026-12-31T00:23",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 61,
+   "commits": 62,
    "timeline": [
     {
-     "ts": "2026-12-31T00:13",
+     "ts": "2026-12-31T00:24",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T00:17",
+     "tool": "git",
+     "title": "업비트 비트코인 소액 실전 주문 유닛(기본 꺼짐)"
     },
     {
      "ts": "2026-12-30T18:36",
@@ -205,11 +210,6 @@
      "ts": "2026-12-30T03:15",
      "tool": "git",
      "title": "feat(org,run): 회의 확정 사실표(자료 빈칸으로 매수 미루기 방지)·실제 돈 알림 전용 줄 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-30T01:52",
-     "tool": "git",
-     "title": "feat(orders): 본사 직접 매수가 부서와 겹치는 종목(SPY)도 사게 하고 멈춤 풀기 명령 추가 — 콜드 감사 PASS"
     }
    ]
   },
@@ -2064,15 +2064,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T00:13",
+   "ts": "2026-12-31T00:24",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T00:23",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-31T00:13",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
+   "ts": "2026-12-31T00:17",
+   "tool": "git",
+   "title": "업비트 비트코인 소액 실전 주문 유닛(기본 꺼짐)",
    "project": "ai-securities"
   },
   {
@@ -2250,7 +2256,7 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-31T00:13",
+ "data_at": "2026-12-31T00:24",
  "active_projects": [
   "ai-academy",
   "ai-securities"
