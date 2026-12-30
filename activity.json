@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 0,
    "timeline": [
     {
-     "ts": "2026-12-30T20:19",
+     "ts": "2026-12-30T21:00",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     }
@@ -2136,7 +2136,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T20:19",
+   "ts": "2026-12-30T21:00",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "claude-env-tuning"
@@ -2310,6 +2310,8 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T20:19",
- "active_projects": []
+ "data_at": "2026-12-30T21:00",
+ "active_projects": [
+  "claude-env-tuning"
+ ]
 }
