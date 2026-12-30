@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-31T02:36",
+ "data_at": "2026-12-31T02:46",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -241,6 +241,11 @@
    "last_commit": "2026-12-29",
    "light": "green",
    "state_age": "1시간 이내"
+  },
+  "pc-doctor-1231": {
+   "id": "pc-doctor-1231",
+   "last_commit": "2026-12-10",
+   "light": "gray"
   },
   "pentagon-bot": {
    "id": "pentagon-bot",
