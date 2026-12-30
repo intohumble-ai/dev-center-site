@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T22:22",
+     "ts": "2026-12-30T22:32",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -72,14 +72,19 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 10,
-   "sessions_claude": 10,
+   "sessions": 11,
+   "sessions_claude": 11,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-28",
-   "active_now": false,
+   "last_day": "2026-12-30",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2026-12-30T22:32",
+     "tool": "claude",
+     "title": "PC 주치의 정기 점검 결과"
+    },
     {
      "ts": "2026-12-28T22:44",
      "tool": "claude",
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T20:01",
      "tool": "git",
      "title": "fix(cgv): 봇 취소가 시간초과·장부 쓰기 실패로 '사람 취소'로 오분류되던 경로 차단"
-    },
-    {
-     "ts": "2026-12-10T19:30",
-     "tool": "git",
-     "title": "fix(cgv): 하루 한도 셈에서 '사람이 취소한 표'만 제외 — 봇 자동취소는 계속 셈"
     }
    ]
   },
@@ -152,7 +152,7 @@
    "commits": 61,
    "timeline": [
     {
-     "ts": "2026-12-30T22:19",
+     "ts": "2026-12-30T22:32",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,13 +2120,19 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T22:22",
+   "ts": "2026-12-30T22:32",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
   },
   {
-   "ts": "2026-12-30T22:19",
+   "ts": "2026-12-30T22:32",
+   "tool": "claude",
+   "title": "PC 주치의 정기 점검 결과",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-30T22:32",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2300,9 +2306,10 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T22:22",
+ "data_at": "2026-12-30T22:32",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "ai-securities",
+  "cgv-bot"
  ]
 }
