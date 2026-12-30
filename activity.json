@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T02:16",
+     "ts": "2026-12-31T02:26",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -143,19 +143,14 @@
    ]
   },
   "ai-securities": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 64,
    "timeline": [
-    {
-     "ts": "2026-12-31T02:16",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
-    },
     {
      "ts": "2026-12-31T00:53",
      "tool": "git",
@@ -210,6 +205,11 @@
      "ts": "2026-12-30T03:41",
      "tool": "git",
      "title": "test(coin): 자유문 판정 허용 목록에 감사 근거 판정 줄 추가 — 전체 시험의 유일한 실패 수리"
+    },
+    {
+     "ts": "2026-12-30T03:39",
+     "tool": "git",
+     "title": "feat(coin): 코인 소액 실전 주문 유닛(바이낸스 선물, 건당 110·총 ▮▮, 1배·격리·롱) — 기본 꺼짐, 콜드 감사 PASS"
     }
    ]
   },
@@ -424,6 +424,22 @@
      "ts": "2026-09-24T15:52",
      "tool": "git",
      "title": "test(managed): 시도한 날 휴식 판정 금지 이중방어 박제"
+    }
+   ]
+  },
+  "claude-env-tuning": {
+   "sessions": 1,
+   "sessions_claude": 1,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-31",
+   "active_now": true,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-12-31T02:26",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
     }
    ]
   },
@@ -1888,10 +1904,15 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-11",
+   "last_day": "2026-12-31",
    "active_now": false,
-   "commits": 15,
+   "commits": 16,
    "timeline": [
+    {
+     "ts": "2026-12-31T02:26",
+     "tool": "git",
+     "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지"
+    },
     {
      "ts": "2026-12-11T01:42",
      "tool": "git",
@@ -1946,11 +1967,6 @@
      "ts": "2026-11-24T01:51",
      "tool": "git",
      "title": "fix(1124 감사 T2 팀B): 수량 청산·D-3 422 두 코드 미접수·주문 직후 재조회·자동 하향 폐지+질문 래치·상한 재알림"
-    },
-    {
-     "ts": "2026-09-25T13:39",
-     "tool": "git",
-     "title": "fix(RV-02B 콜드감사 P3-B·C·D): 읽기전용 회귀 테스트 + 롤백 순서(정지 후 관문) + 백업명 셸 안내"
     }
    ]
   },
@@ -2064,16 +2080,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T02:16",
+   "ts": "2026-12-31T02:26",
    "tool": "claude",
    "title": "tenx 증권사 현황",
-   "project": "ai-securities"
+   "project": "claude-env-tuning"
   },
   {
-   "ts": "2026-12-31T02:16",
+   "ts": "2026-12-31T02:26",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T02:26",
+   "tool": "git",
+   "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지",
+   "project": "sector-dca-bot"
   },
   {
    "ts": "2026-12-31T02:02",
@@ -2248,17 +2270,11 @@
    "tool": "git",
    "title": "test(coin): 자유문 판정 허용 목록에 감사 근거 판정 줄 추가 — 전체 시험의 유일한 실패 수리",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T03:39",
-   "tool": "git",
-   "title": "feat(coin): 코인 소액 실전 주문 유닛(바이낸스 선물, 건당 110·총 ▮▮, 1배·격리·롱) — 기본 꺼짐, 콜드 감사 PASS",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T02:16",
+ "data_at": "2026-12-31T02:26",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "claude-env-tuning"
  ]
 }
