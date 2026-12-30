@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T21:39",
+     "ts": "2026-12-30T22:12",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T21:39",
+   "ts": "2026-12-30T22:12",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
@@ -2300,6 +2300,8 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T21:39",
- "active_projects": []
+ "data_at": "2026-12-30T22:12",
+ "active_projects": [
+  "ai-academy"
+ ]
 }
