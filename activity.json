@@ -1,30 +1,19 @@
 {
  "projects": {
-  "claude-env-tuning": {
-   "sessions": 1,
-   "sessions_claude": 1,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-12-30",
-   "active_now": true,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-12-30T21:21",
-     "tool": "claude",
-     "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
-    }
-   ]
-  },
   "ai-academy": {
-   "sessions": 24,
-   "sessions_claude": 24,
+   "sessions": 25,
+   "sessions_claude": 25,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
+    {
+     "ts": "2026-12-30T21:31",
+     "tool": "claude",
+     "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
+    },
     {
      "ts": "2026-12-30T17:24",
      "tool": "git",
@@ -79,11 +68,6 @@
      "ts": "2026-12-30T17:03",
      "tool": "git",
      "title": "수업 메모 보충받기: 감사 인사 살리기·미리보기에 원장 전용 줄 표시·쓰는 중 아래 줄에서 열기 + 시험"
-    },
-    {
-     "ts": "2026-12-25T21:18",
-     "tool": "claude",
-     "title": "CGV 봇 듄 취소 금지 설정"
     }
    ]
   },
@@ -168,7 +152,7 @@
    "commits": 61,
    "timeline": [
     {
-     "ts": "2026-12-30T19:34",
+     "ts": "2026-12-30T21:24",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2136,13 +2120,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T21:21",
+   "ts": "2026-12-30T21:31",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "claude-env-tuning"
+   "project": "ai-academy"
   },
   {
-   "ts": "2026-12-30T19:34",
+   "ts": "2026-12-30T21:24",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2310,9 +2294,9 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T21:21",
+ "data_at": "2026-12-30T21:31",
  "active_projects": [
-  "ai-securities",
-  "claude-env-tuning"
+  "ai-academy",
+  "ai-securities"
  ]
 }
