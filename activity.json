@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T07:12",
+     "ts": "2026-12-31T07:19",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 67,
+   "commits": 71,
    "timeline": [
     {
-     "ts": "2026-12-31T07:12",
+     "ts": "2026-12-31T07:18",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T07:15",
+     "tool": "git",
+     "title": "fix(hq): 닫힌 장에서 한 평가의 현금은 쉬는 돈으로 세지 않음(월초 포함)"
+    },
+    {
+     "ts": "2026-12-31T07:15",
+     "tool": "git",
+     "title": "fix(hr): 팩트체크 무효가 많으면 새 규칙에서도 승진 없음"
     },
     {
      "ts": "2026-12-31T06:53",
@@ -200,16 +210,6 @@
      "ts": "2026-12-30T08:23",
      "tool": "git",
      "title": "feat(hq): 적립·나스닥 추세 운용부에 정지 지시 발행(AISEC_HQ_BRAKE_ONLY, 기본 꺼짐) + 대표 글 집계·이유 코드·멈춤"
-    },
-    {
-     "ts": "2026-12-30T07:10",
-     "tool": "git",
-     "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인"
-    },
-    {
-     "ts": "2026-12-30T06:18",
-     "tool": "git",
-     "title": "feat(hq): 본사·부서 합의 회의(이견이면 한 번 되묻고 부사장이 최종 결정)와 18:00 대표 글 1통, 회사 전체 표 — 콜드 감사 P"
     }
    ]
   },
@@ -2100,16 +2100,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T07:12",
+   "ts": "2026-12-31T07:19",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T07:18",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-31T07:12",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
+   "ts": "2026-12-31T07:15",
+   "tool": "git",
+   "title": "fix(hq): 닫힌 장에서 한 평가의 현금은 쉬는 돈으로 세지 않음(월초 포함)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T07:15",
+   "tool": "git",
+   "title": "fix(hr): 팩트체크 무효가 많으면 새 규칙에서도 승진 없음",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-31T06:53",
@@ -2284,21 +2296,9 @@
    "tool": "git",
    "title": "feat(hq): 본사·부서 합의 회의(이견이면 한 번 되묻고 부사장이 최종 결정)와 18:00 대표 글 1통, 회사 전체 표 — 콜드 감사 P",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T05:51",
-   "tool": "git",
-   "title": "wip: 합의 회의(감사 중) 위에서 작업",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T05:30",
-   "tool": "git",
-   "title": "fix(○○,ow): 부분 체결은 끝난 주문만 확정·장부 기록을 한 번에 저장, 본사 정지 읽기(기본 꺼짐) — 콜드 감사 PASS",
-   "project": "couple-dca-bot"
   }
  ],
- "data_at": "2026-12-31T07:12",
+ "data_at": "2026-12-31T07:19",
  "active_projects": [
   "ai-academy",
   "ai-securities"
