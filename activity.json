@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T03:44",
+     "ts": "2026-12-31T06:51",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -76,12 +76,12 @@
    "sessions_claude": 11,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-30",
-   "active_now": false,
+   "last_day": "2026-12-31",
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-30T23:30",
+     "ts": "2026-12-31T06:50",
      "tool": "claude",
      "title": "PC 주치의 정기 점검 결과"
     },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 64,
    "timeline": [
     {
-     "ts": "2026-12-31T06:17",
+     "ts": "2026-12-31T06:52",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -1926,7 +1926,7 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": false,
-   "commits": 16,
+   "commits": 15,
    "timeline": [
     {
      "ts": "2026-12-31T02:26",
@@ -2100,16 +2100,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T06:17",
+   "ts": "2026-12-31T06:52",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-31T03:44",
+   "ts": "2026-12-31T06:51",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T06:50",
+   "tool": "claude",
+   "title": "PC 주치의 정기 점검 결과",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-31T02:26",
@@ -2182,12 +2188,6 @@
    "tool": "git",
    "title": "개별 메모가 빈 아이는 결석으로 보고 수업 후 피드백을 만들지도 보내지도 않는다 · 폰 화면이 저절로 끌려가지 않게(감사 지적 반영)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T23:30",
-   "tool": "claude",
-   "title": "PC 주치의 정기 점검 결과",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-30T22:59",
@@ -2292,6 +2292,10 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T06:17",
- "active_projects": []
+ "data_at": "2026-12-31T06:52",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
+ ]
 }
