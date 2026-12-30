@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-30T15:45",
+ "data_at": "2026-12-30T15:55",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -54,8 +54,8 @@
   },
   "claude-auto-resume": {
    "id": "claude-auto-resume",
-   "service": "failed",
-   "light": "red"
+   "service": "active",
+   "light": "green"
   },
   "claude-env-tuning": {
    "id": "claude-env-tuning",
@@ -161,7 +161,7 @@
   },
   "fleet-data": {
    "id": "fleet-data",
-   "last_commit": "2026-12-24",
+   "last_commit": "2026-12-30",
    "light": "gray",
    "state_age": "1시간 이내"
   },
@@ -231,9 +231,9 @@
   },
   "ops-scripts": {
    "id": "ops-scripts",
-   "service": "inactive",
+   "service": "active",
    "last_commit": null,
-   "light": "gray"
+   "light": "green"
   },
   "palantir-center": {
    "id": "palantir-center",
