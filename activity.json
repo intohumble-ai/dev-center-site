@@ -1,12 +1,12 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 27,
-   "sessions_claude": 27,
+   "sessions": 25,
+   "sessions_claude": 25,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-30",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 58,
    "timeline": [
     {
-     "ts": "2026-12-30T10:27",
+     "ts": "2026-12-30T10:36",
      "tool": "claude",
      "title": "work4 바이브코딩 원클릭 설치파일"
     },
@@ -285,8 +285,8 @@
    ]
   },
   "palantir-center": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 1,
+   "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-29",
@@ -312,11 +312,6 @@
      "ts": "2026-12-04T18:24",
      "tool": "git",
      "title": "fleet: 올웨더 은퇴·펜타곤 정리(킬스위치, 봉투 81.99) — 12/4 사용자 결정"
-    },
-    {
-     "ts": "2026-11-28T18:11",
-     "tool": "claude",
-     "title": "봇 함대 심박 끊김 경보"
     },
     {
      "ts": "2026-11-24T06:31",
@@ -352,6 +347,11 @@
      "ts": "2026-11-10T21:25",
      "tool": "git",
      "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-10-02T13:53",
+     "tool": "git",
+     "title": "feat(cgv): 판매중(호가) 배지·판매완료/되돌리기 버튼(/cgv/sold, /cgv/unsold)"
     }
    ]
   },
@@ -2120,7 +2120,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T10:27",
+   "ts": "2026-12-30T10:36",
    "tool": "claude",
    "title": "work4 바이브코딩 원클릭 설치파일",
    "project": "ai-securities"
@@ -2318,10 +2318,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-30T10:27",
+ "data_at": "2026-12-30T10:36",
  "active_projects": [
-  "ai-academy",
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
