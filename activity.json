@@ -10,7 +10,7 @@
    "commits": 0,
    "timeline": [
     {
-     "ts": "2026-12-30T17:33",
+     "ts": "2026-12-30T17:48",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     }
@@ -168,7 +168,7 @@
    "commits": 59,
    "timeline": [
     {
-     "ts": "2026-12-30T17:32",
+     "ts": "2026-12-30T17:45",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2136,13 +2136,13 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T17:33",
+   "ts": "2026-12-30T17:48",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "claude-env-tuning"
   },
   {
-   "ts": "2026-12-30T17:32",
+   "ts": "2026-12-30T17:45",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2310,7 +2310,7 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T17:33",
+ "data_at": "2026-12-30T17:48",
  "active_projects": [
   "ai-securities",
   "claude-env-tuning"
