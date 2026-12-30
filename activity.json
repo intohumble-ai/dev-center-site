@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T06:51",
+     "ts": "2026-12-31T06:58",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 64,
+   "commits": 67,
    "timeline": [
     {
-     "ts": "2026-12-31T06:52",
+     "ts": "2026-12-31T06:54",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T06:53",
+     "tool": "git",
+     "title": "feat(hq): 부서 간 달러 이동 1단계 — 계산과 기록만(기본 꺼짐)"
+    },
+    {
+     "ts": "2026-12-31T06:53",
+     "tool": "git",
+     "title": "feat(hr): 직원 실력 단계(관찰·경고·대기발령)와 옛 강등 제안 끄기 스위치(기본 꺼짐)"
     },
     {
      "ts": "2026-12-31T00:53",
@@ -200,16 +210,6 @@
      "ts": "2026-12-30T06:18",
      "tool": "git",
      "title": "feat(hq): 본사·부서 합의 회의(이견이면 한 번 되묻고 부사장이 최종 결정)와 18:00 대표 글 1통, 회사 전체 표 — 콜드 감사 P"
-    },
-    {
-     "ts": "2026-12-30T05:51",
-     "tool": "git",
-     "title": "wip: 합의 회의(감사 중) 위에서 작업"
-    },
-    {
-     "ts": "2026-12-30T03:41",
-     "tool": "git",
-     "title": "test(coin): 자유문 판정 허용 목록에 감사 근거 판정 줄 추가 — 전체 시험의 유일한 실패 수리"
     }
    ]
   },
@@ -2100,16 +2100,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T06:52",
+   "ts": "2026-12-31T06:58",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T06:54",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-31T06:51",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
+   "ts": "2026-12-31T06:53",
+   "tool": "git",
+   "title": "feat(hq): 부서 간 달러 이동 1단계 — 계산과 기록만(기본 꺼짐)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T06:53",
+   "tool": "git",
+   "title": "feat(hr): 직원 실력 단계(관찰·경고·대기발령)와 옛 강등 제안 끄기 스위치(기본 꺼짐)",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-31T06:50",
@@ -2284,15 +2296,9 @@
    "tool": "git",
    "title": "fix(○○,ow): 부분 체결은 끝난 주문만 확정·장부 기록을 한 번에 저장, 본사 정지 읽기(기본 꺼짐) — 콜드 감사 PASS",
    "project": "couple-dca-bot"
-  },
-  {
-   "ts": "2026-12-30T03:41",
-   "tool": "git",
-   "title": "test(coin): 자유문 판정 허용 목록에 감사 근거 판정 줄 추가 — 전체 시험의 유일한 실패 수리",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T06:52",
+ "data_at": "2026-12-31T06:58",
  "active_projects": [
   "ai-academy",
   "ai-securities",
