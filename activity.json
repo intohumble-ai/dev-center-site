@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T15:32",
+     "ts": "2026-12-30T15:45",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-28",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 58,
    "timeline": [
     {
-     "ts": "2026-12-30T15:34",
+     "ts": "2026-12-30T15:39",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -213,75 +213,74 @@
     }
    ]
   },
-  "toss-stock-bot": {
+  "toss-marketing-center": {
    "sessions": 4,
-   "sessions_claude": 4,
-   "sessions_codex": 0,
-   "automated": 0,
+   "sessions_claude": 2,
+   "sessions_codex": 2,
+   "automated": 1,
    "last_day": "2026-12-30",
    "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-30T15:35",
+     "ts": "2026-12-30T15:43",
      "tool": "claude",
      "title": "1TB 외장하드 작업 파일 이전"
     },
     {
-     "ts": "2026-12-22T23:11",
+     "ts": "2026-11-30T23:41",
      "tool": "claude",
-     "title": "ai학원",
-     "count": 2
+     "title": "PC 이전 후 IP 변경 대상 서비스"
     },
     {
-     "ts": "2026-12-19T02:39",
-     "tool": "claude",
-     "title": "AI학원 TV 대시보드 화면 구성"
+     "ts": "2026-10-15T13:29",
+     "tool": "codex",
+     "title": "새 Local Edge 연결 확인"
     },
     {
-     "ts": "2026-11-24T02:26",
+     "ts": "2026-10-14T17:40",
+     "tool": "codex",
+     "title": "Edge 탭 목록 읽기"
+    },
+    {
+     "ts": "2026-10-10T15:22",
      "tool": "git",
-     "title": "test(managed): ④ 묵은 관측 회귀 테스트를 현재 시각 기준으로(뮤테이션 생존 수리)"
+     "title": "deal_page disclosure fail-closed; pin reused threads_verdict link to the product"
     },
     {
-     "ts": "2026-11-24T02:25",
+     "ts": "2026-10-10T15:08",
      "tool": "git",
-     "title": "fix(managed): 재감사 후속 — ④ 묵은 관측 판정 금지(UNKNOWN), 재질문 08:50 이후, DRY 가격 7일 상한, 회귀 테스"
+     "title": "sado-link: cold-audit fixes — product_id 7-day rule, toss host detection, bulk w"
     },
     {
-     "ts": "2026-11-24T02:09",
+     "ts": "2026-10-10T14:30",
      "tool": "git",
-     "title": "fix(managed): 콜드감사 반영 — 출금 질문 장치 오탐·맹점·이중기록·영구보류 수리"
+     "title": "sado-link: arbiter spacing 30 via config; Threads link reply issues its own tagg"
     },
     {
-     "ts": "2026-11-24T01:26",
+     "ts": "2026-10-10T14:15",
      "tool": "git",
-     "title": "feat(managed): 출금 질문 장치(D)·삼중대사 현금④/UNKNOWN·캔들결측 평가 폴백·매수가능 min (T1 §5·P2-7·P2-8"
+     "title": "sado-link: home 🟢 sharelink auto-issue + 🟢 verdict link reply + user's post form"
     },
     {
-     "ts": "2026-11-24T01:13",
+     "ts": "2026-10-10T12:23",
      "tool": "git",
-     "title": "fix(perf): 사용자 출금(OWNER_WITHDRAWAL)을 외부 현금흐름으로 + 흐름 시각 매핑 (T1 P1-2·P2-1·P2-3)"
+     "title": "home: gate recent verdict changes too; align peer-evidence fixtures; E2E gate te"
     },
     {
-     "ts": "2026-11-10T21:25",
+     "ts": "2026-10-10T12:09",
      "tool": "git",
-     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+     "title": "home picks: apply the verified-comparison allowlist (fail-closed)"
     },
     {
-     "ts": "2026-09-24T16:10",
+     "ts": "2026-10-10T11:41",
      "tool": "git",
-     "title": "test(managed): 재정지·재해제 시 휴식 표식 해제 박제(5차 감사 P3-1)"
+     "title": "Thumbnails: tolerate a bad blocklist, follow the newest observation, worker URL "
     },
     {
-     "ts": "2026-09-24T16:01",
+     "ts": "2026-10-10T11:20",
      "tool": "git",
-     "title": "test(managed): STARTED 성적표 ERROR 표기 단언 보강"
-    },
-    {
-     "ts": "2026-09-24T16:01",
-     "tool": "git",
-     "title": "fix(managed): 4차 재감사 — 시작 후 중단된 사이클은 ERROR, 재기동 뒤 일시정지 해제 인식, 문구·늦은실행 보정"
+     "title": "Home/verdict payload: optional thumbnail_url (Toss image URL or null)"
     }
    ]
   },
@@ -424,6 +423,78 @@
      "ts": "2026-10-02T13:53",
      "tool": "git",
      "title": "feat(cgv): 판매중(호가) 배지·판매완료/되돌리기 버튼(/cgv/sold, /cgv/unsold)"
+    }
+   ]
+  },
+  "toss-stock-bot": {
+   "sessions": 3,
+   "sessions_claude": 3,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-22",
+   "active_now": false,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-12-22T23:11",
+     "tool": "claude",
+     "title": "ai학원",
+     "count": 2
+    },
+    {
+     "ts": "2026-12-19T02:39",
+     "tool": "claude",
+     "title": "AI학원 TV 대시보드 화면 구성"
+    },
+    {
+     "ts": "2026-11-24T02:26",
+     "tool": "git",
+     "title": "test(managed): ④ 묵은 관측 회귀 테스트를 현재 시각 기준으로(뮤테이션 생존 수리)"
+    },
+    {
+     "ts": "2026-11-24T02:25",
+     "tool": "git",
+     "title": "fix(managed): 재감사 후속 — ④ 묵은 관측 판정 금지(UNKNOWN), 재질문 08:50 이후, DRY 가격 7일 상한, 회귀 테스"
+    },
+    {
+     "ts": "2026-11-24T02:09",
+     "tool": "git",
+     "title": "fix(managed): 콜드감사 반영 — 출금 질문 장치 오탐·맹점·이중기록·영구보류 수리"
+    },
+    {
+     "ts": "2026-11-24T01:26",
+     "tool": "git",
+     "title": "feat(managed): 출금 질문 장치(D)·삼중대사 현금④/UNKNOWN·캔들결측 평가 폴백·매수가능 min (T1 §5·P2-7·P2-8"
+    },
+    {
+     "ts": "2026-11-24T01:13",
+     "tool": "git",
+     "title": "fix(perf): 사용자 출금(OWNER_WITHDRAWAL)을 외부 현금흐름으로 + 흐름 시각 매핑 (T1 P1-2·P2-1·P2-3)"
+    },
+    {
+     "ts": "2026-11-10T21:25",
+     "tool": "git",
+     "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-09-24T16:10",
+     "tool": "git",
+     "title": "test(managed): 재정지·재해제 시 휴식 표식 해제 박제(5차 감사 P3-1)"
+    },
+    {
+     "ts": "2026-09-24T16:01",
+     "tool": "git",
+     "title": "test(managed): STARTED 성적표 ERROR 표기 단언 보강"
+    },
+    {
+     "ts": "2026-09-24T16:01",
+     "tool": "git",
+     "title": "fix(managed): 4차 재감사 — 시작 후 중단된 사이클은 ERROR, 재기동 뒤 일시정지 해제 인식, 문구·늦은실행 보정"
+    },
+    {
+     "ts": "2026-09-24T15:52",
+     "tool": "git",
+     "title": "test(managed): 시도한 날 휴식 판정 금지 이중방어 박제"
     }
    ]
   },
@@ -602,77 +673,6 @@
      "ts": "2026-09-24T14:48",
      "tool": "git",
      "title": "feat(maint): SPRINT0 A1 — tp1 선기록 오염 포지션용 봇 소유 유지보수 경로(기본 dry-run)"
-    }
-   ]
-  },
-  "toss-marketing-center": {
-   "sessions": 3,
-   "sessions_claude": 1,
-   "sessions_codex": 2,
-   "automated": 1,
-   "last_day": "2026-11-30",
-   "active_now": false,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-11-30T23:41",
-     "tool": "claude",
-     "title": "PC 이전 후 IP 변경 대상 서비스"
-    },
-    {
-     "ts": "2026-10-15T13:29",
-     "tool": "codex",
-     "title": "새 Local Edge 연결 확인"
-    },
-    {
-     "ts": "2026-10-14T17:40",
-     "tool": "codex",
-     "title": "Edge 탭 목록 읽기"
-    },
-    {
-     "ts": "2026-10-10T15:22",
-     "tool": "git",
-     "title": "deal_page disclosure fail-closed; pin reused threads_verdict link to the product"
-    },
-    {
-     "ts": "2026-10-10T15:08",
-     "tool": "git",
-     "title": "sado-link: cold-audit fixes — product_id 7-day rule, toss host detection, bulk w"
-    },
-    {
-     "ts": "2026-10-10T14:30",
-     "tool": "git",
-     "title": "sado-link: arbiter spacing 30 via config; Threads link reply issues its own tagg"
-    },
-    {
-     "ts": "2026-10-10T14:15",
-     "tool": "git",
-     "title": "sado-link: home 🟢 sharelink auto-issue + 🟢 verdict link reply + user's post form"
-    },
-    {
-     "ts": "2026-10-10T12:23",
-     "tool": "git",
-     "title": "home: gate recent verdict changes too; align peer-evidence fixtures; E2E gate te"
-    },
-    {
-     "ts": "2026-10-10T12:09",
-     "tool": "git",
-     "title": "home picks: apply the verified-comparison allowlist (fail-closed)"
-    },
-    {
-     "ts": "2026-10-10T11:41",
-     "tool": "git",
-     "title": "Thumbnails: tolerate a bad blocklist, follow the newest observation, worker URL "
-    },
-    {
-     "ts": "2026-10-10T11:20",
-     "tool": "git",
-     "title": "Home/verdict payload: optional thumbnail_url (Toss image URL or null)"
-    },
-    {
-     "ts": "2026-10-10T11:02",
-     "tool": "git",
-     "title": "fix(ask): 물티슈 /ask peers from 33669 (human wipes), not 20353 (pet wipes)"
     }
    ]
   },
@@ -2120,22 +2120,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T15:35",
-   "tool": "claude",
-   "title": "1TB 외장하드 작업 파일 이전",
-   "project": "toss-stock-bot"
-  },
-  {
-   "ts": "2026-12-30T15:34",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T15:32",
+   "ts": "2026-12-30T15:45",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-30T15:43",
+   "tool": "claude",
+   "title": "1TB 외장하드 작업 파일 이전",
+   "project": "toss-marketing-center"
+  },
+  {
+   "ts": "2026-12-30T15:39",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-30T08:23",
@@ -2294,11 +2294,10 @@
    "project": "couple-dca-bot"
   }
  ],
- "data_at": "2026-12-30T15:35",
+ "data_at": "2026-12-30T15:45",
  "active_projects": [
   "ai-academy",
   "ai-securities",
-  "cgv-bot",
-  "toss-stock-bot"
+  "toss-marketing-center"
  ]
 }
