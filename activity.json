@@ -10,9 +10,14 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-30T22:12",
+     "ts": "2026-12-30T22:22",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
+    },
+    {
+     "ts": "2026-12-30T22:16",
+     "tool": "git",
+     "title": "수업 메모 GPT 채우기: 뜻이 같은 말(뜨겁게=열정적으로, 재밌게=즐겁게, 이뻐=예뻐)은 살리고 난이도 상·중·하가 바뀌면 막는다"
     },
     {
      "ts": "2026-12-30T21:35",
@@ -63,11 +68,6 @@
      "ts": "2026-12-30T17:12",
      "tool": "git",
      "title": "test: 방 찾기 때도 쓰는 중이면 멈춤"
-    },
-    {
-     "ts": "2026-12-30T17:11",
-     "tool": "git",
-     "title": "test: 방 찾기 대기 줄 바뀐 글자 맞춤"
     }
    ]
   },
@@ -148,11 +148,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-30",
-   "active_now": false,
+   "active_now": true,
    "commits": 61,
    "timeline": [
     {
-     "ts": "2026-12-30T21:24",
+     "ts": "2026-12-30T22:19",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2120,9 +2120,21 @@
  },
  "feed": [
   {
-   "ts": "2026-12-30T22:12",
+   "ts": "2026-12-30T22:22",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-30T22:19",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-30T22:16",
+   "tool": "git",
+   "title": "수업 메모 GPT 채우기: 뜻이 같은 말(뜨겁게=열정적으로, 재밌게=즐겁게, 이뻐=예뻐)은 살리고 난이도 상·중·하가 바뀌면 막는다",
    "project": "ai-academy"
   },
   {
@@ -2148,12 +2160,6 @@
    "tool": "git",
    "title": "수업 메모 GPT 채우기: 뜻이 같은 말(맞췄=맞혔·재차=다시 한번·상당히=무척)로 버려지던 아이별 글을 살린다",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T21:24",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
   },
   {
    "ts": "2026-12-30T21:19",
@@ -2207,12 +2213,6 @@
    "ts": "2026-12-30T17:11",
    "tool": "git",
    "title": "test: 방 찾기 대기 줄 바뀐 글자 맞춤",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T17:11",
-   "tool": "git",
-   "title": "학생 방 찾기: 맨 위 방이 늦게 뜨면 처음부터 다시 보기 · 학부모 발송 경로 불변 시험(감사 P1)",
    "project": "ai-academy"
   },
   {
@@ -2300,8 +2300,9 @@
    "project": "palantir-center"
   }
  ],
- "data_at": "2026-12-30T22:12",
+ "data_at": "2026-12-30T22:22",
  "active_projects": [
-  "ai-academy"
+  "ai-academy",
+  "ai-securities"
  ]
 }
