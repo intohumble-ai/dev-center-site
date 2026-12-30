@@ -1,5 +1,5 @@
 {
- "data_at": "2026-12-30T16:26",
+ "data_at": "2026-12-30T16:35",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -54,8 +54,8 @@
   },
   "claude-auto-resume": {
    "id": "claude-auto-resume",
-   "service": "failed",
-   "light": "red"
+   "service": "active",
+   "light": "green"
   },
   "claude-env-tuning": {
    "id": "claude-env-tuning",
