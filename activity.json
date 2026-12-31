@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 92,
+   "commits": 93,
    "timeline": [
     {
-     "ts": "2027-01-01T05:11",
+     "ts": "2027-01-01T05:17",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T05:17",
+     "tool": "git",
+     "title": "코인 감사 지적 수리: 새 손절가 전달, 방향 전환 중 나가기 유지, 옛 대기 줄 대체, 종목 이름·숫자 오타"
     },
     {
      "ts": "2027-01-01T05:07",
@@ -205,11 +210,6 @@
      "ts": "2026-12-31T16:55",
      "tool": "git",
      "title": "달라진 것이 없으면 2층 낮 회의·복기를 부르지 않음(스위치 AISEC_QUIET, 기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T15:19",
-     "tool": "git",
-     "title": "매일 아침 하루 보고서(PDF)를 텔레그램으로 보냄(스위치 AISEC_DAILY_REPORT, 기본 꺼짐)"
     }
    ]
   },
@@ -2100,9 +2100,15 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T05:11",
+   "ts": "2027-01-01T05:17",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:17",
+   "tool": "git",
+   "title": "코인 감사 지적 수리: 새 손절가 전달, 방향 전환 중 나가기 유지, 옛 대기 줄 대체, 종목 이름·숫자 오타",
    "project": "ai-securities"
   },
   {
@@ -2326,16 +2332,11 @@
    "tool": "git",
    "title": "폰 글 칸 높이 고정: 주소창이 접히고 펴질 때 카드가 수백 px 밀리던 것 · 칸 끝에서 화면이 이어서 굴러감",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T00:17",
-   "tool": "git",
-   "title": "업비트 비트코인 소액 실전 주문 유닛(기본 꺼짐)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T05:11",
+ "data_at": "2027-01-01T05:17",
  "active_projects": [
+  "ai-academy",
   "ai-securities"
  ]
 }
