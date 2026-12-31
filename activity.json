@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T14:01",
+     "ts": "2026-12-31T14:11",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 76,
+   "commits": 78,
    "timeline": [
     {
-     "ts": "2026-12-31T14:01",
+     "ts": "2026-12-31T14:09",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T14:09",
+     "tool": "git",
+     "title": "Merge score-1231"
+    },
+    {
+     "ts": "2026-12-31T14:09",
+     "tool": "git",
+     "title": "부서 공통 SPY 성적표(토요일 발송 때)와 예측 비교 기준 자료(스위치 AISEC_SPY_SCORE·AISEC_REL_FACTS, 기본 꺼짐)"
     },
     {
      "ts": "2026-12-31T13:17",
@@ -200,16 +210,6 @@
      "ts": "2026-12-31T06:53",
      "tool": "git",
      "title": "feat(hq): 부서 간 달러 이동 1단계 — 계산과 기록만(기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T00:53",
-     "tool": "git",
-     "title": "전 직원 오답 복기 제도(AISEC_WRONGNOTE, 기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T00:52",
-     "tool": "git",
-     "title": "fix(hq): 본사 매수 여유 계산에서 적립 운용부 몫을 두 번 빼던 것 수리 — 콜드 감사 PASS"
     }
    ]
   },
@@ -2100,16 +2100,28 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T14:01",
+   "ts": "2026-12-31T14:11",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T14:09",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2026-12-31T14:01",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
+   "ts": "2026-12-31T14:09",
+   "tool": "git",
+   "title": "Merge score-1231",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T14:09",
+   "tool": "git",
+   "title": "부서 공통 SPY 성적표(토요일 발송 때)와 예측 비교 기준 자료(스위치 AISEC_SPY_SCORE·AISEC_REL_FACTS, 기본 꺼짐)",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-31T13:17",
@@ -2310,7 +2322,7 @@
    "project": "fleet-data"
   }
  ],
- "data_at": "2026-12-31T14:01",
+ "data_at": "2026-12-31T14:11",
  "active_projects": [
   "ai-academy",
   "ai-securities"
