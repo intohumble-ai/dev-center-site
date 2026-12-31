@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T17:42",
+     "ts": "2026-12-31T18:15",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -143,19 +143,14 @@
    ]
   },
   "ai-securities": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 84,
    "timeline": [
-    {
-     "ts": "2026-12-31T17:52",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
-    },
     {
      "ts": "2026-12-31T17:34",
      "tool": "git",
@@ -210,6 +205,11 @@
      "ts": "2026-12-31T13:17",
      "tool": "git",
      "title": "차트 수습 1명: 실적·공시·뉴스만 보고 비교만(스위치 AISEC_TRAINEE, 기본 꺼짐)"
+    },
+    {
+     "ts": "2026-12-31T13:17",
+     "tool": "git",
+     "title": "관리 풀 회의: 위험 담당이 덧붙인 다른 종목 번호만 빼고 검토는 살림(12-25~31 결론 12건 중 10건 무효)"
     }
    ]
   },
@@ -424,6 +424,22 @@
      "ts": "2026-09-24T15:52",
      "tool": "git",
      "title": "test(managed): 시도한 날 휴식 판정 금지 이중방어 박제"
+    }
+   ]
+  },
+  "claude-env-tuning": {
+   "sessions": 1,
+   "sessions_claude": 1,
+   "sessions_codex": 0,
+   "automated": 0,
+   "last_day": "2026-12-31",
+   "active_now": true,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-12-31T18:12",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
     }
    ]
   },
@@ -2100,16 +2116,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T17:52",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T17:42",
+   "ts": "2026-12-31T18:15",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T18:12",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "claude-env-tuning"
   },
   {
    "ts": "2026-12-31T17:34",
@@ -2334,9 +2350,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-31T17:52",
+ "data_at": "2026-12-31T18:15",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "claude-env-tuning"
  ]
 }
