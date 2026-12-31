@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -149,12 +149,27 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 94,
+   "commits": 97,
    "timeline": [
     {
-     "ts": "2027-01-01T05:40",
+     "ts": "2027-01-01T05:50",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T05:47",
+     "tool": "git",
+     "title": "업비트 감사 기록(1/1)"
+    },
+    {
+     "ts": "2027-01-01T05:46",
+     "tool": "git",
+     "title": "Merge coinrisk-0101 (감사 합격본)"
+    },
+    {
+     "ts": "2027-01-01T05:42",
+     "tool": "git",
+     "title": "1층 감사 지적 수리: 팔기로 한 결정이 사라지지 않게, 중복 줄·틀린 손절가 거르기, 매도 이유를 정확히"
     },
     {
      "ts": "2027-01-01T05:36",
@@ -194,22 +209,7 @@
     {
      "ts": "2027-01-01T04:49",
      "tool": "git",
-     "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐"
-    },
-    {
-     "ts": "2027-01-01T04:49",
-     "tool": "git",
      "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음"
-    },
-    {
-     "ts": "2027-01-01T04:44",
-     "tool": "git",
-     "title": "SPY 늘리기는 대표가 정한 하루 ▮% 로(크기 공식이 0달러로 만들던 것), 본사 매도 알림에 이유 — 스위치 AISEC_SPY_PACE 기본"
-    },
-    {
-     "ts": "2026-12-31T17:34",
-     "tool": "git",
-     "title": "매수 속도 가상 비교: 회의 의견대로 샀다면 어땠을지 가짜 계좌로만 기록(스위치 AISEC_PACE_SHADOW, 기본 꺼짐, 마이그 1148)"
     }
    ]
   },
@@ -2100,9 +2100,27 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T05:40",
+   "ts": "2027-01-01T05:50",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:47",
+   "tool": "git",
+   "title": "업비트 감사 기록(1/1)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:46",
+   "tool": "git",
+   "title": "Merge coinrisk-0101 (감사 합격본)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:42",
+   "tool": "git",
+   "title": "1층 감사 지적 수리: 팔기로 한 결정이 사라지지 않게, 중복 줄·틀린 손절가 거르기, 매도 이유를 정확히",
    "project": "ai-securities"
   },
   {
@@ -2162,13 +2180,13 @@
   {
    "ts": "2027-01-01T04:49",
    "tool": "git",
-   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
+   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
    "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T04:49",
    "tool": "git",
-   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
+   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
    "project": "ai-securities"
   },
   {
@@ -2314,28 +2332,11 @@
    "tool": "git",
    "title": "시험: 피드백 카톡 시험 자료에 개별 메모, 지운 코멘트 경우 보강",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T01:04",
-   "tool": "git",
-   "title": "메모 판정은 저장된 초안으로(코멘트가 만들어졌다 지워졌는지) · 문서가 짧아질 때 맨 위로 튀지 않게, 읽던 카드를 기준으로",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T00:53",
-   "tool": "git",
-   "title": "전 직원 오답 복기 제도(AISEC_WRONGNOTE, 기본 꺼짐)",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T00:52",
-   "tool": "git",
-   "title": "fix(hq): 본사 매수 여유 계산에서 적립 운용부 몫을 두 번 빼던 것 수리 — 콜드 감사 PASS",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T05:40",
+ "data_at": "2027-01-01T05:50",
  "active_projects": [
-  "ai-securities"
+  "ai-securities",
+  "cgv-bot"
  ]
 }
