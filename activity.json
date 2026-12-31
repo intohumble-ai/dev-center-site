@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 93,
+   "commits": 94,
    "timeline": [
     {
-     "ts": "2027-01-01T05:30",
+     "ts": "2027-01-01T05:40",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T05:36",
+     "tool": "git",
+     "title": "코인 재감사 지적 수리: 손절 칸 오타 거르기, 못 읽은 비중을 정리로 적지 않기, 적용 못 한 줄이기 메모"
     },
     {
      "ts": "2027-01-01T05:17",
@@ -205,11 +210,6 @@
      "ts": "2026-12-31T17:34",
      "tool": "git",
      "title": "매수 속도 가상 비교: 회의 의견대로 샀다면 어땠을지 가짜 계좌로만 기록(스위치 AISEC_PACE_SHADOW, 기본 꺼짐, 마이그 1148)"
-    },
-    {
-     "ts": "2026-12-31T16:55",
-     "tool": "git",
-     "title": "달라진 것이 없으면 2층 낮 회의·복기를 부르지 않음(스위치 AISEC_QUIET, 기본 꺼짐)"
     }
    ]
   },
@@ -610,10 +610,15 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 8,
-   "last_day": "2026-12-31",
+   "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 15,
+   "commits": 16,
    "timeline": [
+    {
+     "ts": "2027-01-01T05:32",
+     "tool": "git",
+     "title": "개인 생활 관련 작업"
+    },
     {
      "ts": "2026-12-31T02:26",
      "tool": "git",
@@ -668,11 +673,6 @@
      "ts": "2026-11-24T02:39",
      "tool": "git",
      "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
-    },
-    {
-     "ts": "2026-11-24T01:51",
-     "tool": "git",
-     "title": "fix(1124 감사 T2 팀B): 수량 청산·D-3 422 두 코드 미접수·주문 직후 재조회·자동 하향 폐지+질문 래치·상한 재알림"
     }
    ]
   },
@@ -1766,10 +1766,15 @@
    "sessions_claude": 0,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-11",
+   "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 15,
+   "commits": 16,
    "timeline": [
+    {
+     "ts": "2027-01-01T05:32",
+     "tool": "git",
+     "title": "개인 생활 관련 작업"
+    },
     {
      "ts": "2026-12-11T01:42",
      "tool": "git",
@@ -1824,11 +1829,6 @@
      "ts": "2026-12-04T20:14",
      "tool": "git",
      "title": "fix(1204 churn 3차 감사): buy-only 면 F4 시작 예산을 ▮% 목표현금 기준으로 — 미확정 청산 대금 매수가 예비금을 헐지"
-    },
-    {
-     "ts": "2026-12-04T19:44",
-     "tool": "git",
-     "title": "docs(1204 churn 재감사): 검증 증거 3차"
     }
    ]
   },
@@ -2100,10 +2100,28 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T05:30",
+   "ts": "2027-01-01T05:40",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:36",
+   "tool": "git",
+   "title": "코인 재감사 지적 수리: 손절 칸 오타 거르기, 못 읽은 비중을 정리로 적지 않기, 적용 못 한 줄이기 메모",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:32",
+   "tool": "git",
+   "title": "개인 생활 관련 작업",
+   "project": "picks-dca-bot"
+  },
+  {
+   "ts": "2027-01-01T05:32",
+   "tool": "git",
+   "title": "개인 생활 관련 작업",
+   "project": "sector-dca-bot"
   },
   {
    "ts": "2027-01-01T05:17",
@@ -2314,29 +2332,10 @@
    "tool": "git",
    "title": "fix(hq): 본사 매수 여유 계산에서 적립 운용부 몫을 두 번 빼던 것 수리 — 콜드 감사 PASS",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T00:51",
-   "tool": "git",
-   "title": "메모 판정: 코멘트로 안 넘어가는 칸에 원장이 적은 것만(지운 코멘트·매쓰플랫 자동 줄 제외, 나중 결석이 이김) · 누른 직후에는 화면 자리를",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T00:45",
-   "tool": "git",
-   "title": "개별 메모 없음 = 결석: 서버도 거르고, 지각·점수·자료·🔒만 적은 아이는 빼지 않는다 · 위 카드가 접혀도 보던 자리 유지(아이폰)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T00:23",
-   "tool": "git",
-   "title": "폰 글 칸 높이 고정: 주소창이 접히고 펴질 때 카드가 수백 px 밀리던 것 · 칸 끝에서 화면이 이어서 굴러감",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T05:30",
+ "data_at": "2027-01-01T05:40",
  "active_projects": [
-  "ai-academy",
   "ai-securities"
  ]
 }
