@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -143,14 +143,34 @@
    ]
   },
   "ai-securities": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-31",
-   "active_now": false,
-   "commits": 84,
+   "last_day": "2027-01-01",
+   "active_now": true,
+   "commits": 87,
    "timeline": [
+    {
+     "ts": "2027-01-01T04:50",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T04:49",
+     "tool": "git",
+     "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐"
+    },
+    {
+     "ts": "2027-01-01T04:49",
+     "tool": "git",
+     "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음"
+    },
+    {
+     "ts": "2027-01-01T04:44",
+     "tool": "git",
+     "title": "SPY 늘리기는 대표가 정한 하루 ▮% 로(크기 공식이 0달러로 만들던 것), 본사 매도 알림에 이유 — 스위치 AISEC_SPY_PACE 기본"
+    },
     {
      "ts": "2026-12-31T17:34",
      "tool": "git",
@@ -190,26 +210,6 @@
      "ts": "2026-12-31T14:09",
      "tool": "git",
      "title": "부서 공통 SPY 성적표(토요일 발송 때)와 예측 비교 기준 자료(스위치 AISEC_SPY_SCORE·AISEC_REL_FACTS, 기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T13:17",
-     "tool": "git",
-     "title": "Merge trainee-1231"
-    },
-    {
-     "ts": "2026-12-31T13:17",
-     "tool": "git",
-     "title": "Merge fix/poolcite-1231"
-    },
-    {
-     "ts": "2026-12-31T13:17",
-     "tool": "git",
-     "title": "차트 수습 1명: 실적·공시·뉴스만 보고 비교만(스위치 AISEC_TRAINEE, 기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T13:17",
-     "tool": "git",
-     "title": "관리 풀 회의: 위험 담당이 덧붙인 다른 종목 번호만 빼고 검토는 살림(12-25~31 결론 12건 중 10건 무효)"
     }
    ]
   },
@@ -427,77 +427,6 @@
     }
    ]
   },
-  "sector-dca-bot": {
-   "sessions": 1,
-   "sessions_claude": 1,
-   "sessions_codex": 0,
-   "automated": 4,
-   "last_day": "2027-01-01",
-   "active_now": true,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2027-01-01T04:39",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
-    },
-    {
-     "ts": "2026-12-31T02:26",
-     "tool": "git",
-     "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지"
-    },
-    {
-     "ts": "2026-12-11T01:42",
-     "tool": "git",
-     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
-    },
-    {
-     "ts": "2026-12-11T01:06",
-     "tool": "git",
-     "title": "Discard a kill-switch release request filed while the switch is off"
-    },
-    {
-     "ts": "2026-12-10T23:50",
-     "tool": "git",
-     "title": "Isolate HQ failures from ordinary cycle work and keep brake out of kill"
-    },
-    {
-     "ts": "2026-12-09T03:20",
-     "tool": "git",
-     "title": "Carry the reviewed W6 reporting fix forward into the promotion candidate"
-    },
-    {
-     "ts": "2026-12-09T03:17",
-     "tool": "git",
-     "title": "Bound quarterly dividend reporting to the date of the weekly brief"
-    },
-    {
-     "ts": "2026-12-09T00:01",
-     "tool": "git",
-     "title": "Include the shared HQ policy module in the observation-only release"
-    },
-    {
-     "ts": "2026-12-08T20:09",
-     "tool": "git",
-     "title": "Defer assignment queue writes when the shared lock is unavailable"
-    },
-    {
-     "ts": "2026-12-08T18:51",
-     "tool": "git",
-     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
-    },
-    {
-     "ts": "2026-12-08T17:50",
-     "tool": "git",
-     "title": "Observe one signed HQ directive per engine cycle"
-    },
-    {
-     "ts": "2026-11-24T02:39",
-     "tool": "git",
-     "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
-    }
-   ]
-  },
   "upbit-auto-bot": {
    "sessions": 2,
    "sessions_claude": 2,
@@ -673,6 +602,77 @@
      "ts": "2026-09-24T14:48",
      "tool": "git",
      "title": "feat(maint): SPRINT0 A1 — tp1 선기록 오염 포지션용 봇 소유 유지보수 경로(기본 dry-run)"
+    }
+   ]
+  },
+  "sector-dca-bot": {
+   "sessions": 0,
+   "sessions_claude": 0,
+   "sessions_codex": 0,
+   "automated": 6,
+   "last_day": "2026-12-31",
+   "active_now": false,
+   "commits": 15,
+   "timeline": [
+    {
+     "ts": "2026-12-31T02:26",
+     "tool": "git",
+     "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지"
+    },
+    {
+     "ts": "2026-12-11T01:42",
+     "tool": "git",
+     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
+    },
+    {
+     "ts": "2026-12-11T01:06",
+     "tool": "git",
+     "title": "Discard a kill-switch release request filed while the switch is off"
+    },
+    {
+     "ts": "2026-12-10T23:50",
+     "tool": "git",
+     "title": "Isolate HQ failures from ordinary cycle work and keep brake out of kill"
+    },
+    {
+     "ts": "2026-12-09T03:20",
+     "tool": "git",
+     "title": "Carry the reviewed W6 reporting fix forward into the promotion candidate"
+    },
+    {
+     "ts": "2026-12-09T03:17",
+     "tool": "git",
+     "title": "Bound quarterly dividend reporting to the date of the weekly brief"
+    },
+    {
+     "ts": "2026-12-09T00:01",
+     "tool": "git",
+     "title": "Include the shared HQ policy module in the observation-only release"
+    },
+    {
+     "ts": "2026-12-08T20:09",
+     "tool": "git",
+     "title": "Defer assignment queue writes when the shared lock is unavailable"
+    },
+    {
+     "ts": "2026-12-08T18:51",
+     "tool": "git",
+     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
+    },
+    {
+     "ts": "2026-12-08T17:50",
+     "tool": "git",
+     "title": "Observe one signed HQ directive per engine cycle"
+    },
+    {
+     "ts": "2026-11-24T02:39",
+     "tool": "git",
+     "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
+    },
+    {
+     "ts": "2026-11-24T01:51",
+     "tool": "git",
+     "title": "fix(1124 감사 T2 팀B): 수량 청산·D-3 422 두 코드 미접수·주문 직후 재조회·자동 하향 폐지+질문 래치·상한 재알림"
     }
    ]
   },
@@ -2100,10 +2100,28 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T04:39",
+   "ts": "2027-01-01T04:50",
    "tool": "claude",
    "title": "tenx 증권사 현황",
-   "project": "sector-dca-bot"
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T04:49",
+   "tool": "git",
+   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T04:49",
+   "tool": "git",
+   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T04:44",
+   "tool": "git",
+   "title": "SPY 늘리기는 대표가 정한 하루 ▮% 로(크기 공식이 0달러로 만들던 것), 본사 매도 알림에 이유 — 스위치 AISEC_SPY_PACE 기본",
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-31T19:44",
@@ -2314,28 +2332,11 @@
    "tool": "git",
    "title": "수업 메모 GPT 채우기: 배포 전 점검 반례 수리 — 붙여 쓴 '안'·부탁 섞인 문장은 보내지 않고, 안 끝난 일·반대말·다른 단원·부풀린 '",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T21:25",
-   "tool": "git",
-   "title": "수업 메모 GPT 채우기: '타협하지 않고'·'잘못된'은 못 했다는 말이 아니다",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T21:25",
-   "tool": "git",
-   "title": "수업 메모 GPT 채우기: 뜻이 같은 말(맞췄=맞혔·재차=다시 한번·상당히=무척)로 버려지던 아이별 글을 살린다",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T21:19",
-   "tool": "git",
-   "title": "수업 메모: 버튼 이름 [GPT로 채우기] · 맨 아래 [정리하기] 옆에도 같은 버튼",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T04:39",
+ "data_at": "2027-01-01T04:50",
  "active_projects": [
-  "sector-dca-bot"
+  "ai-securities",
+  "cgv-bot"
  ]
 }
