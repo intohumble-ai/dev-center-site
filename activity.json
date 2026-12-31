@@ -6,11 +6,11 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T16:18",
+     "ts": "2026-12-31T17:22",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -152,7 +152,7 @@
    "commits": 83,
    "timeline": [
     {
-     "ts": "2026-12-31T17:08",
+     "ts": "2026-12-31T17:25",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,22 +2100,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T17:08",
+   "ts": "2026-12-31T17:25",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T17:22",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T16:55",
    "tool": "git",
    "title": "달라진 것이 없으면 2층 낮 회의·복기를 부르지 않음(스위치 AISEC_QUIET, 기본 꺼짐)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T16:18",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T15:19",
@@ -2334,8 +2334,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T17:08",
+ "data_at": "2026-12-31T17:25",
  "active_projects": [
+  "ai-academy",
   "ai-securities"
  ]
 }
