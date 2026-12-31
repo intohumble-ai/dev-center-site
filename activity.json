@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T19:16",
+     "ts": "2026-12-31T19:23",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-31T19:15",
+     "ts": "2026-12-31T19:27",
      "tool": "claude",
      "title": "PC 주치의 정기 점검 결과"
     },
@@ -433,7 +433,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 0,
    "timeline": [
     {
@@ -2116,16 +2116,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T19:16",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T19:15",
+   "ts": "2026-12-31T19:27",
    "tool": "claude",
    "title": "PC 주치의 정기 점검 결과",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2026-12-31T19:23",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T18:24",
@@ -2350,9 +2350,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-31T19:16",
+ "data_at": "2026-12-31T19:27",
  "active_projects": [
   "ai-academy",
-  "cgv-bot"
+  "cgv-bot",
+  "claude-env-tuning"
  ]
 }
