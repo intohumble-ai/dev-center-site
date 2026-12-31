@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 98,
+   "commits": 99,
    "timeline": [
     {
-     "ts": "2027-01-01T06:20",
+     "ts": "2027-01-01T06:33",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T06:31",
+     "tool": "git",
+     "title": "근거: 회의 결정 없는 매매 수리 감사 기록(문서만)"
     },
     {
      "ts": "2027-01-01T06:00",
@@ -205,11 +210,6 @@
      "ts": "2027-01-01T05:06",
      "tool": "git",
      "title": "본사: 산 값 5달러도 안 되는 일부 매도는 모아서 냄"
-    },
-    {
-     "ts": "2027-01-01T05:05",
-     "tool": "git",
-     "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐"
     }
    ]
   },
@@ -612,8 +612,13 @@
    "automated": 8,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 17,
+   "commits": 18,
    "timeline": [
+    {
+     "ts": "2027-01-01T06:30",
+     "tool": "git",
+     "title": "평가 요약 글: 평가액이 없어도 멈추지 않게"
+    },
     {
      "ts": "2027-01-01T06:18",
      "tool": "git",
@@ -668,11 +673,6 @@
      "ts": "2026-12-08T18:51",
      "tool": "git",
      "title": "Apply approved HQ buy brakes and settle signed budget transfers"
-    },
-    {
-     "ts": "2026-12-08T17:50",
-     "tool": "git",
-     "title": "Observe one signed HQ directive per engine cycle"
     }
    ]
   },
@@ -2100,10 +2100,22 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T06:20",
+   "ts": "2027-01-01T06:33",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T06:31",
+   "tool": "git",
+   "title": "근거: 회의 결정 없는 매매 수리 감사 기록(문서만)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T06:30",
+   "tool": "git",
+   "title": "평가 요약 글: 평가액이 없어도 멈추지 않게",
+   "project": "sector-dca-bot"
   },
   {
    "ts": "2027-01-01T06:18",
@@ -2192,13 +2204,13 @@
   {
    "ts": "2027-01-01T04:49",
    "tool": "git",
-   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
+   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
    "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T04:49",
    "tool": "git",
-   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
+   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
    "project": "ai-securities"
   },
   {
@@ -2300,13 +2312,13 @@
   {
    "ts": "2026-12-31T07:15",
    "tool": "git",
-   "title": "fix(hr): 팩트체크 무효가 많으면 새 규칙에서도 승진 없음",
+   "title": "fix(hq): 닫힌 장에서 한 평가의 현금은 쉬는 돈으로 세지 않음(월초 포함)",
    "project": "ai-securities"
   },
   {
    "ts": "2026-12-31T07:15",
    "tool": "git",
-   "title": "fix(hq): 닫힌 장에서 한 평가의 현금은 쉬는 돈으로 세지 않음(월초 포함)",
+   "title": "fix(hr): 팩트체크 무효가 많으면 새 규칙에서도 승진 없음",
    "project": "ai-securities"
   },
   {
@@ -2320,21 +2332,9 @@
    "tool": "git",
    "title": "feat(hr): 직원 실력 단계(관찰·경고·대기발령)와 옛 강등 제안 끄기 스위치(기본 꺼짐)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T02:26",
-   "tool": "git",
-   "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지",
-   "project": "sector-dca-bot"
-  },
-  {
-   "ts": "2026-12-31T02:02",
-   "tool": "git",
-   "title": "카톡 다리: 잠금 파일로 같은 요청이 두 번 실행되는 틈까지 막음 · 거두기 실패·뜨는 시간 몫 시험",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T06:20",
+ "data_at": "2027-01-01T06:33",
  "active_projects": [
   "ai-academy",
   "ai-securities"
