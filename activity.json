@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 98,
    "timeline": [
     {
-     "ts": "2027-01-01T06:12",
+     "ts": "2027-01-01T06:20",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -612,8 +612,13 @@
    "automated": 8,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 16,
+   "commits": 17,
    "timeline": [
+    {
+     "ts": "2027-01-01T06:18",
+     "tool": "git",
+     "title": "하지 않은 매매를 말하는 남은 문구 제거, 설정 실수로 SPY 를 전부 파는 길 차단"
+    },
     {
      "ts": "2027-01-01T05:32",
      "tool": "git",
@@ -668,11 +673,6 @@
      "ts": "2026-12-08T17:50",
      "tool": "git",
      "title": "Observe one signed HQ directive per engine cycle"
-    },
-    {
-     "ts": "2026-11-24T02:39",
-     "tool": "git",
-     "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
     }
    ]
   },
@@ -2100,10 +2100,16 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T06:12",
+   "ts": "2027-01-01T06:20",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T06:18",
+   "tool": "git",
+   "title": "하지 않은 매매를 말하는 남은 문구 제거, 설정 실수로 SPY 를 전부 파는 길 차단",
+   "project": "sector-dca-bot"
   },
   {
    "ts": "2027-01-01T06:00",
@@ -2326,16 +2332,11 @@
    "tool": "git",
    "title": "카톡 다리: 잠금 파일로 같은 요청이 두 번 실행되는 틈까지 막음 · 거두기 실패·뜨는 시간 몫 시험",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T01:47",
-   "tool": "git",
-   "title": "카톡 도우미: 윈도우 연결이 잠깐 끊겨도 90초 동안 다시 깨움(12-31 발송 멈춤) · 강제 종료 상한에 뜨는 시간 몫 30초",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T06:12",
+ "data_at": "2027-01-01T06:20",
  "active_projects": [
+  "ai-academy",
   "ai-securities"
  ]
 }
