@@ -149,12 +149,37 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 87,
+   "commits": 92,
    "timeline": [
     {
-     "ts": "2027-01-01T04:59",
+     "ts": "2027-01-01T05:11",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T05:07",
+     "tool": "git",
+     "title": "합본 시험: SPY 속도와 다시 볼 날 설명이 함께 들어가는지"
+    },
+    {
+     "ts": "2027-01-01T05:06",
+     "tool": "git",
+     "title": "Merge coinrisk-0101"
+    },
+    {
+     "ts": "2027-01-01T05:06",
+     "tool": "git",
+     "title": "Merge spypace-0101"
+    },
+    {
+     "ts": "2027-01-01T05:06",
+     "tool": "git",
+     "title": "본사: 산 값 5달러도 안 되는 일부 매도는 모아서 냄"
+    },
+    {
+     "ts": "2027-01-01T05:05",
+     "tool": "git",
+     "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐"
     },
     {
      "ts": "2027-01-01T04:49",
@@ -185,31 +210,6 @@
      "ts": "2026-12-31T15:19",
      "tool": "git",
      "title": "매일 아침 하루 보고서(PDF)를 텔레그램으로 보냄(스위치 AISEC_DAILY_REPORT, 기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T14:40",
-     "tool": "git",
-     "title": "Merge emerg-1231"
-    },
-    {
-     "ts": "2026-12-31T14:40",
-     "tool": "git",
-     "title": "작은 긴급 합동 회의와 밤사이 정지 재확인(스위치 AISEC_EMERG, 기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-31T14:37",
-     "tool": "git",
-     "title": "차트 수습의 글 판정 함수 2개를 허용 목록에 사유와 함께 등록"
-    },
-    {
-     "ts": "2026-12-31T14:09",
-     "tool": "git",
-     "title": "Merge score-1231"
-    },
-    {
-     "ts": "2026-12-31T14:09",
-     "tool": "git",
-     "title": "부서 공통 SPY 성적표(토요일 발송 때)와 예측 비교 기준 자료(스위치 AISEC_SPY_SCORE·AISEC_REL_FACTS, 기본 꺼짐)"
     }
    ]
   },
@@ -609,7 +609,7 @@
    "sessions": 0,
    "sessions_claude": 0,
    "sessions_codex": 0,
-   "automated": 6,
+   "automated": 8,
    "last_day": "2026-12-31",
    "active_now": false,
    "commits": 15,
@@ -2100,9 +2100,39 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T04:59",
+   "ts": "2027-01-01T05:11",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:07",
+   "tool": "git",
+   "title": "합본 시험: SPY 속도와 다시 볼 날 설명이 함께 들어가는지",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:06",
+   "tool": "git",
+   "title": "Merge coinrisk-0101",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:06",
+   "tool": "git",
+   "title": "Merge spypace-0101",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:06",
+   "tool": "git",
+   "title": "본사: 산 값 5달러도 안 되는 일부 매도는 모아서 냄",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T05:05",
+   "tool": "git",
+   "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐",
    "project": "ai-securities"
   },
   {
@@ -2302,39 +2332,9 @@
    "tool": "git",
    "title": "업비트 비트코인 소액 실전 주문 유닛(기본 꺼짐)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T00:14",
-   "tool": "git",
-   "title": "개별 메모가 빈 아이는 결석으로 보고 수업 후 피드백을 만들지도 보내지도 않는다 · 폰 화면이 저절로 끌려가지 않게(감사 지적 반영)",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T22:59",
-   "tool": "git",
-   "title": "아이폰 스크롤 튐: 주소창이 접힐 때 글 칸을 다시 재지 않고, 재더라도 보던 자리를 지킨다",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T22:16",
-   "tool": "git",
-   "title": "수업 메모 GPT 채우기: 뜻이 같은 말(뜨겁게=열정적으로, 재밌게=즐겁게, 이뻐=예뻐)은 살리고 난이도 상·중·하가 바뀌면 막는다",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T21:35",
-   "tool": "git",
-   "title": "수업 메모 GPT 채우기: '100점 방지용' 은 점수가 아니라 문제 이름, '잘 나오는'=자주 나오는",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-30T21:33",
-   "tool": "git",
-   "title": "수업 메모 GPT 채우기: 배포 전 점검 반례 수리 — 붙여 쓴 '안'·부탁 섞인 문장은 보내지 않고, 안 끝난 일·반대말·다른 단원·부풀린 '",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T04:59",
+ "data_at": "2027-01-01T05:11",
  "active_projects": [
   "ai-securities"
  ]
