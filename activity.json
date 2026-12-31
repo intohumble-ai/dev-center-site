@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 84,
    "timeline": [
     {
-     "ts": "2027-01-01T04:18",
+     "ts": "2027-01-01T04:30",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -609,7 +609,7 @@
    "sessions": 0,
    "sessions_claude": 0,
    "sessions_codex": 0,
-   "automated": 2,
+   "automated": 4,
    "last_day": "2026-12-31",
    "active_now": false,
    "commits": 15,
@@ -2100,7 +2100,7 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T04:18",
+   "ts": "2027-01-01T04:30",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2334,8 +2334,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T04:18",
+ "data_at": "2027-01-01T04:30",
  "active_projects": [
+  "ai-academy",
   "ai-securities"
  ]
 }
