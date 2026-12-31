@@ -143,14 +143,19 @@
    ]
   },
   "ai-securities": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 71,
    "timeline": [
+    {
+     "ts": "2026-12-31T12:08",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
+    },
     {
      "ts": "2026-12-31T07:15",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2026-12-30T08:23",
      "tool": "git",
      "title": "feat(hq): 적립·나스닥 추세 운용부에 정지 지시 발행(AISEC_HQ_BRAKE_ONLY, 기본 꺼짐) + 대표 글 집계·이유 코드·멈춤"
-    },
-    {
-     "ts": "2026-12-30T07:10",
-     "tool": "git",
-     "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인"
     }
    ]
   },
@@ -424,22 +424,6 @@
      "ts": "2026-09-24T15:52",
      "tool": "git",
      "title": "test(managed): 시도한 날 휴식 판정 금지 이중방어 박제"
-    }
-   ]
-  },
-  "claude-env-tuning": {
-   "sessions": 1,
-   "sessions_claude": 1,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-12-31",
-   "active_now": true,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-12-31T11:58",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
     }
    ]
   },
@@ -2116,10 +2100,10 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T11:58",
+   "ts": "2026-12-31T12:08",
    "tool": "claude",
    "title": "tenx 증권사 현황",
-   "project": "claude-env-tuning"
+   "project": "ai-securities"
   },
   {
    "ts": "2026-12-31T11:54",
@@ -2314,9 +2298,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T11:58",
+ "data_at": "2026-12-31T12:08",
  "active_projects": [
   "ai-academy",
-  "claude-env-tuning"
+  "ai-securities"
  ]
 }
