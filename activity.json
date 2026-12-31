@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T12:24",
+     "ts": "2026-12-31T12:46",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 72,
    "timeline": [
     {
-     "ts": "2026-12-31T12:39",
+     "ts": "2026-12-31T12:47",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,22 +2100,22 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T12:39",
+   "ts": "2026-12-31T12:47",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T12:46",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T12:38",
    "tool": "git",
    "title": "업비트: 회의는 보유인데 한도 코드가 0 으로 바꾼 줄을 정리로 읽지 않게",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T12:24",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T07:15",
@@ -2298,9 +2298,10 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T12:39",
+ "data_at": "2026-12-31T12:47",
  "active_projects": [
   "ai-academy",
-  "ai-securities"
+  "ai-securities",
+  "cgv-bot"
  ]
 }
