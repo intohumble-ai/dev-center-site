@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 97,
+   "commits": 98,
    "timeline": [
     {
-     "ts": "2027-01-01T05:50",
+     "ts": "2027-01-01T06:01",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T06:00",
+     "tool": "git",
+     "title": "손절은 그 회의 결정을 끝낸다: 옛 계획으로 되사지 않고 같은 날에도 손절이 다시 듣게 + 감사 P3 수리"
     },
     {
      "ts": "2027-01-01T05:47",
@@ -205,11 +210,6 @@
      "ts": "2027-01-01T05:05",
      "tool": "git",
      "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐"
-    },
-    {
-     "ts": "2027-01-01T04:49",
-     "tool": "git",
-     "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음"
     }
    ]
   },
@@ -2100,9 +2100,15 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T05:50",
+   "ts": "2027-01-01T06:01",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T06:00",
+   "tool": "git",
+   "title": "손절은 그 회의 결정을 끝낸다: 옛 계획으로 되사지 않고 같은 날에도 손절이 다시 듣게 + 감사 P3 수리",
    "project": "ai-securities"
   },
   {
@@ -2326,17 +2332,10 @@
    "tool": "git",
    "title": "카톡 도우미: 윈도우 연결이 잠깐 끊겨도 90초 동안 다시 깨움(12-31 발송 멈춤) · 강제 종료 상한에 뜨는 시간 몫 30초",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T01:17",
-   "tool": "git",
-   "title": "시험: 피드백 카톡 시험 자료에 개별 메모, 지운 코멘트 경우 보강",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T05:50",
+ "data_at": "2027-01-01T06:01",
  "active_projects": [
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
