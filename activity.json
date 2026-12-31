@@ -1,12 +1,12 @@
 {
  "projects": {
   "ai-academy": {
-   "sessions": 25,
-   "sessions_claude": 25,
+   "sessions": 24,
+   "sessions_claude": 24,
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -152,7 +152,7 @@
    "commits": 84,
    "timeline": [
     {
-     "ts": "2027-01-01T04:10",
+     "ts": "2027-01-01T04:18",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -605,20 +605,134 @@
     }
    ]
   },
-  "toss-marketing-center": {
-   "sessions": 3,
-   "sessions_claude": 1,
-   "sessions_codex": 2,
-   "automated": 1,
-   "last_day": "2026-11-30",
+  "sector-dca-bot": {
+   "sessions": 0,
+   "sessions_claude": 0,
+   "sessions_codex": 0,
+   "automated": 2,
+   "last_day": "2026-12-31",
    "active_now": false,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-11-30T23:41",
-     "tool": "claude",
-     "title": "PC 이전 후 IP 변경 대상 서비스"
+     "ts": "2026-12-31T02:26",
+     "tool": "git",
+     "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지"
     },
+    {
+     "ts": "2026-12-11T01:42",
+     "tool": "git",
+     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
+    },
+    {
+     "ts": "2026-12-11T01:06",
+     "tool": "git",
+     "title": "Discard a kill-switch release request filed while the switch is off"
+    },
+    {
+     "ts": "2026-12-10T23:50",
+     "tool": "git",
+     "title": "Isolate HQ failures from ordinary cycle work and keep brake out of kill"
+    },
+    {
+     "ts": "2026-12-09T03:20",
+     "tool": "git",
+     "title": "Carry the reviewed W6 reporting fix forward into the promotion candidate"
+    },
+    {
+     "ts": "2026-12-09T03:17",
+     "tool": "git",
+     "title": "Bound quarterly dividend reporting to the date of the weekly brief"
+    },
+    {
+     "ts": "2026-12-09T00:01",
+     "tool": "git",
+     "title": "Include the shared HQ policy module in the observation-only release"
+    },
+    {
+     "ts": "2026-12-08T20:09",
+     "tool": "git",
+     "title": "Defer assignment queue writes when the shared lock is unavailable"
+    },
+    {
+     "ts": "2026-12-08T18:51",
+     "tool": "git",
+     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
+    },
+    {
+     "ts": "2026-12-08T17:50",
+     "tool": "git",
+     "title": "Observe one signed HQ directive per engine cycle"
+    },
+    {
+     "ts": "2026-11-24T02:39",
+     "tool": "git",
+     "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
+    },
+    {
+     "ts": "2026-11-24T01:51",
+     "tool": "git",
+     "title": "fix(1124 감사 T2 팀B): 수량 청산·D-3 422 두 코드 미접수·주문 직후 재조회·자동 하향 폐지+질문 래치·상한 재알림"
+    }
+   ]
+  },
+  "codex-coinbot-design": {
+   "sessions": 1,
+   "sessions_claude": 0,
+   "sessions_codex": 1,
+   "automated": 0,
+   "last_day": "2026-08-27",
+   "active_now": false,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-08-27T22:27",
+     "tool": "codex",
+     "title": "설계하기 수익형 자동 코인봇"
+    }
+   ]
+  },
+  "math-tutor-assistant": {
+   "sessions": 1,
+   "sessions_claude": 0,
+   "sessions_codex": 1,
+   "automated": 0,
+   "last_day": "2026-09-24",
+   "active_now": false,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-09-24T22:06",
+     "tool": "codex",
+     "title": "학원 업무 관리 봇 구축"
+    }
+   ]
+  },
+  "codex-remote": {
+   "sessions": 1,
+   "sessions_claude": 0,
+   "sessions_codex": 1,
+   "automated": 0,
+   "last_day": "2026-09-25",
+   "active_now": false,
+   "commits": 0,
+   "timeline": [
+    {
+     "ts": "2026-09-25T19:25",
+     "tool": "codex",
+     "title": "GPT 원격 실행 링크 만들기"
+    }
+   ]
+  },
+  "toss-marketing-center": {
+   "sessions": 2,
+   "sessions_claude": 0,
+   "sessions_codex": 2,
+   "automated": 1,
+   "last_day": "2026-10-15",
+   "active_now": false,
+   "commits": 15,
+   "timeline": [
     {
      "ts": "2026-10-15T13:29",
      "tool": "codex",
@@ -673,54 +787,11 @@
      "ts": "2026-10-10T11:02",
      "tool": "git",
      "title": "fix(ask): 물티슈 /ask peers from 33669 (human wipes), not 20353 (pet wipes)"
-    }
-   ]
-  },
-  "codex-coinbot-design": {
-   "sessions": 1,
-   "sessions_claude": 0,
-   "sessions_codex": 1,
-   "automated": 0,
-   "last_day": "2026-08-27",
-   "active_now": false,
-   "commits": 0,
-   "timeline": [
+    },
     {
-     "ts": "2026-08-27T22:27",
-     "tool": "codex",
-     "title": "설계하기 수익형 자동 코인봇"
-    }
-   ]
-  },
-  "math-tutor-assistant": {
-   "sessions": 1,
-   "sessions_claude": 0,
-   "sessions_codex": 1,
-   "automated": 0,
-   "last_day": "2026-09-24",
-   "active_now": false,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-09-24T22:06",
-     "tool": "codex",
-     "title": "학원 업무 관리 봇 구축"
-    }
-   ]
-  },
-  "codex-remote": {
-   "sessions": 1,
-   "sessions_claude": 0,
-   "sessions_codex": 1,
-   "automated": 0,
-   "last_day": "2026-09-25",
-   "active_now": false,
-   "commits": 0,
-   "timeline": [
-    {
-     "ts": "2026-09-25T19:25",
-     "tool": "codex",
-     "title": "GPT 원격 실행 링크 만들기"
+     "ts": "2026-10-10T03:44",
+     "tool": "git",
+     "title": "Restart plan 2026-10-10: one verdict post per day from verified comparisons only"
     }
    ]
   },
@@ -1919,77 +1990,6 @@
     }
    ]
   },
-  "sector-dca-bot": {
-   "sessions": 0,
-   "sessions_claude": 0,
-   "sessions_codex": 0,
-   "automated": 0,
-   "last_day": "2026-12-31",
-   "active_now": false,
-   "commits": 15,
-   "timeline": [
-    {
-     "ts": "2026-12-31T02:26",
-     "tool": "git",
-     "title": "fix(strategy): 200일선 전환에 완충 ▮% — 산 다음 날 전부 되파는 왕복 방지"
-    },
-    {
-     "ts": "2026-12-11T01:42",
-     "tool": "git",
-     "title": "Never let an undeletable stale release flag lift a later kill-switch trip"
-    },
-    {
-     "ts": "2026-12-11T01:06",
-     "tool": "git",
-     "title": "Discard a kill-switch release request filed while the switch is off"
-    },
-    {
-     "ts": "2026-12-10T23:50",
-     "tool": "git",
-     "title": "Isolate HQ failures from ordinary cycle work and keep brake out of kill"
-    },
-    {
-     "ts": "2026-12-09T03:20",
-     "tool": "git",
-     "title": "Carry the reviewed W6 reporting fix forward into the promotion candidate"
-    },
-    {
-     "ts": "2026-12-09T03:17",
-     "tool": "git",
-     "title": "Bound quarterly dividend reporting to the date of the weekly brief"
-    },
-    {
-     "ts": "2026-12-09T00:01",
-     "tool": "git",
-     "title": "Include the shared HQ policy module in the observation-only release"
-    },
-    {
-     "ts": "2026-12-08T20:09",
-     "tool": "git",
-     "title": "Defer assignment queue writes when the shared lock is unavailable"
-    },
-    {
-     "ts": "2026-12-08T18:51",
-     "tool": "git",
-     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
-    },
-    {
-     "ts": "2026-12-08T17:50",
-     "tool": "git",
-     "title": "Observe one signed HQ directive per engine cycle"
-    },
-    {
-     "ts": "2026-11-24T02:39",
-     "tool": "git",
-     "title": "fix(1124 재감사 2차): 조회 장애 시 재조회 즉시 중단·세션 총시간 상한 60초, 검산 줄 배선 테스트, 스크립트 멱등·재개 수량 검사"
-    },
-    {
-     "ts": "2026-11-24T01:51",
-     "tool": "git",
-     "title": "fix(1124 감사 T2 팀B): 수량 청산·D-3 422 두 코드 미접수·주문 직후 재조회·자동 하향 폐지+질문 래치·상한 재알림"
-    }
-   ]
-  },
   "tenx-paper-222": {
    "sessions": 0,
    "sessions_claude": 0,
@@ -2100,7 +2100,7 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T04:10",
+   "ts": "2027-01-01T04:18",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2334,9 +2334,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T04:10",
+ "data_at": "2027-01-01T04:18",
  "active_projects": [
-  "ai-academy",
   "ai-securities"
  ]
 }
