@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 81,
+   "commits": 82,
    "timeline": [
     {
-     "ts": "2026-12-31T15:10",
+     "ts": "2026-12-31T15:20",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T15:19",
+     "tool": "git",
+     "title": "매일 아침 하루 보고서(PDF)를 텔레그램으로 보냄(스위치 AISEC_DAILY_REPORT, 기본 꺼짐)"
     },
     {
      "ts": "2026-12-31T14:40",
@@ -205,11 +210,6 @@
      "ts": "2026-12-31T12:38",
      "tool": "git",
      "title": "업비트: 회의는 보유인데 한도 코드가 0 으로 바꾼 줄을 정리로 읽지 않게"
-    },
-    {
-     "ts": "2026-12-31T07:15",
-     "tool": "git",
-     "title": "fix(hr): 팩트체크 무효가 많으면 새 규칙에서도 승진 없음"
     }
    ]
   },
@@ -2100,9 +2100,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T15:10",
+   "ts": "2026-12-31T15:20",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T15:19",
+   "tool": "git",
+   "title": "매일 아침 하루 보고서(PDF)를 텔레그램으로 보냄(스위치 AISEC_DAILY_REPORT, 기본 꺼짐)",
    "project": "ai-securities"
   },
   {
@@ -2328,7 +2334,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T15:10",
+ "data_at": "2026-12-31T15:20",
  "active_projects": [
   "ai-academy",
   "ai-securities"
