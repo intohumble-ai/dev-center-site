@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 71,
+   "commits": 72,
    "timeline": [
     {
-     "ts": "2026-12-31T12:27",
+     "ts": "2026-12-31T12:39",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T12:38",
+     "tool": "git",
+     "title": "업비트: 회의는 보유인데 한도 코드가 0 으로 바꾼 줄을 정리로 읽지 않게"
     },
     {
      "ts": "2026-12-31T07:15",
@@ -205,11 +210,6 @@
      "ts": "2026-12-30T15:52",
      "tool": "git",
      "title": "chore(hq): fleet-data 고정을 85364a3(적립·나스닥 추세 운용부 '새 매수 중단만' 등록)으로 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-30T08:23",
-     "tool": "git",
-     "title": "feat(hq): 적립·나스닥 추세 운용부에 정지 지시 발행(AISEC_HQ_BRAKE_ONLY, 기본 꺼짐) + 대표 글 집계·이유 코드·멈춤"
     }
    ]
   },
@@ -2100,9 +2100,15 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T12:27",
+   "ts": "2026-12-31T12:39",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T12:38",
+   "tool": "git",
+   "title": "업비트: 회의는 보유인데 한도 코드가 0 으로 바꾼 줄을 정리로 읽지 않게",
    "project": "ai-securities"
   },
   {
@@ -2290,15 +2296,9 @@
    "tool": "git",
    "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T06:18",
-   "tool": "git",
-   "title": "feat(hq): 본사·부서 합의 회의(이견이면 한 번 되묻고 부사장이 최종 결정)와 18:00 대표 글 1통, 회사 전체 표 — 콜드 감사 P",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T12:27",
+ "data_at": "2026-12-31T12:39",
  "active_projects": [
   "ai-academy",
   "ai-securities"
