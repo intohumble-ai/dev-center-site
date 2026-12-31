@@ -149,12 +149,32 @@
    "automated": 0,
    "last_day": "2026-12-31",
    "active_now": true,
-   "commits": 72,
+   "commits": 76,
    "timeline": [
     {
-     "ts": "2026-12-31T13:09",
+     "ts": "2026-12-31T13:20",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2026-12-31T13:17",
+     "tool": "git",
+     "title": "Merge trainee-1231"
+    },
+    {
+     "ts": "2026-12-31T13:17",
+     "tool": "git",
+     "title": "Merge fix/poolcite-1231"
+    },
+    {
+     "ts": "2026-12-31T13:17",
+     "tool": "git",
+     "title": "차트 수습 1명: 실적·공시·뉴스만 보고 비교만(스위치 AISEC_TRAINEE, 기본 꺼짐)"
+    },
+    {
+     "ts": "2026-12-31T13:17",
+     "tool": "git",
+     "title": "관리 풀 회의: 위험 담당이 덧붙인 다른 종목 번호만 빼고 검토는 살림(12-25~31 결론 12건 중 10건 무효)"
     },
     {
      "ts": "2026-12-31T12:38",
@@ -190,26 +210,6 @@
      "ts": "2026-12-31T00:52",
      "tool": "git",
      "title": "fix(hq): 본사 매수 여유 계산에서 적립 운용부 몫을 두 번 빼던 것 수리 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-31T00:17",
-     "tool": "git",
-     "title": "업비트 비트코인 소액 실전 주문 유닛(기본 꺼짐)"
-    },
-    {
-     "ts": "2026-12-30T18:36",
-     "tool": "git",
-     "title": "fix(hq): 부서장 질문문에 담당 부서 이름, 현금·매수 주체 이름표를 오해 없게, 다시 보낸 옛 카드 문구 정리 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-30T17:57",
-     "tool": "git",
-     "title": "fix(ceo): 답해도 바뀌지 않는 한도 초과 결재를 올리지 않고 남은 것은 닫음, 재촉은 버튼 달린 카드를 다시 보냄 — 콜드 감사 PASS"
-    },
-    {
-     "ts": "2026-12-30T15:52",
-     "tool": "git",
-     "title": "chore(hq): fleet-data 고정을 85364a3(적립·나스닥 추세 운용부 '새 매수 중단만' 등록)으로 — 콜드 감사 PASS"
     }
    ]
   },
@@ -2100,9 +2100,33 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T13:09",
+   "ts": "2026-12-31T13:20",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T13:17",
+   "tool": "git",
+   "title": "Merge trainee-1231",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T13:17",
+   "tool": "git",
+   "title": "Merge fix/poolcite-1231",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T13:17",
+   "tool": "git",
+   "title": "차트 수습 1명: 실적·공시·뉴스만 보고 비교만(스위치 AISEC_TRAINEE, 기본 꺼짐)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T13:17",
+   "tool": "git",
+   "title": "관리 풀 회의: 위험 담당이 덧붙인 다른 종목 번호만 빼고 검토는 살림(12-25~31 결론 12건 중 10건 무효)",
    "project": "ai-securities"
   },
   {
@@ -2284,21 +2308,9 @@
    "tool": "git",
    "title": "feat(hq): 적립·나스닥 추세 운용부를 '새 매수 중단만' 받는 부서로 등록 — 콜드 감사 PASS(b095bb42)",
    "project": "fleet-data"
-  },
-  {
-   "ts": "2026-12-30T08:23",
-   "tool": "git",
-   "title": "feat(hq): 적립·나스닥 추세 운용부에 정지 지시 발행(AISEC_HQ_BRAKE_ONLY, 기본 꺼짐) + 대표 글 집계·이유 코드·멈춤",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-30T07:10",
-   "tool": "git",
-   "title": "feat(trial): 시험 매수 결과를 채점해 다음 회의·직원 기억에 돌려주는 학습 고리(AISEC_TRIAL_LOOP, 기본 꺼짐) + 확인",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T13:09",
+ "data_at": "2026-12-31T13:20",
  "active_projects": [
   "ai-academy",
   "ai-securities"
