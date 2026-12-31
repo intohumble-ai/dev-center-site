@@ -152,7 +152,7 @@
    "commits": 98,
    "timeline": [
     {
-     "ts": "2027-01-01T06:01",
+     "ts": "2027-01-01T06:12",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,7 +2100,7 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T06:01",
+   "ts": "2027-01-01T06:12",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2334,7 +2334,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T06:01",
+ "data_at": "2027-01-01T06:12",
  "active_projects": [
   "ai-securities"
  ]
