@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -433,11 +433,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": false,
+   "active_now": true,
    "commits": 0,
    "timeline": [
     {
-     "ts": "2026-12-31T22:53",
+     "ts": "2026-12-31T23:44",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     }
@@ -2116,7 +2116,7 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T22:53",
+   "ts": "2026-12-31T23:44",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "claude-env-tuning"
@@ -2350,6 +2350,9 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-31T22:53",
- "active_projects": []
+ "data_at": "2026-12-31T23:44",
+ "active_projects": [
+  "cgv-bot",
+  "claude-env-tuning"
+ ]
 }
