@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -433,7 +433,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 0,
    "timeline": [
     {
@@ -2351,8 +2351,5 @@
   }
  ],
  "data_at": "2026-12-31T22:53",
- "active_projects": [
-  "ai-academy",
-  "claude-env-tuning"
- ]
+ "active_projects": []
 }
