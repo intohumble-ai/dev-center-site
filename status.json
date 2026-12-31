@@ -1,5 +1,5 @@
 {
- "data_at": "2027-01-01T07:13",
+ "data_at": "2027-01-01T07:31",
  "projects": {
   "ai-academy": {
    "id": "ai-academy",
@@ -297,10 +297,10 @@
    "id": "sector-dca-bot",
    "service": "active",
    "log_error": false,
-   "last_commit": "2026-12-31",
+   "last_commit": "2027-01-01",
    "light": "green",
    "db_tables": 23,
-   "log_age": "오늘"
+   "log_age": "1시간 이내"
   },
   "tenx-paper-222": {
    "id": "tenx-paper-222",

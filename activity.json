@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 102,
+   "commits": 103,
    "timeline": [
+    {
+     "ts": "2027-01-01T07:29",
+     "tool": "git",
+     "title": "근거: 손절 뒤 되사기 막기 감사 기록(문서만)"
+    },
     {
      "ts": "2027-01-01T07:09",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2027-01-01T05:07",
      "tool": "git",
      "title": "합본 시험: SPY 속도와 다시 볼 날 설명이 함께 들어가는지"
-    },
-    {
-     "ts": "2027-01-01T05:06",
-     "tool": "git",
-     "title": "Merge coinrisk-0101"
     }
    ]
   },
@@ -437,7 +437,7 @@
    "commits": 16,
    "timeline": [
     {
-     "ts": "2027-01-01T07:13",
+     "ts": "2027-01-01T07:31",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,10 +2100,16 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T07:13",
+   "ts": "2027-01-01T07:31",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "couple-dca-bot"
+  },
+  {
+   "ts": "2027-01-01T07:29",
+   "tool": "git",
+   "title": "근거: 손절 뒤 되사기 막기 감사 기록(문서만)",
+   "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T07:09",
@@ -2234,13 +2240,13 @@
   {
    "ts": "2027-01-01T04:49",
    "tool": "git",
-   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
+   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
    "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T04:49",
    "tool": "git",
-   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
+   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
    "project": "ai-securities"
   },
   {
@@ -2332,15 +2338,9 @@
    "tool": "git",
    "title": "관리 풀 회의: 위험 담당이 덧붙인 다른 종목 번호만 빼고 검토는 살림(12-25~31 결론 12건 중 10건 무효)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T12:38",
-   "tool": "git",
-   "title": "업비트: 회의는 보유인데 한도 코드가 0 으로 바꾼 줄을 정리로 읽지 않게",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T07:13",
+ "data_at": "2027-01-01T07:31",
  "active_projects": [
   "ai-academy",
   "couple-dca-bot"
