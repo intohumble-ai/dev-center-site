@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2026-12-31",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -149,8 +149,18 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 99,
+   "commits": 101,
    "timeline": [
+    {
+     "ts": "2027-01-01T06:44",
+     "tool": "git",
+     "title": "3차 감사 수리: 틀린 장부 두 줄이어도 '유지'는 안 팜, 손절 뒤 대표 승인은 새 결정으로 봄, 낙폭 축소한 날은 재시작해도 새 매수 쉼"
+    },
+    {
+     "ts": "2027-01-01T06:44",
+     "tool": "git",
+     "title": "Merge commit '02d57c9' into feat/stopout-0101"
+    },
     {
      "ts": "2027-01-01T06:31",
      "tool": "git",
@@ -200,16 +210,6 @@
      "ts": "2027-01-01T05:06",
      "tool": "git",
      "title": "Merge spypace-0101"
-    },
-    {
-     "ts": "2027-01-01T05:06",
-     "tool": "git",
-     "title": "본사: 산 값 5달러도 안 되는 일부 매도는 모아서 냄"
-    },
-    {
-     "ts": "2027-01-01T05:05",
-     "tool": "git",
-     "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐"
     }
    ]
   },
@@ -437,7 +437,7 @@
    "commits": 16,
    "timeline": [
     {
-     "ts": "2027-01-01T06:40",
+     "ts": "2027-01-01T06:52",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -683,8 +683,13 @@
    "automated": 8,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 18,
+   "commits": 19,
    "timeline": [
+    {
+     "ts": "2027-01-01T06:51",
+     "tool": "git",
+     "title": "월간 글의 틀린 '실현 손익' 줄 제거, 설정 줄이 빠지면 보유와 상관없이 매매하지 않기"
+    },
     {
      "ts": "2027-01-01T06:30",
      "tool": "git",
@@ -739,11 +744,6 @@
      "ts": "2026-12-08T20:09",
      "tool": "git",
      "title": "Defer assignment queue writes when the shared lock is unavailable"
-    },
-    {
-     "ts": "2026-12-08T18:51",
-     "tool": "git",
-     "title": "Apply approved HQ buy brakes and settle signed budget transfers"
     }
    ]
   },
@@ -1768,7 +1768,7 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 16,
+   "commits": 15,
    "timeline": [
     {
      "ts": "2027-01-01T05:32",
@@ -2100,10 +2100,28 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T06:40",
+   "ts": "2027-01-01T06:52",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "couple-dca-bot"
+  },
+  {
+   "ts": "2027-01-01T06:51",
+   "tool": "git",
+   "title": "월간 글의 틀린 '실현 손익' 줄 제거, 설정 줄이 빠지면 보유와 상관없이 매매하지 않기",
+   "project": "sector-dca-bot"
+  },
+  {
+   "ts": "2027-01-01T06:44",
+   "tool": "git",
+   "title": "3차 감사 수리: 틀린 장부 두 줄이어도 '유지'는 안 팜, 손절 뒤 대표 승인은 새 결정으로 봄, 낙폭 축소한 날은 재시작해도 새 매수 쉼",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T06:44",
+   "tool": "git",
+   "title": "Merge commit '02d57c9' into feat/stopout-0101",
+   "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T06:31",
@@ -2314,29 +2332,10 @@
    "tool": "git",
    "title": "fix(hq): 닫힌 장에서 한 평가의 현금은 쉬는 돈으로 세지 않음(월초 포함)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T07:15",
-   "tool": "git",
-   "title": "fix(hr): 팩트체크 무효가 많으면 새 규칙에서도 승진 없음",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T06:53",
-   "tool": "git",
-   "title": "feat(hq): 부서 간 달러 이동 1단계 — 계산과 기록만(기본 꺼짐)",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T06:53",
-   "tool": "git",
-   "title": "feat(hr): 직원 실력 단계(관찰·경고·대기발령)와 옛 강등 제안 끄기 스위치(기본 꺼짐)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T06:40",
+ "data_at": "2027-01-01T06:52",
  "active_projects": [
-  "ai-academy",
   "cgv-bot",
   "couple-dca-bot"
  ]
