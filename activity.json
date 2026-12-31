@@ -433,7 +433,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 16,
    "timeline": [
     {
@@ -2342,7 +2342,6 @@
  ],
  "data_at": "2027-01-01T07:31",
  "active_projects": [
-  "cgv-bot",
-  "couple-dca-bot"
+  "cgv-bot"
  ]
 }
