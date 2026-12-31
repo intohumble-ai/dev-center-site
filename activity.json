@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T13:00",
+     "ts": "2026-12-31T13:06",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -152,7 +152,7 @@
    "commits": 72,
    "timeline": [
     {
-     "ts": "2026-12-31T12:58",
+     "ts": "2026-12-31T13:09",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,16 +2100,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T13:00",
-   "tool": "claude",
-   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
-   "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T12:58",
+   "ts": "2026-12-31T13:09",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2026-12-31T13:06",
+   "tool": "claude",
+   "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
+   "project": "ai-academy"
   },
   {
    "ts": "2026-12-31T12:38",
@@ -2298,7 +2298,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2026-12-31T13:00",
+ "data_at": "2026-12-31T13:09",
  "active_projects": [
   "ai-academy",
   "ai-securities"
