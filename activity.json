@@ -10,7 +10,7 @@
    "commits": 30,
    "timeline": [
     {
-     "ts": "2026-12-31T18:44",
+     "ts": "2026-12-31T18:56",
      "tool": "claude",
      "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지"
     },
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2026-12-31T06:50",
+     "ts": "2026-12-31T18:54",
      "tool": "claude",
      "title": "PC 주치의 정기 점검 결과"
     },
@@ -2116,10 +2116,16 @@
  },
  "feed": [
   {
-   "ts": "2026-12-31T18:44",
+   "ts": "2026-12-31T18:56",
    "tool": "claude",
    "title": "목동씨앤씨 영어특강 학부모 수업 안내 메시지",
    "project": "ai-academy"
+  },
+  {
+   "ts": "2026-12-31T18:54",
+   "tool": "claude",
+   "title": "PC 주치의 정기 점검 결과",
+   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-31T18:24",
@@ -2228,12 +2234,6 @@
    "tool": "git",
    "title": "feat(hr): 직원 실력 단계(관찰·경고·대기발령)와 옛 강등 제안 끄기 스위치(기본 꺼짐)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T06:50",
-   "tool": "claude",
-   "title": "PC 주치의 정기 점검 결과",
-   "project": "cgv-bot"
   },
   {
    "ts": "2026-12-31T02:26",
@@ -2350,7 +2350,7 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2026-12-31T18:44",
+ "data_at": "2026-12-31T18:56",
  "active_projects": [
   "ai-academy",
   "cgv-bot"
