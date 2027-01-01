@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 120,
+   "commits": 123,
    "timeline": [
     {
-     "ts": "2027-01-01T18:34",
+     "ts": "2027-01-01T18:44",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T18:42",
+     "tool": "git",
+     "title": "담당 자료 재감사 사소한 지적: 묵은 의견은 빈칸으로, 결론 문장 검사 다듬기(걸린 말을 알려 줌), 시험 보강"
+    },
+    {
+     "ts": "2027-01-01T18:41",
+     "tool": "git",
+     "title": "2층 30일 재판단 4차 감사 수리: keep 에 모르는 값이 오면 지우지 않고 되묻는다, 계획 대비 기록에 '회의하는 사이 정리됨'"
     },
     {
      "ts": "2027-01-01T18:17",
@@ -200,16 +210,6 @@
      "ts": "2027-01-01T16:42",
      "tool": "git",
      "title": "2층: 산 지 30일 지난 보유를 저절로 팔지 않고 회의가 다시 판단(대표 1/1 결정, AISEC_HOLD_REVIEW)"
-    },
-    {
-     "ts": "2027-01-01T14:13",
-     "tool": "git",
-     "title": "근거: 전 직원 복기와 훈련 감사 기록(문서만)"
-    },
-    {
-     "ts": "2027-01-01T13:53",
-     "tool": "git",
-     "title": "자유문 판정 목록: 훈련 습관 검사 등록"
     }
    ]
   },
@@ -2100,9 +2100,21 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T18:34",
+   "ts": "2027-01-01T18:44",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T18:42",
+   "tool": "git",
+   "title": "담당 자료 재감사 사소한 지적: 묵은 의견은 빈칸으로, 결론 문장 검사 다듬기(걸린 말을 알려 줌), 시험 보강",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T18:41",
+   "tool": "git",
+   "title": "2층 30일 재판단 4차 감사 수리: keep 에 모르는 값이 오면 지우지 않고 되묻는다, 계획 대비 기록에 '회의하는 사이 정리됨'",
    "project": "ai-securities"
   },
   {
@@ -2326,22 +2338,11 @@
    "tool": "git",
    "title": "Merge spypace-0101",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T05:06",
-   "tool": "git",
-   "title": "본사: 산 값 5달러도 안 되는 일부 매도는 모아서 냄",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T05:05",
-   "tool": "git",
-   "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T18:34",
+ "data_at": "2027-01-01T18:44",
  "active_projects": [
-  "ai-securities"
+  "ai-securities",
+  "cgv-bot"
  ]
 }
