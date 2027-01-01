@@ -72,8 +72,8 @@
    ]
   },
   "cgv-bot": {
-   "sessions": 11,
-   "sessions_claude": 11,
+   "sessions": 12,
+   "sessions_claude": 12,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
@@ -81,7 +81,12 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T12:41",
+     "ts": "2027-01-01T12:47",
+     "tool": "claude",
+     "title": "돌비봇 이전 세션 실수"
+    },
+    {
+     "ts": "2027-01-01T12:45",
      "tool": "claude",
      "title": "PC 주치의 정기 점검 결과"
     },
@@ -134,11 +139,6 @@
      "ts": "2026-12-10T20:17",
      "tool": "git",
      "title": "feat(cgv): 대작 사전예매 2단계 — 9일 밖 개봉 첫·둘째 주말 시즈 + 대작 전용 칸(기본 off)"
-    },
-    {
-     "ts": "2026-12-10T20:01",
-     "tool": "git",
-     "title": "fix(cgv): 봇 취소가 시간초과·장부 쓰기 실패로 '사람 취소'로 오분류되던 경로 차단"
     }
    ]
   },
@@ -2116,7 +2116,13 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T12:41",
+   "ts": "2027-01-01T12:47",
+   "tool": "claude",
+   "title": "돌비봇 이전 세션 실수",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2027-01-01T12:45",
    "tool": "claude",
    "title": "PC 주치의 정기 점검 결과",
    "project": "cgv-bot"
@@ -2348,15 +2354,9 @@
    "tool": "git",
    "title": "차트 수습 1명: 실적·공시·뉴스만 보고 비교만(스위치 AISEC_TRAINEE, 기본 꺼짐)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T13:17",
-   "tool": "git",
-   "title": "관리 풀 회의: 위험 담당이 덧붙인 다른 종목 번호만 빼고 검토는 살림(12-25~31 결론 12건 중 10건 무효)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T12:41",
+ "data_at": "2027-01-01T12:47",
  "active_projects": [
   "cgv-bot"
  ]
