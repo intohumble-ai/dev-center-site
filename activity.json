@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 119,
+   "commits": 120,
    "timeline": [
     {
-     "ts": "2027-01-01T18:17",
+     "ts": "2027-01-01T18:18",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T18:17",
+     "tool": "git",
+     "title": "합본: 감사 수리분 합치기, 직원 관찰 전문 전달, 작은 금액 표기"
     },
     {
      "ts": "2027-01-01T18:09",
@@ -205,11 +210,6 @@
      "ts": "2027-01-01T13:53",
      "tool": "git",
      "title": "자유문 판정 목록: 훈련 습관 검사 등록"
-    },
-    {
-     "ts": "2027-01-01T13:52",
-     "tool": "git",
-     "title": "훈련: 남은 감사 지적 수리(회의 전에 끝내기, 실패한 사람 뒤로, 습관 검사, 깨진 기록), 자유문 판정 목록 등록"
     }
    ]
   },
@@ -2100,9 +2100,15 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T18:17",
+   "ts": "2027-01-01T18:18",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T18:17",
+   "tool": "git",
+   "title": "합본: 감사 수리분 합치기, 직원 관찰 전문 전달, 작은 금액 표기",
    "project": "ai-securities"
   },
   {
@@ -2332,18 +2338,11 @@
    "tool": "git",
    "title": "1층: 날짜가 지났다고 팔지 않고 다음 회의에서 다시 판단 — 스위치 AISEC_HOLD_REVIEW 기본 꺼짐",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T04:49",
-   "tool": "git",
-   "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T18:17",
+ "data_at": "2027-01-01T18:18",
  "active_projects": [
   "ai-academy",
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
