@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T17:56",
+     "ts": "2027-01-01T18:03",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -143,19 +143,14 @@
    ]
   },
   "ai-securities": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 115,
    "timeline": [
-    {
-     "ts": "2027-01-01T17:57",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
-    },
     {
      "ts": "2027-01-01T17:39",
      "tool": "git",
@@ -210,6 +205,11 @@
      "ts": "2027-01-01T13:07",
      "tool": "git",
      "title": "전 직원 복기와 훈련: 과거 검산표·습관 한 줄·규칙 정리(AISEC_DRILL)"
+    },
+    {
+     "ts": "2027-01-01T07:29",
+     "tool": "git",
+     "title": "근거: 손절 뒤 되사기 막기 감사 기록(문서만)"
     }
    ]
   },
@@ -285,14 +285,19 @@
    ]
   },
   "palantir-center": {
-   "sessions": 1,
-   "sessions_claude": 1,
+   "sessions": 2,
+   "sessions_claude": 2,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2026-12-29",
-   "active_now": false,
+   "last_day": "2027-01-01",
+   "active_now": true,
    "commits": 15,
    "timeline": [
+    {
+     "ts": "2027-01-01T18:03",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
+    },
     {
      "ts": "2026-12-29T16:40",
      "tool": "git",
@@ -347,11 +352,6 @@
      "ts": "2026-11-10T21:25",
      "tool": "git",
      "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
-    },
-    {
-     "ts": "2026-10-02T13:53",
-     "tool": "git",
-     "title": "feat(cgv): 판매중(호가) 배지·판매완료/되돌리기 버튼(/cgv/sold, /cgv/unsold)"
     }
    ]
   },
@@ -2100,13 +2100,13 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T17:57",
+   "ts": "2027-01-01T18:03",
    "tool": "claude",
    "title": "tenx 증권사 현황",
-   "project": "ai-securities"
+   "project": "palantir-center"
   },
   {
-   "ts": "2027-01-01T17:56",
+   "ts": "2027-01-01T18:03",
    "tool": "claude",
    "title": "돌비봇 이전 세션 실수",
    "project": "cgv-bot"
@@ -2340,9 +2340,9 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T17:57",
+ "data_at": "2027-01-01T18:03",
  "active_projects": [
-  "ai-securities",
-  "cgv-bot"
+  "cgv-bot",
+  "palantir-center"
  ]
 }
