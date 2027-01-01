@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T13:00",
+     "ts": "2027-01-01T13:07",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -149,8 +149,13 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": false,
-   "commits": 103,
+   "commits": 104,
    "timeline": [
+    {
+     "ts": "2027-01-01T13:07",
+     "tool": "git",
+     "title": "전 직원 복기와 훈련: 과거 검산표·습관 한 줄·규칙 정리(AISEC_DRILL)"
+    },
     {
      "ts": "2027-01-01T07:29",
      "tool": "git",
@@ -205,11 +210,6 @@
      "ts": "2027-01-01T05:17",
      "tool": "git",
      "title": "코인 감사 지적 수리: 새 손절가 전달, 방향 전환 중 나가기 유지, 옛 대기 줄 대체, 종목 이름·숫자 오타"
-    },
-    {
-     "ts": "2027-01-01T05:07",
-     "tool": "git",
-     "title": "합본 시험: SPY 속도와 다시 볼 날 설명이 함께 들어가는지"
     }
    ]
   },
@@ -433,11 +433,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 0,
    "timeline": [
     {
-     "ts": "2027-01-01T10:35",
+     "ts": "2027-01-01T13:08",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     }
@@ -2116,7 +2116,19 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T13:00",
+   "ts": "2027-01-01T13:08",
+   "tool": "claude",
+   "title": "tenx 증권사 현황",
+   "project": "claude-env-tuning"
+  },
+  {
+   "ts": "2027-01-01T13:07",
+   "tool": "git",
+   "title": "전 직원 복기와 훈련: 과거 검산표·습관 한 줄·규칙 정리(AISEC_DRILL)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T13:07",
    "tool": "claude",
    "title": "돌비봇 이전 세션 실수",
    "project": "cgv-bot"
@@ -2126,12 +2138,6 @@
    "tool": "claude",
    "title": "PC 주치의 정기 점검 결과",
    "project": "cgv-bot"
-  },
-  {
-   "ts": "2027-01-01T10:35",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "claude-env-tuning"
   },
   {
    "ts": "2027-01-01T07:29",
@@ -2348,16 +2354,11 @@
    "tool": "git",
    "title": "Merge fix/poolcite-1231",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2026-12-31T13:17",
-   "tool": "git",
-   "title": "차트 수습 1명: 실적·공시·뉴스만 보고 비교만(스위치 AISEC_TRAINEE, 기본 꺼짐)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T13:00",
+ "data_at": "2027-01-01T13:08",
  "active_projects": [
-  "cgv-bot"
+  "cgv-bot",
+  "claude-env-tuning"
  ]
 }
