@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T18:57",
+     "ts": "2027-01-01T21:50",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -2100,6 +2100,12 @@
  },
  "feed": [
   {
+   "ts": "2027-01-01T21:50",
+   "tool": "claude",
+   "title": "돌비봇 이전 세션 실수",
+   "project": "cgv-bot"
+  },
+  {
    "ts": "2027-01-01T20:53",
    "tool": "claude",
    "title": "tenx 증권사 현황",
@@ -2110,12 +2116,6 @@
    "tool": "git",
    "title": "근거: 30일 재판단·담당 자료·예측 근거 감사 기록(문서만)",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T18:57",
-   "tool": "claude",
-   "title": "돌비봇 이전 세션 실수",
-   "project": "cgv-bot"
   },
   {
    "ts": "2027-01-01T18:42",
@@ -2340,6 +2340,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T20:53",
- "active_projects": []
+ "data_at": "2027-01-01T21:50",
+ "active_projects": [
+  "cgv-bot"
+ ]
 }
