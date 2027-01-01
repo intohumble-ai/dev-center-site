@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T18:03",
+     "ts": "2027-01-01T18:57",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -152,7 +152,7 @@
    "commits": 123,
    "timeline": [
     {
-     "ts": "2027-01-01T18:44",
+     "ts": "2027-01-01T18:53",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,7 +2100,13 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T18:44",
+   "ts": "2027-01-01T18:57",
+   "tool": "claude",
+   "title": "돌비봇 이전 세션 실수",
+   "project": "cgv-bot"
+  },
+  {
+   "ts": "2027-01-01T18:53",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
@@ -2134,12 +2140,6 @@
    "tool": "git",
    "title": "담당 자료 감사 수리: 기준 일봉이 비면 실패로, 자료 종류별 실패 분리, 숫자마다 제 날짜, 주문 건수·금액 같은 기간, 빈 가격 내부자 거래",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T18:03",
-   "tool": "claude",
-   "title": "돌비봇 이전 세션 실수",
-   "project": "cgv-bot"
   },
   {
    "ts": "2027-01-01T17:39",
@@ -2340,7 +2340,7 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T18:44",
+ "data_at": "2027-01-01T18:57",
  "active_projects": [
   "ai-securities",
   "cgv-bot"
