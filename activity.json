@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -77,11 +77,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T15:37",
+     "ts": "2027-01-01T16:25",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 108,
    "timeline": [
     {
@@ -2100,7 +2100,7 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T15:37",
+   "ts": "2027-01-01T16:25",
    "tool": "claude",
    "title": "돌비봇 이전 세션 실수",
    "project": "cgv-bot"
@@ -2340,6 +2340,10 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T15:37",
- "active_projects": []
+ "data_at": "2027-01-01T16:25",
+ "active_projects": [
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
+ ]
 }
