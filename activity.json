@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 30,
    "timeline": [
     {
@@ -143,14 +143,29 @@
    ]
   },
   "ai-securities": {
-   "sessions": 4,
-   "sessions_claude": 4,
+   "sessions": 5,
+   "sessions_claude": 5,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
-   "commits": 115,
+   "active_now": true,
+   "commits": 119,
    "timeline": [
+    {
+     "ts": "2027-01-01T18:17",
+     "tool": "claude",
+     "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T18:09",
+     "tool": "git",
+     "title": "2층 30일 재판단 3차 감사 수리: 회의 중 정리된 보유는 결재 카드·지시서 줄을 만들지 않음, keep 칸 형식 정리"
+    },
+    {
+     "ts": "2027-01-01T18:09",
+     "tool": "git",
+     "title": "담당 자료 감사 수리: 기준 일봉이 비면 실패로, 자료 종류별 실패 분리, 숫자마다 제 날짜, 주문 건수·금액 같은 기간, 빈 가격 내부자 거래"
+    },
     {
      "ts": "2027-01-01T17:39",
      "tool": "git",
@@ -195,21 +210,6 @@
      "ts": "2027-01-01T13:52",
      "tool": "git",
      "title": "훈련: 남은 감사 지적 수리(회의 전에 끝내기, 실패한 사람 뒤로, 습관 검사, 깨진 기록), 자유문 판정 목록 등록"
-    },
-    {
-     "ts": "2027-01-01T13:21",
-     "tool": "git",
-     "title": "훈련: 감사 지적 수리(모의·회의 시간·이중 실행 거부, 주간 카드 문구, 검산표 이름표, 습관 검사)"
-    },
-    {
-     "ts": "2027-01-01T13:07",
-     "tool": "git",
-     "title": "전 직원 복기와 훈련: 과거 검산표·습관 한 줄·규칙 정리(AISEC_DRILL)"
-    },
-    {
-     "ts": "2027-01-01T07:29",
-     "tool": "git",
-     "title": "근거: 손절 뒤 되사기 막기 감사 기록(문서만)"
     }
    ]
   },
@@ -285,19 +285,14 @@
    ]
   },
   "palantir-center": {
-   "sessions": 2,
-   "sessions_claude": 2,
+   "sessions": 1,
+   "sessions_claude": 1,
    "sessions_codex": 0,
    "automated": 0,
-   "last_day": "2027-01-01",
-   "active_now": true,
+   "last_day": "2026-12-29",
+   "active_now": false,
    "commits": 15,
    "timeline": [
-    {
-     "ts": "2027-01-01T18:03",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
-    },
     {
      "ts": "2026-12-29T16:40",
      "tool": "git",
@@ -352,6 +347,11 @@
      "ts": "2026-11-10T21:25",
      "tool": "git",
      "title": "docs: Claude Code용 CLAUDE.md 안내문 추가"
+    },
+    {
+     "ts": "2026-10-02T13:53",
+     "tool": "git",
+     "title": "feat(cgv): 판매중(호가) 배지·판매완료/되돌리기 버튼(/cgv/sold, /cgv/unsold)"
     }
    ]
   },
@@ -2100,10 +2100,22 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T18:03",
+   "ts": "2027-01-01T18:17",
    "tool": "claude",
    "title": "tenx 증권사 현황",
-   "project": "palantir-center"
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T18:09",
+   "tool": "git",
+   "title": "2층 30일 재판단 3차 감사 수리: 회의 중 정리된 보유는 결재 카드·지시서 줄을 만들지 않음, keep 칸 형식 정리",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T18:09",
+   "tool": "git",
+   "title": "담당 자료 감사 수리: 기준 일봉이 비면 실패로, 자료 종류별 실패 분리, 숫자마다 제 날짜, 주문 건수·금액 같은 기간, 빈 가격 내부자 거래",
+   "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T18:03",
@@ -2326,23 +2338,12 @@
    "tool": "git",
    "title": "업비트: 위험 담당이 '보유도 줄임'을 고른 ▮▮ 정리로 읽음",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T04:49",
-   "tool": "git",
-   "title": "코인 회의: 위험 담당이 조정의 뜻(보유도 줄임·추가만 막음)을 직접 고르게 — 스위치 AISEC_COIN_RISK_INTENT 기본 꺼짐",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T04:44",
-   "tool": "git",
-   "title": "SPY 늘리기는 대표가 정한 하루 ▮% 로(크기 공식이 0달러로 만들던 것), 본사 매도 알림에 이유 — 스위치 AISEC_SPY_PACE 기본",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T18:03",
+ "data_at": "2027-01-01T18:17",
  "active_projects": [
-  "cgv-bot",
-  "palantir-center"
+  "ai-academy",
+  "ai-securities",
+  "cgv-bot"
  ]
 }
