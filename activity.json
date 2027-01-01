@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T16:45",
+     "ts": "2027-01-01T16:49",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -143,19 +143,14 @@
    ]
   },
   "ai-securities": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 109,
    "timeline": [
-    {
-     "ts": "2027-01-01T16:46",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
-    },
     {
      "ts": "2027-01-01T16:42",
      "tool": "git",
@@ -210,6 +205,11 @@
      "ts": "2027-01-01T06:31",
      "tool": "git",
      "title": "근거: 회의 결정 없는 매매 수리 감사 기록(문서만)"
+    },
+    {
+     "ts": "2027-01-01T06:00",
+     "tool": "git",
+     "title": "손절은 그 회의 결정을 끝낸다: 옛 계획으로 되사지 않고 같은 날에도 손절이 다시 듣게 + 감사 P3 수리"
     }
    ]
   },
@@ -2100,13 +2100,7 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T16:46",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T16:45",
+   "ts": "2027-01-01T16:49",
    "tool": "claude",
    "title": "돌비봇 이전 세션 실수",
    "project": "cgv-bot"
@@ -2340,9 +2334,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T16:46",
+ "data_at": "2027-01-01T16:49",
  "active_projects": [
-  "ai-securities",
   "cgv-bot"
  ]
 }
