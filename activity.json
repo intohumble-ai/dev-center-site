@@ -6,7 +6,7 @@
    "sessions_codex": 0,
    "automated": 1,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 30,
    "timeline": [
     {
@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T16:25",
+     "ts": "2027-01-01T16:33",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -152,7 +152,7 @@
    "commits": 108,
    "timeline": [
     {
-     "ts": "2027-01-01T15:32",
+     "ts": "2027-01-01T16:35",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,16 +2100,16 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T16:25",
-   "tool": "claude",
-   "title": "돌비봇 이전 세션 실수",
-   "project": "cgv-bot"
-  },
-  {
-   "ts": "2027-01-01T15:32",
+   "ts": "2027-01-01T16:35",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-01T16:33",
+   "tool": "claude",
+   "title": "돌비봇 이전 세션 실수",
+   "project": "cgv-bot"
   },
   {
    "ts": "2027-01-01T14:13",
@@ -2340,9 +2340,8 @@
    "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T16:25",
+ "data_at": "2027-01-01T16:35",
  "active_projects": [
-  "ai-academy",
   "ai-securities",
   "cgv-bot"
  ]
