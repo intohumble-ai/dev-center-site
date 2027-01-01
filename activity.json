@@ -433,11 +433,11 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": false,
+   "active_now": true,
    "commits": 16,
    "timeline": [
     {
-     "ts": "2027-01-01T07:31",
+     "ts": "2027-01-01T09:12",
      "tool": "claude",
      "title": "tenx 증권사 현황"
     },
@@ -2100,7 +2100,7 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T07:31",
+   "ts": "2027-01-01T09:12",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "couple-dca-bot"
@@ -2340,6 +2340,8 @@
    "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T07:31",
- "active_projects": []
+ "data_at": "2027-01-01T09:12",
+ "active_projects": [
+  "couple-dca-bot"
+ ]
 }
