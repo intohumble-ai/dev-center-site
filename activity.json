@@ -81,7 +81,7 @@
    "commits": 15,
    "timeline": [
     {
-     "ts": "2027-01-01T16:33",
+     "ts": "2027-01-01T16:45",
      "tool": "claude",
      "title": "돌비봇 이전 세션 실수"
     },
@@ -149,12 +149,17 @@
    "automated": 0,
    "last_day": "2027-01-01",
    "active_now": true,
-   "commits": 108,
+   "commits": 109,
    "timeline": [
     {
-     "ts": "2027-01-01T16:35",
+     "ts": "2027-01-01T16:46",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-01T16:42",
+     "tool": "git",
+     "title": "2층: 산 지 30일 지난 보유를 저절로 팔지 않고 회의가 다시 판단(대표 1/1 결정, AISEC_HOLD_REVIEW)"
     },
     {
      "ts": "2027-01-01T14:13",
@@ -205,11 +210,6 @@
      "ts": "2027-01-01T06:31",
      "tool": "git",
      "title": "근거: 회의 결정 없는 매매 수리 감사 기록(문서만)"
-    },
-    {
-     "ts": "2027-01-01T06:00",
-     "tool": "git",
-     "title": "손절은 그 회의 결정을 끝낸다: 옛 계획으로 되사지 않고 같은 날에도 손절이 다시 듣게 + 감사 P3 수리"
     }
    ]
   },
@@ -2100,16 +2100,22 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T16:35",
+   "ts": "2027-01-01T16:46",
    "tool": "claude",
    "title": "tenx 증권사 현황",
    "project": "ai-securities"
   },
   {
-   "ts": "2027-01-01T16:33",
+   "ts": "2027-01-01T16:45",
    "tool": "claude",
    "title": "돌비봇 이전 세션 실수",
    "project": "cgv-bot"
+  },
+  {
+   "ts": "2027-01-01T16:42",
+   "tool": "git",
+   "title": "2층: 산 지 30일 지난 보유를 저절로 팔지 않고 회의가 다시 판단(대표 1/1 결정, AISEC_HOLD_REVIEW)",
+   "project": "ai-securities"
   },
   {
    "ts": "2027-01-01T14:13",
@@ -2332,15 +2338,9 @@
    "tool": "git",
    "title": "자료 만들기: 다시 확인하기를 화면 밖 함수로(동작 같음)",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T18:15",
-   "tool": "git",
-   "title": "자료 만들기: 통신이 끊겨 답이 안 와도 '만드는 중'이나 [만들기]에서 굳지 않고 다시 확인",
-   "project": "ai-academy"
   }
  ],
- "data_at": "2027-01-01T16:35",
+ "data_at": "2027-01-01T16:46",
  "active_projects": [
   "ai-securities",
   "cgv-bot"
