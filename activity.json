@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -143,18 +143,18 @@
    ]
   },
   "ai-securities": {
-   "sessions": 5,
-   "sessions_claude": 5,
+   "sessions": 4,
+   "sessions_claude": 4,
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
-   "commits": 106,
+   "active_now": false,
+   "commits": 107,
    "timeline": [
     {
-     "ts": "2027-01-01T13:52",
-     "tool": "claude",
-     "title": "tenx 증권사 현황"
+     "ts": "2027-01-01T13:53",
+     "tool": "git",
+     "title": "자유문 판정 목록: 훈련 습관 검사 등록"
     },
     {
      "ts": "2027-01-01T13:52",
@@ -2100,9 +2100,9 @@
  },
  "feed": [
   {
-   "ts": "2027-01-01T13:52",
-   "tool": "claude",
-   "title": "tenx 증권사 현황",
+   "ts": "2027-01-01T13:53",
+   "tool": "git",
+   "title": "자유문 판정 목록: 훈련 습관 검사 등록",
    "project": "ai-securities"
   },
   {
@@ -2332,17 +2332,8 @@
    "tool": "git",
    "title": "오늘 한 줄: 되돌린 뒤 미리보기를 열어 보기만 한 것은 자료 완료를 흔들지 않게",
    "project": "ai-academy"
-  },
-  {
-   "ts": "2026-12-31T17:34",
-   "tool": "git",
-   "title": "매수 속도 가상 비교: 회의 의견대로 샀다면 어땠을지 가짜 계좌로만 기록(스위치 AISEC_PACE_SHADOW, 기본 꺼짐, 마이그 1148)",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-01T13:52",
- "active_projects": [
-  "ai-securities",
-  "cgv-bot"
- ]
+ "data_at": "2027-01-01T13:59",
+ "active_projects": []
 }
