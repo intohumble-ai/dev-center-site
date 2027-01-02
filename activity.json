@@ -148,7 +148,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-02",
-   "active_now": true,
+   "active_now": false,
    "commits": 124,
    "timeline": [
     {
@@ -2342,7 +2342,6 @@
  ],
  "data_at": "2027-01-02T13:15",
  "active_projects": [
-  "ai-academy",
-  "ai-securities"
+  "ai-academy"
  ]
 }
