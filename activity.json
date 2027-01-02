@@ -77,7 +77,7 @@
    "sessions_codex": 0,
    "automated": 0,
    "last_day": "2027-01-01",
-   "active_now": true,
+   "active_now": false,
    "commits": 15,
    "timeline": [
     {
@@ -2342,7 +2342,6 @@
  ],
  "data_at": "2027-01-02T20:46",
  "active_projects": [
-  "ai-securities",
-  "cgv-bot"
+  "ai-securities"
  ]
 }
