@@ -149,12 +149,22 @@
    "automated": 0,
    "last_day": "2027-01-02",
    "active_now": true,
-   "commits": 124,
+   "commits": 126,
    "timeline": [
     {
-     "ts": "2027-01-02T17:55",
+     "ts": "2027-01-02T18:10",
      "tool": "claude",
      "title": "tenx 증권사 현황"
+    },
+    {
+     "ts": "2027-01-02T18:10",
+     "tool": "git",
+     "title": "근거: Codex 재연결 판정 감사 기록(문서만)"
+    },
+    {
+     "ts": "2027-01-02T18:10",
+     "tool": "git",
+     "title": "Codex 가 스스로 다시 붙어 낸 정상 답을 한도 초과로 버리지 않는다"
     },
     {
      "ts": "2027-01-01T19:05",
@@ -200,16 +210,6 @@
      "ts": "2027-01-01T17:37",
      "tool": "git",
      "title": "직원별 담당 자료(AISEC_DESKDATA): 무료 공개 자료 수집, 직원마다 다른 [담당 자료] 절, 내부자·공매도 담당 아침 정리"
-    },
-    {
-     "ts": "2027-01-01T17:37",
-     "tool": "git",
-     "title": "예측 근거 종류·0개 예측 허용·한 목소리 집계·집중 종목 담당 모두(AISEC_BASIS), 회계사 거짓 결석 수리"
-    },
-    {
-     "ts": "2027-01-01T17:08",
-     "tool": "git",
-     "title": "2층 30일 재판단 콜드 감사 수리: 계속 보유 + 새 손절가는 사고팔지 않고 손절만 건다, 회의록은 실제로 나간 결과를 적는다"
     }
    ]
   },
@@ -2100,9 +2100,21 @@
  },
  "feed": [
   {
-   "ts": "2027-01-02T17:55",
+   "ts": "2027-01-02T18:10",
    "tool": "claude",
    "title": "tenx 증권사 현황",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-02T18:10",
+   "tool": "git",
+   "title": "근거: Codex 재연결 판정 감사 기록(문서만)",
+   "project": "ai-securities"
+  },
+  {
+   "ts": "2027-01-02T18:10",
+   "tool": "git",
+   "title": "Codex 가 스스로 다시 붙어 낸 정상 답을 한도 초과로 버리지 않는다",
    "project": "ai-securities"
   },
   {
@@ -2326,21 +2338,9 @@
    "tool": "git",
    "title": "코인 감사 지적 수리: 새 손절가 전달, 방향 전환 중 나가기 유지, 옛 대기 줄 대체, 종목 이름·숫자 오타",
    "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T05:07",
-   "tool": "git",
-   "title": "합본 시험: SPY 속도와 다시 볼 날 설명이 함께 들어가는지",
-   "project": "ai-securities"
-  },
-  {
-   "ts": "2027-01-01T05:06",
-   "tool": "git",
-   "title": "Merge coinrisk-0101",
-   "project": "ai-securities"
   }
  ],
- "data_at": "2027-01-02T17:55",
+ "data_at": "2027-01-02T18:10",
  "active_projects": [
   "ai-securities"
  ]
